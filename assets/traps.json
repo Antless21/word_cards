@@ -1,0 +1,272 @@
+[
+  {
+    "word": "actual",
+    "sentence": "Этот вопрос всё ещё [актуален] для нашей команды.",
+    "answer": "relevant",
+    "distractors": [
+      "noisy",
+      "wooden"
+    ]
+  },
+  {
+    "word": "magazine",
+    "sentence": "На углу открылся продуктовый [магазин].",
+    "answer": "shop",
+    "distractors": [
+      "bridge",
+      "cloud"
+    ]
+  },
+  {
+    "word": "accurate",
+    "sentence": "У него всегда [аккуратный] вид, рубашка выглажена.",
+    "answer": "neat",
+    "distractors": [
+      "hungry",
+      "empty"
+    ]
+  },
+  {
+    "word": "intelligent",
+    "sentence": "Он [интеллигентный] человек с безупречными манерами.",
+    "answer": "cultured",
+    "distractors": [
+      "square",
+      "salty"
+    ]
+  },
+  {
+    "word": "carton",
+    "sentence": "Эту коробку сделали из плотного [картона].",
+    "answer": "cardboard",
+    "distractors": [
+      "milk",
+      "sand"
+    ]
+  },
+  {
+    "word": "fabric",
+    "sentence": "За городом построили новую обувную [фабрику].",
+    "answer": "factory",
+    "distractors": [
+      "lemon",
+      "mirror"
+    ]
+  },
+  {
+    "word": "family",
+    "sentence": "Напиши свою [фамилию] после имени.",
+    "answer": "surname",
+    "distractors": [
+      "ticket",
+      "spoon"
+    ]
+  },
+  {
+    "word": "sympathetic",
+    "sentence": "У него [симпатичная] внешность.",
+    "answer": "attractive",
+    "distractors": [
+      "thirsty",
+      "round"
+    ]
+  },
+  {
+    "word": "data",
+    "sentence": "Укажи [дату] рождения в анкете.",
+    "answer": "date",
+    "distractors": [
+      "clock",
+      "hat"
+    ]
+  },
+  {
+    "word": "pretend",
+    "sentence": "Он может [претендовать на] наследство.",
+    "answer": "claim",
+    "distractors": [
+      "boil",
+      "swim"
+    ]
+  },
+  {
+    "word": "balloon",
+    "sentence": "Дайвер проверил металлический [баллон] со сжатым воздухом.",
+    "answer": "cylinder",
+    "distractors": [
+      "flower",
+      "sock"
+    ]
+  },
+  {
+    "word": "lunatic",
+    "sentence": "Мой брат [лунатик], он иногда ходит во сне.",
+    "answer": "sleepwalker",
+    "distractors": [
+      "roof",
+      "piano"
+    ]
+  },
+  {
+    "word": "clay",
+    "sentence": "Мне нужен [клей] для бумаги.",
+    "answer": "glue",
+    "distractors": [
+      "lake",
+      "window"
+    ]
+  },
+  {
+    "word": "complexion",
+    "sentence": "У спортсмена крепкое [телосложение].",
+    "answer": "build",
+    "distractors": [
+      "pocket",
+      "plate"
+    ]
+  },
+  {
+    "word": "list",
+    "sentence": "С дерева упал жёлтый [лист].",
+    "answer": "leaf",
+    "distractors": [
+      "shelf",
+      "shoe"
+    ]
+  },
+  {
+    "word": "mark",
+    "sentence": "Я наклеил на конверт почтовую [марку].",
+    "answer": "stamp",
+    "distractors": [
+      "tower",
+      "carpet"
+    ]
+  },
+  {
+    "word": "paragraph",
+    "sentence": "В этом [разделе] учебника десять абзацев.",
+    "answer": "section",
+    "distractors": [
+      "spider",
+      "kettle"
+    ]
+  },
+  {
+    "word": "physician",
+    "sentence": "Этот [физик] изучает элементарные частицы.",
+    "answer": "physicist",
+    "distractors": [
+      "carrot",
+      "blanket"
+    ]
+  },
+  {
+    "word": "principal",
+    "sentence": "Честность — мой главный [принцип].",
+    "answer": "principle",
+    "distractors": [
+      "bottle",
+      "sock"
+    ]
+  },
+  {
+    "word": "receipt",
+    "sentence": "Я нашла бабушкин [рецепт] яблочного пирога.",
+    "answer": "recipe",
+    "distractors": [
+      "stairs",
+      "stone"
+    ]
+  },
+  {
+    "word": "resin",
+    "sentence": "Шины делают из [резины].",
+    "answer": "rubber",
+    "distractors": [
+      "music",
+      "summer"
+    ]
+  },
+  {
+    "word": "patron",
+    "sentence": "В музее выставлен старинный ружейный [патрон].",
+    "answer": "cartridge",
+    "distractors": [
+      "milk",
+      "rain"
+    ]
+  },
+  {
+    "word": "velvet",
+    "sentence": "Брюки сшиты из [вельвета] в рубчик.",
+    "answer": "corduroy",
+    "distractors": [
+      "sugar",
+      "brick"
+    ]
+  },
+  {
+    "word": "stool",
+    "sentence": "У письменного стола стоит [стул] с высокой спинкой.",
+    "answer": "chair",
+    "distractors": [
+      "forest",
+      "toast"
+    ]
+  },
+  {
+    "word": "genial",
+    "sentence": "Она предложила [гениальное] решение сложной задачи.",
+    "answer": "brilliant",
+    "distractors": [
+      "hungry",
+      "striped"
+    ]
+  },
+  {
+    "word": "chef",
+    "sentence": "Мой [начальник] в банке подписал отчёт.",
+    "answer": "boss",
+    "distractors": [
+      "pencil",
+      "beach"
+    ]
+  },
+  {
+    "word": "cabinet",
+    "sentence": "У директора есть отдельный рабочий [кабинет].",
+    "answer": "office",
+    "distractors": [
+      "pear",
+      "fork"
+    ]
+  },
+  {
+    "word": "baton",
+    "sentence": "Я купил один [батон] белого хлеба.",
+    "answer": "loaf",
+    "distractors": [
+      "bus",
+      "fork"
+    ]
+  },
+  {
+    "word": "prospect",
+    "sentence": "Этот широкий [проспект] ведёт к вокзалу.",
+    "answer": "avenue",
+    "distractors": [
+      "pocket",
+      "glass"
+    ]
+  },
+  {
+    "word": "multiplication",
+    "sentence": "В этой студии я изучаю компьютерную [мультипликацию].",
+    "answer": "animation",
+    "distractors": [
+      "furniture",
+      "rain"
+    ]
+  }
+]

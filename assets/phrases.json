@@ -1,0 +1,602 @@
+[
+  {
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "Good morning, Anna!",
+      "ru": "Доброе утро, Анна!"
+    }
+  },
+  {
+    "en": "See you soon",
+    "ru": "До скорого; Скоро увидимся",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "See you soon, Tom!",
+      "ru": "До скорого, Том!"
+    }
+  },
+  {
+    "en": "Thank you",
+    "ru": "Спасибо; Благодарю",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "Thank you for the tea.",
+      "ru": "Спасибо за чай."
+    }
+  },
+  {
+    "en": "How are you",
+    "ru": "Как дела; Как ты; Как ваши дела",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "How are you today?",
+      "ru": "Как у тебя сегодня дела?"
+    }
+  },
+  {
+    "en": "Excuse me",
+    "ru": "Извините; Простите",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "Excuse me, where is the bank?",
+      "ru": "Извините, где банк?"
+    }
+  },
+  {
+    "en": "Nice to meet you",
+    "ru": "Приятно познакомиться; Рад познакомиться; Рада познакомиться",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "Nice to meet you, Kate.",
+      "ru": "Приятно познакомиться, Кейт."
+    }
+  },
+  {
+    "en": "You're welcome",
+    "ru": "Пожалуйста; Не за что",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "You're welcome, Ben.",
+      "ru": "Не за что, Бен."
+    }
+  },
+  {
+    "en": "Good night",
+    "ru": "Спокойной ночи; Доброй ночи",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "Good night, Mum!",
+      "ru": "Спокойной ночи, мама!"
+    }
+  },
+  {
+    "en": "How much is it",
+    "ru": "Сколько это стоит; Сколько стоит",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "How much is it in euros?",
+      "ru": "Сколько это стоит в евро?"
+    }
+  },
+  {
+    "en": "I don't know",
+    "ru": "Я не знаю; Не знаю",
+    "level": "A1",
+    "topic": "Общение",
+    "example": {
+      "en": "I don't know his name.",
+      "ru": "Я не знаю его имени."
+    }
+  },
+  {
+    "en": "make a decision",
+    "ru": "принять решение; принимать решение",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "We need to make a decision.",
+      "ru": "Нам нужно принять решение."
+    }
+  },
+  {
+    "en": "take a photo",
+    "ru": "сделать фото; сделать фотографию; сфотографировать",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Can I take a photo here?",
+      "ru": "Можно здесь сделать фото?"
+    }
+  },
+  {
+    "en": "make a mistake",
+    "ru": "допустить ошибку; сделать ошибку; ошибиться",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Anyone can make a mistake.",
+      "ru": "Каждый может ошибиться."
+    }
+  },
+  {
+    "en": "take a break",
+    "ru": "сделать перерыв; отдохнуть",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Let's take a break.",
+      "ru": "Давай сделаем перерыв."
+    }
+  },
+  {
+    "en": "do homework",
+    "ru": "делать домашнее задание; делать уроки; выполнять домашнее задание",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "We do homework after school.",
+      "ru": "Мы делаем уроки после школы."
+    }
+  },
+  {
+    "en": "have breakfast",
+    "ru": "завтракать; позавтракать",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "I have breakfast at eight.",
+      "ru": "Я завтракаю в восемь."
+    }
+  },
+  {
+    "en": "catch a bus",
+    "ru": "успеть на автобус; сесть на автобус",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "I need to catch a bus.",
+      "ru": "Мне нужно успеть на автобус."
+    }
+  },
+  {
+    "en": "make friends",
+    "ru": "заводить друзей; подружиться",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "It's easy to make friends here.",
+      "ru": "Здесь легко заводить друзей."
+    }
+  },
+  {
+    "en": "pay attention",
+    "ru": "обращать внимание; обратить внимание",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Please pay attention to the signs.",
+      "ru": "Пожалуйста, обращайте внимание на знаки."
+    }
+  },
+  {
+    "en": "keep a promise",
+    "ru": "сдержать обещание; держать обещание; выполнить обещание",
+    "level": "A2",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "It's important to keep a promise.",
+      "ru": "Важно сдержать обещание."
+    }
+  },
+  {
+    "en": "Where is the station",
+    "ru": "Где станция",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "Where is the station, please?",
+      "ru": "Скажите, пожалуйста, где станция?"
+    }
+  },
+  {
+    "en": "A single ticket",
+    "ru": "Билет в одну сторону",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "A single ticket to London, please.",
+      "ru": "Билет в один конец до Лондона, пожалуйста."
+    }
+  },
+  {
+    "en": "I have a reservation",
+    "ru": "У меня бронь",
+    "topic": "Путешествия",
+    "level": "A2",
+    "example": {
+      "en": "Hello, I have a reservation.",
+      "ru": "Здравствуйте, у меня бронь."
+    }
+  },
+  {
+    "en": "How far is it",
+    "ru": "Как далеко",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "How far is it to the airport?",
+      "ru": "Как далеко до аэропорта?"
+    }
+  },
+  {
+    "en": "On the left",
+    "ru": "Слева",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "The hotel is on the left.",
+      "ru": "Отель слева."
+    }
+  },
+  {
+    "en": "On the right",
+    "ru": "Справа",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "The bank is on the right.",
+      "ru": "Банк справа."
+    }
+  },
+  {
+    "en": "Go straight ahead",
+    "ru": "Идите прямо",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "Go straight ahead to the park.",
+      "ru": "Идите прямо до парка."
+    }
+  },
+  {
+    "en": "I am lost",
+    "ru": "Я заблудился;Я заблудилась",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "I am lost. Can you help?",
+      "ru": "Я заблудился. Поможете?"
+    }
+  },
+  {
+    "en": "What time is it",
+    "ru": "Который час",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "What time is it in Paris?",
+      "ru": "Который час в Париже?"
+    }
+  },
+  {
+    "en": "Where can I buy",
+    "ru": "Где я могу купить",
+    "topic": "Путешествия",
+    "level": "A1",
+    "example": {
+      "en": "Where can I buy a map?",
+      "ru": "Где я могу купить карту?"
+    }
+  },
+  {
+    "en": "Just looking",
+    "ru": "Просто смотрю",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "I'm just looking, thanks.",
+      "ru": "Я просто смотрю, спасибо."
+    }
+  },
+  {
+    "en": "Can I try it on",
+    "ru": "Можно примерить",
+    "topic": "Покупки и кафе",
+    "level": "A2",
+    "example": {
+      "en": "Can I try it on here?",
+      "ru": "Можно примерить здесь?"
+    }
+  },
+  {
+    "en": "It fits",
+    "ru": "Подходит по размеру",
+    "topic": "Покупки и кафе",
+    "level": "A2",
+    "example": {
+      "en": "It fits perfectly.",
+      "ru": "Идеально подходит по размеру."
+    }
+  },
+  {
+    "en": "I'll take it",
+    "ru": "Я это возьму",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "I'll take it, thanks.",
+      "ru": "Я это возьму, спасибо."
+    }
+  },
+  {
+    "en": "By card",
+    "ru": "Картой",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "Can I pay by card?",
+      "ru": "Можно заплатить картой?"
+    }
+  },
+  {
+    "en": "In cash",
+    "ru": "Наличными",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "We pay in cash.",
+      "ru": "Мы платим наличными."
+    }
+  },
+  {
+    "en": "A table for two",
+    "ru": "Столик на двоих",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "A table for two, please.",
+      "ru": "Столик на двоих, пожалуйста."
+    }
+  },
+  {
+    "en": "The bill, please",
+    "ru": "Счёт, пожалуйста",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "Can we have the bill, please?",
+      "ru": "Принесите счёт, пожалуйста."
+    }
+  },
+  {
+    "en": "To go",
+    "ru": "С собой",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "A coffee to go, please.",
+      "ru": "Кофе с собой, пожалуйста."
+    }
+  },
+  {
+    "en": "Anything else",
+    "ru": "Что-нибудь ещё",
+    "topic": "Покупки и кафе",
+    "level": "A1",
+    "example": {
+      "en": "Would you like anything else?",
+      "ru": "Хотите что-нибудь ещё?"
+    }
+  },
+  {
+    "en": "Please repeat",
+    "ru": "Повторите, пожалуйста",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "Please repeat the question.",
+      "ru": "Повторите вопрос, пожалуйста."
+    }
+  },
+  {
+    "en": "What does it mean",
+    "ru": "Что это значит",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "What does it mean in English?",
+      "ru": "Что это значит по-английски?"
+    }
+  },
+  {
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "I don't understand this rule.",
+      "ru": "Я не понимаю это правило."
+    }
+  },
+  {
+    "en": "I have a question",
+    "ru": "У меня вопрос",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "I have a question about this word.",
+      "ru": "У меня вопрос об этом слове."
+    }
+  },
+  {
+    "en": "How do you spell",
+    "ru": "Как пишется",
+    "topic": "Учёба",
+    "level": "A2",
+    "example": {
+      "en": "How do you spell your name?",
+      "ru": "Как пишется ваше имя?"
+    }
+  },
+  {
+    "en": "Speak slowly",
+    "ru": "Говорите медленно",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "Please speak slowly.",
+      "ru": "Пожалуйста, говорите медленно."
+    }
+  },
+  {
+    "en": "Write it down",
+    "ru": "Запиши это",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "Write it down here.",
+      "ru": "Запиши это здесь."
+    }
+  },
+  {
+    "en": "Read aloud",
+    "ru": "Читать вслух",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "We read aloud in class.",
+      "ru": "На уроке мы читаем вслух."
+    }
+  },
+  {
+    "en": "Open your books",
+    "ru": "Откройте книги",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "Open your books on page ten.",
+      "ru": "Откройте книги на десятой странице."
+    }
+  },
+  {
+    "en": "Work in pairs",
+    "ru": "Работайте в парах",
+    "topic": "Учёба",
+    "level": "A1",
+    "example": {
+      "en": "Work in pairs today.",
+      "ru": "Сегодня работайте в парах."
+    }
+  },
+  {
+    "en": "I'm on my way",
+    "ru": "Я уже в пути",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "I'm on my way to work.",
+      "ru": "Я уже в пути на работу."
+    }
+  },
+  {
+    "en": "I'm running late",
+    "ru": "Я опаздываю",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "I'm running late today.",
+      "ru": "Сегодня я опаздываю."
+    }
+  },
+  {
+    "en": "Let's get started",
+    "ru": "Давайте начнём",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "Let's get started now.",
+      "ru": "Давайте начнём прямо сейчас."
+    }
+  },
+  {
+    "en": "Send an email",
+    "ru": "Отправить письмо",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "Please send an email to Alex.",
+      "ru": "Пожалуйста, отправьте письмо Алексу."
+    }
+  },
+  {
+    "en": "Call me back",
+    "ru": "Перезвони мне",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "Call me back after lunch.",
+      "ru": "Перезвони мне после обеда."
+    }
+  },
+  {
+    "en": "I'm free",
+    "ru": "Я свободен;Я свободна",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "I'm free after five.",
+      "ru": "После пяти я свободна."
+    }
+  },
+  {
+    "en": "That works for me",
+    "ru": "Мне это подходит",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "Tuesday? That works for me.",
+      "ru": "Во вторник? Мне это подходит."
+    }
+  },
+  {
+    "en": "On time",
+    "ru": "Вовремя",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "We arrived on time.",
+      "ru": "Мы приехали вовремя."
+    }
+  },
+  {
+    "en": "Let me know",
+    "ru": "Дай мне знать",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "Let me know by Friday.",
+      "ru": "Дай мне знать до пятницы."
+    }
+  },
+  {
+    "en": "See you tomorrow",
+    "ru": "До завтра",
+    "topic": "На работе",
+    "level": "A2",
+    "example": {
+      "en": "See you tomorrow at work.",
+      "ru": "До завтра, увидимся на работе."
+    }
+  }
+]

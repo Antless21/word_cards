@@ -1,0 +1,332 @@
+[
+  {
+    "word": "actual",
+    "looksLike": "актуальный",
+    "realMeaning": "фактический, реальный",
+    "falseMeaning": "важный сейчас",
+    "example": {
+      "en": "The actual cost was higher.",
+      "ru": "Фактическая стоимость оказалась выше."
+    },
+    "tip": "Actual описывает то, что есть на самом деле. Для того, что по-прежнему важно, подходит relevant."
+  },
+  {
+    "word": "magazine",
+    "looksLike": "магазин",
+    "realMeaning": "журнал",
+    "falseMeaning": "торговая точка",
+    "example": {
+      "en": "I bought a travel magazine.",
+      "ru": "Я купил журнал о путешествиях."
+    },
+    "tip": "Magazine можно листать. За покупками идут в shop или store."
+  },
+  {
+    "word": "accurate",
+    "looksLike": "аккуратный",
+    "realMeaning": "точный, соответствующий фактам",
+    "falseMeaning": "опрятный",
+    "example": {
+      "en": "The clock is accurate.",
+      "ru": "Часы идут точно."
+    },
+    "tip": "Accurate описывает точность измерений. Для опрятной внешности выбирай neat."
+  },
+  {
+    "word": "intelligent",
+    "looksLike": "интеллигентный",
+    "realMeaning": "умный, сообразительный",
+    "falseMeaning": "воспитанный, культурный",
+    "example": {
+      "en": "Dolphins are intelligent animals.",
+      "ru": "Дельфины — умные животные."
+    },
+    "tip": "Intelligent говорит об уме. Хорошие манеры и культуру передаёт cultured."
+  },
+  {
+    "word": "carton",
+    "looksLike": "картон",
+    "realMeaning": "пакет или коробка из картона",
+    "falseMeaning": "материал для коробок",
+    "example": {
+      "en": "I bought a carton of milk.",
+      "ru": "Я купил пакет молока."
+    },
+    "tip": "Carton — сама упаковка. Материал, из которого делают коробки, называется cardboard."
+  },
+  {
+    "word": "fabric",
+    "looksLike": "фабрика",
+    "realMeaning": "ткань, материал",
+    "falseMeaning": "промышленное предприятие",
+    "example": {
+      "en": "This fabric is soft.",
+      "ru": "Эта ткань мягкая."
+    },
+    "tip": "Из fabric шьют одежду. Здание, где её производят, называется factory."
+  },
+  {
+    "word": "family",
+    "looksLike": "фамилия",
+    "realMeaning": "семья",
+    "falseMeaning": "наследственное имя",
+    "example": {
+      "en": "My family lives in London.",
+      "ru": "Моя семья живёт в Лондоне."
+    },
+    "tip": "Family — это родные. В анкете ищи surname или family name."
+  },
+  {
+    "word": "sympathetic",
+    "looksLike": "симпатичный",
+    "realMeaning": "сочувствующий",
+    "falseMeaning": "приятный внешне",
+    "example": {
+      "en": "She was sympathetic when I lost my job.",
+      "ru": "Она посочувствовала мне, когда я потерял работу."
+    },
+    "tip": "Sympathetic описывает сочувствие. Когда речь о красивой внешности, выбирай attractive."
+  },
+  {
+    "word": "data",
+    "looksLike": "дата",
+    "realMeaning": "данные",
+    "falseMeaning": "календарное число",
+    "example": {
+      "en": "We need more data.",
+      "ru": "Нам нужно больше данных."
+    },
+    "tip": "Data собирают для анализа. Для числа, месяца и года используй date."
+  },
+  {
+    "word": "pretend",
+    "looksLike": "претендовать",
+    "realMeaning": "притворяться",
+    "falseMeaning": "заявлять права",
+    "example": {
+      "en": "I pretend to be asleep.",
+      "ru": "Я притворяюсь спящим."
+    },
+    "tip": "Pretend означает играть роль. Заявить право на наследство можно глаголом claim."
+  },
+  {
+    "word": "balloon",
+    "looksLike": "баллон",
+    "realMeaning": "воздушный шар",
+    "falseMeaning": "жёсткая ёмкость для газа",
+    "example": {
+      "en": "The balloon flew away.",
+      "ru": "Воздушный шар улетел."
+    },
+    "tip": "Balloon надувают на праздник. Металлический баллон для газа — cylinder."
+  },
+  {
+    "word": "lunatic",
+    "looksLike": "лунатик",
+    "realMeaning": "безумец (грубое слово)",
+    "falseMeaning": "человек, который ходит во сне",
+    "example": {
+      "en": "He drives like a lunatic.",
+      "ru": "Он водит как безумец."
+    },
+    "tip": "Lunatic может прозвучать оскорбительно. Для человека, который ходит во сне, есть нейтральное sleepwalker."
+  },
+  {
+    "word": "clay",
+    "looksLike": "клей",
+    "realMeaning": "глина",
+    "falseMeaning": "клей для склеивания",
+    "example": {
+      "en": "The pot is made of clay.",
+      "ru": "Горшок сделан из глины."
+    },
+    "tip": "Из clay лепят. Чтобы склеить бумагу, нужен glue."
+  },
+  {
+    "word": "complexion",
+    "looksLike": "комплекция",
+    "realMeaning": "цвет лица",
+    "falseMeaning": "телосложение",
+    "example": {
+      "en": "She has a fair complexion.",
+      "ru": "У неё светлая кожа лица."
+    },
+    "tip": "Complexion описывает кожу лица. Для телосложения используй build."
+  },
+  {
+    "word": "list",
+    "looksLike": "лист",
+    "realMeaning": "список",
+    "falseMeaning": "лист дерева",
+    "example": {
+      "en": "I made a shopping list.",
+      "ru": "Я составил список покупок."
+    },
+    "tip": "List состоит из пунктов. На дереве растут leaves, один лист — leaf."
+  },
+  {
+    "word": "mark",
+    "looksLike": "марка",
+    "realMeaning": "отметка, след",
+    "falseMeaning": "почтовая марка",
+    "example": {
+      "en": "There is a mark on the wall.",
+      "ru": "На стене есть след."
+    },
+    "tip": "Mark может остаться на поверхности. На конверт наклеивают stamp."
+  },
+  {
+    "word": "paragraph",
+    "looksLike": "параграф",
+    "realMeaning": "абзац",
+    "falseMeaning": "раздел учебника",
+    "example": {
+      "en": "Read the first paragraph.",
+      "ru": "Прочитай первый абзац."
+    },
+    "tip": "Paragraph обычно означает один абзац. Раздел из нескольких абзацев можно назвать section."
+  },
+  {
+    "word": "physician",
+    "looksLike": "физик",
+    "realMeaning": "врач",
+    "falseMeaning": "учёный в области физики",
+    "example": {
+      "en": "Please call a physician.",
+      "ru": "Пожалуйста, вызовите врача."
+    },
+    "tip": "Physician лечит пациентов. Законы физики изучает physicist."
+  },
+  {
+    "word": "principal",
+    "looksLike": "принцип",
+    "realMeaning": "директор школы, главный",
+    "falseMeaning": "основное правило",
+    "example": {
+      "en": "Our principal spoke to the students.",
+      "ru": "Директор нашей школы поговорил с учениками."
+    },
+    "tip": "В США principal может руководить школой. Правило или убеждение пишется principle."
+  },
+  {
+    "word": "receipt",
+    "looksLike": "рецепт",
+    "realMeaning": "кассовый чек, квитанция",
+    "falseMeaning": "кулинарный рецепт",
+    "example": {
+      "en": "Keep your receipt.",
+      "ru": "Сохраните чек."
+    },
+    "tip": "Receipt получаешь после оплаты. Инструкция по приготовлению блюда — recipe."
+  },
+  {
+    "word": "resin",
+    "looksLike": "резина",
+    "realMeaning": "смола",
+    "falseMeaning": "эластичный материал",
+    "example": {
+      "en": "The tree produces resin.",
+      "ru": "Дерево выделяет смолу."
+    },
+    "tip": "Resin выделяют некоторые деревья. Материал автомобильных шин называется rubber."
+  },
+  {
+    "word": "patron",
+    "looksLike": "патрон",
+    "realMeaning": "покровитель, постоянный клиент",
+    "falseMeaning": "боеприпас",
+    "example": {
+      "en": "He is a patron of the arts.",
+      "ru": "Он покровитель искусств."
+    },
+    "tip": "Patron поддерживает искусство или посещает заведение. В контексте боеприпасов патрон — cartridge."
+  },
+  {
+    "word": "velvet",
+    "looksLike": "вельвет",
+    "realMeaning": "бархат",
+    "falseMeaning": "рубчатая ткань",
+    "example": {
+      "en": "She wore a velvet dress.",
+      "ru": "Она была в бархатном платье."
+    },
+    "tip": "У velvet мягкий ворс. Вельвет с заметными рубчиками называется corduroy."
+  },
+  {
+    "word": "stool",
+    "looksLike": "стул",
+    "realMeaning": "табурет",
+    "falseMeaning": "стул со спинкой",
+    "example": {
+      "en": "He sat on a wooden stool.",
+      "ru": "Он сел на деревянный табурет."
+    },
+    "tip": "Обычный stool без спинки. Для стула со спинкой выбирай chair."
+  },
+  {
+    "word": "genial",
+    "looksLike": "гениальный",
+    "realMeaning": "приветливый, добродушный",
+    "falseMeaning": "исключительно талантливый",
+    "example": {
+      "en": "Our host was genial.",
+      "ru": "Наш хозяин был приветлив."
+    },
+    "tip": "Genial описывает дружелюбие человека. Для блестящей идеи подходит brilliant."
+  },
+  {
+    "word": "chef",
+    "looksLike": "шеф",
+    "realMeaning": "шеф-повар",
+    "falseMeaning": "начальник",
+    "example": {
+      "en": "The chef made fresh soup.",
+      "ru": "Шеф-повар приготовил свежий суп."
+    },
+    "tip": "Chef работает на кухне. Начальника в офисе часто называют boss."
+  },
+  {
+    "word": "cabinet",
+    "looksLike": "кабинет",
+    "realMeaning": "шкаф, шкафчик",
+    "falseMeaning": "рабочая комната",
+    "example": {
+      "en": "The cups are in the cabinet.",
+      "ru": "Чашки в шкафчике."
+    },
+    "tip": "Cabinet может быть предметом мебели. Рабочий кабинет в офисе — office."
+  },
+  {
+    "word": "baton",
+    "looksLike": "батон",
+    "realMeaning": "дирижёрская палочка, эстафетная палочка",
+    "falseMeaning": "буханка хлеба",
+    "example": {
+      "en": "The conductor raised his baton.",
+      "ru": "Дирижёр поднял палочку."
+    },
+    "tip": "Baton держит дирижёр или бегун. Для целого батона хлеба используй loaf."
+  },
+  {
+    "word": "prospect",
+    "looksLike": "проспект",
+    "realMeaning": "перспектива, возможность",
+    "falseMeaning": "широкая городская улица",
+    "example": {
+      "en": "The prospect of travel excites me.",
+      "ru": "Перспектива поездки меня радует."
+    },
+    "tip": "Prospect часто относится к будущему. Для широкого городского проспекта подходит avenue."
+  },
+  {
+    "word": "multiplication",
+    "looksLike": "мультипликация",
+    "realMeaning": "умножение",
+    "falseMeaning": "создание мультфильмов",
+    "example": {
+      "en": "We learned multiplication at school.",
+      "ru": "В школе мы изучали умножение."
+    },
+    "tip": "Multiplication относится к математике. Оживление рисунков в кино называют animation."
+  }
+]

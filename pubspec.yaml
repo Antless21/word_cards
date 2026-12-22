@@ -1,0 +1,48 @@
+name: word_cards
+description: Английские карточки и личный словарь.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_tts: ^4.2.5
+  shared_preferences: ^2.5.6
+  flutter_local_notifications: ^23.2.0
+  flutter_timezone: ^5.1.1
+  timezone: ^0.11.2
+  audioplayers: ^6.8.1
+  url_launcher: ^6.3.2
+  file_picker: ^13.6.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  test: ^1.25.0
+  shared_preferences_platform_interface: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+  assets:
+    - assets/fonts/OFL.txt
+    - assets/course/course.json
+    - assets/words/
+    - assets/topics.json
+    - assets/placement.json
+    - assets/achievements.json
+    - assets/sounds/
+    - assets/false_friends.json
+    - assets/traps.json
+    - assets/phrases.json
+    - assets/dialogues.json
+    - assets/sources.json
+    - assets/privacy.txt

@@ -1,0 +1,5579 @@
+{
+  "id": "english_a1",
+  "title": "Английский с нуля",
+  "units": [
+    {
+      "id": "food_drinks",
+      "title": "Еда и напитки",
+      "lessons": [
+        {
+          "id": "u1_l1",
+          "title": "В кафе",
+          "unit": "food_drinks",
+          "intro_words": [
+            "water_n",
+            "coffee_n",
+            "bread_n",
+            "glass_n",
+            "milk_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "water",
+              "options": [
+                "кофе",
+                "стакан",
+                "вода",
+                "хлеб"
+              ],
+              "answer": "вода",
+              "explain": "Water — вода. A glass of water — стакан воды."
+            },
+            {
+              "type": "choose_translation",
+              "word": "bread",
+              "options": [
+                "хлеб",
+                "сыр",
+                "масло",
+                "вода"
+              ],
+              "answer": "хлеб",
+              "explain": "Bread — хлеб. A slice of bread — ломтик хлеба."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I drink ___ with milk.",
+              "ru": "Я пью кофе с молоком.",
+              "options": [
+                "bread",
+                "coffee",
+                "glass"
+              ],
+              "answer": "coffee",
+              "explain": "Coffee with milk — кофе с молоком. Из этих вариантов только coffee обозначает напиток."
+            },
+            {
+              "type": "context_meaning",
+              "word": "glass",
+              "sentence": "Can I have a glass of water, please?",
+              "options": [
+                "стекло",
+                "стакан"
+              ],
+              "answer": "стакан",
+              "explain": "A glass of water — стакан воды. Здесь glass обозначает сосуд."
+            },
+            {
+              "type": "match_pairs",
+              "pairs": {
+                "water": "вода",
+                "coffee": "кофе",
+                "glass": "стакан",
+                "bread": "хлеб",
+                "milk": "молоко"
+              },
+              "explain": "Для молока и воды подходит одна конструкция — a glass of milk или a glass of water."
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I cut a slice of ___ from the loaf.",
+              "ru": "Я отрезаю ломтик хлеба от буханки.",
+              "answer": "bread",
+              "explain": "Хлеб — bread. После a slice of нужна форма bread без окончания -s."
+            }
+          ],
+          "listening": [
+            {
+              "type": "listen_choose",
+              "audio": "water",
+              "translation": true,
+              "answer": "вода",
+              "options": [
+                "хлеб",
+                "вода",
+                "молоко",
+                "кофе"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audio": "coffee",
+              "answer": "coffee"
+            }
+          ]
+        },
+        {
+          "id": "u1_l2",
+          "title": "За завтраком",
+          "unit": "food_drinks",
+          "intro_words": [
+            "tea_n",
+            "egg_n",
+            "orange_n",
+            "honey_n",
+            "apple_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "honey",
+              "options": [
+                "сахар",
+                "мёд",
+                "чай",
+                "молоко"
+              ],
+              "answer": "мёд",
+              "explain": "Honey — мёд. Tea with honey — чай с мёдом."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I eat a boiled ___ for breakfast.",
+              "ru": "На завтрак я ем варёное яйцо.",
+              "options": [
+                "tea",
+                "honey",
+                "egg"
+              ],
+              "answer": "egg",
+              "explain": "A boiled egg — варёное яйцо."
+            },
+            {
+              "type": "context_meaning",
+              "word": "orange",
+              "sentence": "I peel an orange for breakfast.",
+              "options": [
+                "апельсин",
+                "оранжевый цвет"
+              ],
+              "answer": "апельсин",
+              "explain": "Peel означает «чистить от кожуры». Здесь речь о фрукте."
+            },
+            {
+              "type": "match_pairs",
+              "pairs": {
+                "tea": "чай",
+                "egg": "яйцо",
+                "orange": "апельсин",
+                "honey": "мёд",
+                "apple": "яблоко"
+              },
+              "explain": "Обрати внимание на написание слова apple. В нём две буквы p."
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I drink green ___ every morning.",
+              "ru": "Каждое утро я пью зелёный чай.",
+              "answer": "tea",
+              "explain": "Green tea — зелёный чай."
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "Bees make ___. I put it in my tea.",
+              "ru": "Пчёлы делают мёд. Я добавляю его в чай.",
+              "answer": "honey",
+              "explain": "Мёд по-английски пишется honey, с окончанием -ey."
+            }
+          ],
+          "listening": [
+            {
+              "type": "listen_choose",
+              "audio": "orange",
+              "translation": false,
+              "answer": "orange",
+              "options": [
+                "honey",
+                "apple",
+                "orange",
+                "egg"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audio": "apple",
+              "answer": "apple"
+            }
+          ]
+        },
+        {
+          "id": "u1_l3",
+          "title": "За столом",
+          "unit": "food_drinks",
+          "intro_words": [
+            "breakfast_n",
+            "bread_n",
+            "milk_n",
+            "sugar_n",
+            "lemon_n",
+            "cake_n",
+            "menu_n",
+            "thirsty_adj",
+            "water_n",
+            "bottle_n"
+          ],
+          "exercises": [
+            {
+              "type": "cloze_choice",
+              "sentence": "I drink a glass of ___ after school.",
+              "ru": "После школы я выпиваю стакан воды.",
+              "options": [
+                "cheese",
+                "water",
+                "bread"
+              ],
+              "answer": "water",
+              "explain": "A glass of water — «стакан воды». Из трёх вариантов только воду можно пить."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I put ___ in my tea to make it sweet.",
+              "ru": "Я кладу в чай сахар, чтобы он стал сладким.",
+              "options": [
+                "sugar",
+                "rice",
+                "chicken"
+              ],
+              "answer": "sugar",
+              "explain": "Подсказка — sweet («сладкий»). Сахар делает чай сладким."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I put cheese between two slices of ___.",
+              "ru": "Я кладу сыр между двумя ломтиками хлеба.",
+              "options": [
+                "milk",
+                "salt",
+                "bread"
+              ],
+              "answer": "bread",
+              "explain": "Two slices of bread — «два ломтика хлеба». Между ними кладут начинку."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I choose my lunch from the ___.",
+              "ru": "Я выбираю обед по меню.",
+              "options": [
+                "cup",
+                "menu",
+                "carrot"
+              ],
+              "answer": "menu",
+              "explain": "Choose from the menu значит «выбирать из меню», то есть из списка блюд."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I buy a ___ of milk at the shop.",
+              "ru": "Я покупаю в магазине бутылку молока.",
+              "options": [
+                "tomato",
+                "sandwich",
+                "bottle"
+              ],
+              "answer": "bottle",
+              "explain": "Только bottle обозначает ёмкость. A bottle of milk — «бутылка молока»."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I'm ___. Can I have some water?",
+              "ru": "Я хочу пить. Можно мне воды?",
+              "options": [
+                "thirsty",
+                "sweet",
+                "delicious"
+              ],
+              "answer": "thirsty",
+              "explain": "Просьба дать воды подсказывает ответ. I'm thirsty значит «я хочу пить»."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We put candles on the birthday ___.",
+              "ru": "Мы ставим свечи на торт ко дню рождения.",
+              "options": [
+                "juice",
+                "cake",
+                "rice"
+              ],
+              "answer": "cake",
+              "explain": "Birthday cake — «торт на день рождения». Именно на него ставят свечи."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I make lemonade with water, sugar and ___ juice.",
+              "ru": "Я готовлю лимонад из воды, сахара и лимонного сока.",
+              "options": [
+                "lemon",
+                "egg",
+                "bread"
+              ],
+              "answer": "lemon",
+              "explain": "Lemon juice — «лимонный сок». Слово lemon указывает, из какого фрукта выжали сок."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We call the first meal of the day ___.",
+              "ru": "Первый приём пищи за день мы называем завтраком.",
+              "options": [
+                "salad",
+                "coffee",
+                "breakfast"
+              ],
+              "answer": "breakfast",
+              "explain": "Breakfast — «завтрак», первый приём пищи за день. Salad — блюдо, а coffee — напиток."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We drink fresh ___ from our cow.",
+              "ru": "Мы пьём свежее молоко от нашей коровы.",
+              "options": [
+                "pasta",
+                "milk",
+                "honey"
+              ],
+              "answer": "milk",
+              "explain": "Подсказки — drink («пить») и cow («корова»). Коровы дают молоко — milk."
+            }
+          ],
+          "listening": [
+            {
+              "type": "listen_choose",
+              "audio": "a glass of milk",
+              "translation": true,
+              "answer": "стакан молока",
+              "options": [
+                "стакан воды",
+                "бутылка молока",
+                "чашка чая",
+                "стакан молока"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audio": "breakfast",
+              "answer": "breakfast"
+            }
+          ]
+        },
+        {
+          "id": "food_drinks_test",
+          "unit": "food_drinks",
+          "type": "unit_test",
+          "title": "Проверка · Еда и напитки",
+          "sourceLessons": [
+            "u1_l1",
+            "u1_l2",
+            "u1_l3"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Семья",
+      "lessons": [
+        {
+          "id": "u2_l1",
+          "title": "Моя семья",
+          "unit": "family",
+          "intro_words": [
+            "mother_n",
+            "father_n",
+            "parents_n",
+            "brother_n",
+            "sister_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "mother",
+              "answer": "мать",
+              "options": [
+                "книга",
+                "мать",
+                "автобус",
+                "яблоко"
+              ],
+              "explain": "Здесь mother означает «мать»."
+            },
+            {
+              "type": "context_meaning",
+              "word": "father",
+              "answer": "отец",
+              "options": [
+                "чай",
+                "отец",
+                "стол",
+                "автобус"
+              ],
+              "explain": "Dad и father обозначают отца.",
+              "sentence": "My father is at work."
+            },
+            {
+              "type": "choose_translation",
+              "word": "parents",
+              "answer": "родители",
+              "options": [
+                "яблоко",
+                "молоко",
+                "стол",
+                "родители"
+              ],
+              "explain": "Здесь parents означает «родители»."
+            },
+            {
+              "type": "context_meaning",
+              "word": "brother",
+              "answer": "брат",
+              "options": [
+                "книга",
+                "молоко",
+                "брат",
+                "автобус"
+              ],
+              "explain": "Сын твоих родителей, если ты их дочь, — твой брат.",
+              "sentence": "My brother Tom is ten."
+            },
+            {
+              "type": "choose_translation",
+              "word": "sister",
+              "answer": "сестра",
+              "options": [
+                "стол",
+                "яблоко",
+                "книга",
+                "сестра"
+              ],
+              "explain": "Здесь sister означает «сестра»."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My mum is my ___.",
+              "ru": "Моя мама — моя мать.",
+              "answer": "mother",
+              "explain": "Mum — разговорный вариант слова mother.",
+              "options": [
+                "bus",
+                "book",
+                "mother",
+                "milk"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My dad is my ___.",
+              "ru": "Мой папа — мой отец.",
+              "answer": "father",
+              "explain": "Dad и father обозначают отца.",
+              "options": [
+                "book",
+                "apple",
+                "father",
+                "table"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My mum and dad are my ___.",
+              "ru": "Мама и папа — мои родители.",
+              "answer": "parents",
+              "explain": "О маме и папе вместе говорят parents.",
+              "options": [
+                "parents",
+                "apple",
+                "bus",
+                "book"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "My parents have one son. I am their daughter. He is my ___.",
+              "ru": "У родителей один сын. Я их дочь. Он мой брат.",
+              "answer": "brother",
+              "explain": "Сын твоих родителей, если ты их дочь, — твой брат."
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "My parents have one daughter. I am their son. She is my ___.",
+              "ru": "У родителей одна дочь. Я их сын. Она моя сестра.",
+              "answer": "sister",
+              "explain": "Дочь твоих родителей, если ты их сын, — твоя сестра."
+            }
+          ],
+          "listening": [
+            {
+              "type": "listen_choose",
+              "audio": "parents",
+              "translation": false,
+              "answer": "parents",
+              "options": [
+                "parents",
+                "father",
+                "brother",
+                "sister"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audio": "mother",
+              "answer": "mother"
+            }
+          ]
+        },
+        {
+          "id": "u2_l2",
+          "title": "Дети и родные",
+          "unit": "family",
+          "intro_words": [
+            "aunt_n",
+            "uncle_n",
+            "baby_n",
+            "son_n",
+            "daughter_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "aunt",
+              "answer": "тётя",
+              "options": [
+                "автобус",
+                "тётя",
+                "яблоко",
+                "книга"
+              ],
+              "explain": "Здесь aunt означает «тётя»."
+            },
+            {
+              "type": "context_meaning",
+              "word": "uncle",
+              "answer": "дядя",
+              "options": [
+                "стол",
+                "дядя",
+                "книга",
+                "молоко"
+              ],
+              "explain": "Брат одного из родителей — uncle.",
+              "sentence": "My uncle is my father’s brother."
+            },
+            {
+              "type": "choose_translation",
+              "word": "baby",
+              "answer": "малыш",
+              "options": [
+                "яблоко",
+                "малыш",
+                "стол",
+                "автобус"
+              ],
+              "explain": "Здесь baby означает «малыш»."
+            },
+            {
+              "type": "context_meaning",
+              "word": "son",
+              "answer": "сын",
+              "options": [
+                "сын",
+                "книга",
+                "чай",
+                "автобус"
+              ],
+              "explain": "Мальчик для своей мамы — son.",
+              "sentence": "Ben is my son."
+            },
+            {
+              "type": "choose_translation",
+              "word": "daughter",
+              "answer": "дочь",
+              "options": [
+                "стол",
+                "яблоко",
+                "молоко",
+                "дочь"
+              ],
+              "explain": "Здесь daughter означает «дочь»."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My mother’s sister is my ___.",
+              "ru": "Сестра моей мамы — моя тётя.",
+              "answer": "aunt",
+              "explain": "Сестра одного из родителей — aunt.",
+              "options": [
+                "tea",
+                "book",
+                "aunt",
+                "bus"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My dad’s brother is my ___.",
+              "ru": "Брат моего папы — мой дядя.",
+              "answer": "uncle",
+              "explain": "Брат одного из родителей — uncle.",
+              "options": [
+                "milk",
+                "apple",
+                "uncle",
+                "table"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The ___ is two weeks old and drinks milk.",
+              "ru": "Малышу две недели, и он пьёт молоко.",
+              "answer": "baby",
+              "explain": "О совсем маленьком ребёнке говорят baby.",
+              "options": [
+                "baby",
+                "book",
+                "apple",
+                "bus"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I am a boy. I am my mother’s ___.",
+              "ru": "Я мальчик. Я сын своей мамы.",
+              "answer": "son",
+              "explain": "Мальчик для своей мамы — son."
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I am a girl. I am my father’s ___.",
+              "ru": "Я девочка. Я дочь своего отца.",
+              "answer": "daughter",
+              "explain": "Девочка для своего отца — daughter."
+            }
+          ],
+          "listening": [
+            {
+              "type": "listen_choose",
+              "audio": "daughter",
+              "translation": true,
+              "answer": "дочь",
+              "options": [
+                "сын",
+                "дочь",
+                "тётя",
+                "дядя"
+              ]
+            },
+            {
+              "type": "listen_type",
+              "audio": "uncle",
+              "answer": "uncle"
+            }
+          ]
+        },
+        {
+          "id": "family_test",
+          "unit": "family",
+          "type": "unit_test",
+          "title": "Проверка · Семья",
+          "sourceLessons": [
+            "u2_l1",
+            "u2_l2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Путешествия",
+      "lessons": [
+        {
+          "id": "travel_1",
+          "unit": "travel",
+          "title": "В аэропорту",
+          "intro_words": [
+            "passport_n",
+            "airport_n",
+            "plane_n_aircraft",
+            "ticket_n",
+            "bag_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "passport",
+              "answer": "паспорт",
+              "options": [
+                "паспорт",
+                "снег",
+                "яблоко",
+                "река"
+              ],
+              "explain": "Passport — паспорт."
+            },
+            {
+              "type": "context_meaning",
+              "word": "airport",
+              "answer": "аэропорт",
+              "options": [
+                "торт",
+                "аэропорт",
+                "снег",
+                "луна"
+              ],
+              "explain": "В этом предложении airport означает «аэропорт».",
+              "sentence": "We are at the airport."
+            },
+            {
+              "type": "choose_translation",
+              "word": "plane",
+              "answer": "самолёт",
+              "options": [
+                "яблоко",
+                "сад",
+                "кошка",
+                "самолёт"
+              ],
+              "explain": "Plane — самолёт."
+            },
+            {
+              "type": "context_meaning",
+              "word": "ticket",
+              "answer": "билет",
+              "options": [
+                "яблоко",
+                "музыка",
+                "билет",
+                "чай"
+              ],
+              "explain": "В этом предложении ticket означает «билет».",
+              "sentence": "Show me your ticket, please."
+            },
+            {
+              "type": "choose_translation",
+              "word": "bag",
+              "answer": "сумка",
+              "options": [
+                "чай",
+                "сумка",
+                "снег",
+                "музыка"
+              ],
+              "explain": "Bag — сумка."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My photo is in my ___.",
+              "ru": "Моя фотография в паспорте.",
+              "answer": "passport",
+              "explain": "На границе показывают паспорт.",
+              "options": [
+                "banana",
+                "passport",
+                "song",
+                "rain"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Planes land at the ___.",
+              "ru": "Самолёты приземляются в аэропорту.",
+              "answer": "airport",
+              "explain": "Место прилёта самолётов называется airport.",
+              "options": [
+                "cake",
+                "pencil",
+                "leaf",
+                "airport"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Our ___ is flying over the sea.",
+              "ru": "Наш самолёт летит над морем.",
+              "answer": "plane",
+              "explain": "Над морем летит самолёт.",
+              "options": [
+                "tree",
+                "chair",
+                "cup",
+                "plane"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I need a train ___ to London.",
+              "ru": "Мне нужен билет на поезд до Лондона.",
+              "answer": "ticket",
+              "explain": "Train ticket означает билет на поезд.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I put my clothes in my ___.",
+              "ru": "Я складываю одежду в сумку.",
+              "answer": "bag",
+              "explain": "Вещи в поездку складывают в сумку.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "travel_2",
+          "unit": "travel",
+          "title": "На отдыхе",
+          "intro_words": [
+            "hotel_n",
+            "beach_n",
+            "map_n",
+            "trip_n",
+            "tourist_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "hotel",
+              "answer": "отель",
+              "options": [
+                "дерево",
+                "торт",
+                "отель",
+                "чай"
+              ],
+              "explain": "Hotel — отель."
+            },
+            {
+              "type": "context_meaning",
+              "word": "beach",
+              "answer": "пляж",
+              "options": [
+                "пляж",
+                "собака",
+                "музыка",
+                "цветок"
+              ],
+              "explain": "В этом предложении beach означает «пляж».",
+              "sentence": "We walk along the beach."
+            },
+            {
+              "type": "choose_translation",
+              "word": "map",
+              "answer": "карта",
+              "options": [
+                "кошка",
+                "карта",
+                "дерево",
+                "торт"
+              ],
+              "explain": "Map — карта."
+            },
+            {
+              "type": "context_meaning",
+              "word": "trip",
+              "answer": "поездка",
+              "options": [
+                "чай",
+                "поездка",
+                "река",
+                "собака"
+              ],
+              "explain": "В этом предложении trip означает «поездка».",
+              "sentence": "Our trip starts on Friday."
+            },
+            {
+              "type": "choose_translation",
+              "word": "tourist",
+              "answer": "турист",
+              "options": [
+                "турист",
+                "дерево",
+                "река",
+                "чай"
+              ],
+              "explain": "Tourist — турист."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We have a room at this ___.",
+              "ru": "У нас номер в этом отеле.",
+              "answer": "hotel",
+              "explain": "Room здесь означает гостиничный номер.",
+              "options": [
+                "hotel",
+                "pencil",
+                "leaf",
+                "guitar"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "There is soft sand on the ___.",
+              "ru": "На пляже мягкий песок.",
+              "answer": "beach",
+              "explain": "Песок у моря подсказывает слово beach.",
+              "options": [
+                "beach",
+                "milk",
+                "door",
+                "desk"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I can see all the streets on this ___.",
+              "ru": "Я вижу все улицы на этой карте.",
+              "answer": "map",
+              "explain": "На карте показаны улицы.",
+              "options": [
+                "map",
+                "milk",
+                "hat",
+                "apple"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "How was your ___ to Rome?",
+              "ru": "Как прошла твоя поездка в Рим?",
+              "answer": "trip",
+              "explain": "A trip to Rome означает поездку в Рим.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I am a ___ here on holiday.",
+              "ru": "Я здесь турист, приехал в отпуск.",
+              "answer": "tourist",
+              "explain": "Так называют человека, который приехал отдохнуть.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "travel_test",
+          "unit": "travel",
+          "title": "Проверка · Путешествия",
+          "sourceLessons": [
+            "travel_1",
+            "travel_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Работа",
+      "lessons": [
+        {
+          "id": "work_1",
+          "unit": "work",
+          "title": "В офисе",
+          "intro_words": [
+            "office_n",
+            "job_n",
+            "meeting_n",
+            "plan_n",
+            "interview_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "office",
+              "answer": "офис",
+              "options": [
+                "река",
+                "офис",
+                "дерево",
+                "чай"
+              ],
+              "explain": "Office — офис."
+            },
+            {
+              "type": "context_meaning",
+              "word": "job",
+              "answer": "работа",
+              "options": [
+                "яблоко",
+                "работа",
+                "луна",
+                "чай"
+              ],
+              "explain": "В этом предложении job означает «работа».",
+              "sentence": "I love my new job."
+            },
+            {
+              "type": "choose_translation",
+              "word": "meeting",
+              "answer": "собрание",
+              "options": [
+                "сад",
+                "кошка",
+                "собрание",
+                "музыка"
+              ],
+              "explain": "Meeting — собрание."
+            },
+            {
+              "type": "context_meaning",
+              "word": "plan",
+              "answer": "план",
+              "options": [
+                "план",
+                "снег",
+                "музыка",
+                "кошка"
+              ],
+              "explain": "В этом предложении plan означает «план».",
+              "sentence": "The plan is on the wall."
+            },
+            {
+              "type": "choose_translation",
+              "word": "interview",
+              "answer": "интервью",
+              "options": [
+                "торт",
+                "дерево",
+                "чай",
+                "интервью"
+              ],
+              "explain": "Interview — интервью."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My desk is in the ___.",
+              "ru": "Мой письменный стол в офисе.",
+              "answer": "office",
+              "explain": "Рабочее помещение называют office.",
+              "options": [
+                "office",
+                "music",
+                "nose",
+                "apple"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "She starts a new ___ at the bank on Monday.",
+              "ru": "В понедельник она выходит на новую работу в банке.",
+              "answer": "job",
+              "explain": "A new job означает новую работу.",
+              "options": [
+                "leaf",
+                "nose",
+                "job",
+                "sun"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The team has a ___ to discuss the plan.",
+              "ru": "Команда проводит собрание, чтобы обсудить план.",
+              "answer": "meeting",
+              "explain": "Have a meeting означает проводить собрание.",
+              "options": [
+                "sky",
+                "apple",
+                "meeting",
+                "rabbit"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "We need a ___ for next week.",
+              "ru": "Нам нужен план на следующую неделю.",
+              "answer": "plan",
+              "explain": "Порядок будущих дел называют plan.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I have a job ___ on Friday.",
+              "ru": "В пятницу у меня собеседование.",
+              "answer": "interview",
+              "explain": "Job interview означает собеседование при приёме на работу.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "work_2",
+          "unit": "work",
+          "title": "Люди и профессии",
+          "intro_words": [
+            "engineer_n",
+            "waiter_n",
+            "worker_n",
+            "factory_n",
+            "pay_v"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "engineer",
+              "answer": "инженер",
+              "options": [
+                "инженер",
+                "яблоко",
+                "музыка",
+                "сад"
+              ],
+              "explain": "Engineer — инженер."
+            },
+            {
+              "type": "context_meaning",
+              "word": "waiter",
+              "answer": "официант",
+              "options": [
+                "торт",
+                "официант",
+                "лето",
+                "яблоко"
+              ],
+              "explain": "В этом предложении waiter означает «официант».",
+              "sentence": "The waiter brings our lunch."
+            },
+            {
+              "type": "choose_translation",
+              "word": "worker",
+              "answer": "работник",
+              "options": [
+                "работник",
+                "снег",
+                "собака",
+                "цветок"
+              ],
+              "explain": "Worker — работник."
+            },
+            {
+              "type": "context_meaning",
+              "word": "factory",
+              "answer": "фабрика",
+              "options": [
+                "яблоко",
+                "фабрика",
+                "чай",
+                "луна"
+              ],
+              "explain": "В этом предложении factory означает «фабрика».",
+              "sentence": "My father works in a factory."
+            },
+            {
+              "type": "choose_translation",
+              "word": "pay",
+              "answer": "заплатить",
+              "options": [
+                "дерево",
+                "луна",
+                "заплатить",
+                "кошка"
+              ],
+              "explain": "Pay — заплатить."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The ___ designs bridges.",
+              "ru": "Инженер проектирует мосты.",
+              "answer": "engineer",
+              "explain": "Мосты проектирует инженер.",
+              "options": [
+                "apple",
+                "cloud",
+                "chair",
+                "engineer"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The ___ brings the menu.",
+              "ru": "Официант приносит меню.",
+              "answer": "waiter",
+              "explain": "В ресторане меню приносит официант.",
+              "options": [
+                "hat",
+                "pencil",
+                "floor",
+                "waiter"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My brother is a factory ___.",
+              "ru": "Мой брат работает на фабрике.",
+              "answer": "worker",
+              "explain": "Factory worker означает работника фабрики.",
+              "options": [
+                "banana",
+                "nose",
+                "worker",
+                "egg"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "They make cars in this ___.",
+              "ru": "На этой фабрике делают машины.",
+              "answer": "factory",
+              "explain": "Место производства товаров называют factory.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I ___ for lunch by card.",
+              "ru": "Я плачу за обед картой.",
+              "answer": "pay",
+              "explain": "Pay for означает платить за что-либо.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "work_test",
+          "unit": "work",
+          "title": "Проверка · Работа",
+          "sourceLessons": [
+            "work_1",
+            "work_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "title": "Учёба",
+      "lessons": [
+        {
+          "id": "study_1",
+          "unit": "study",
+          "title": "В классе",
+          "intro_words": [
+            "school_n",
+            "student_n",
+            "teacher_n",
+            "class_n",
+            "lesson_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "school",
+              "answer": "школа",
+              "options": [
+                "кошка",
+                "яблоко",
+                "школа",
+                "собака"
+              ],
+              "explain": "School — школа."
+            },
+            {
+              "type": "context_meaning",
+              "word": "student",
+              "answer": "студент",
+              "options": [
+                "мяч",
+                "лето",
+                "студент",
+                "чай"
+              ],
+              "explain": "В этом предложении student означает «студент».",
+              "sentence": "I am a student."
+            },
+            {
+              "type": "choose_translation",
+              "word": "teacher",
+              "answer": "учитель",
+              "options": [
+                "учитель",
+                "музыка",
+                "цветок",
+                "лето"
+              ],
+              "explain": "Teacher — учитель."
+            },
+            {
+              "type": "context_meaning",
+              "word": "class",
+              "answer": "класс",
+              "options": [
+                "класс",
+                "яблоко",
+                "кошка",
+                "чай"
+              ],
+              "explain": "В этом предложении class означает «класс».",
+              "sentence": "Our class is small."
+            },
+            {
+              "type": "choose_translation",
+              "word": "lesson",
+              "answer": "урок",
+              "options": [
+                "мяч",
+                "урок",
+                "чай",
+                "река"
+              ],
+              "explain": "Lesson — урок."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The children go to ___ at eight.",
+              "ru": "Дети идут в школу в восемь.",
+              "answer": "school",
+              "explain": "Go to school означает ходить в школу.",
+              "options": [
+                "sugar",
+                "rain",
+                "butter",
+                "school"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Tom is a university ___.",
+              "ru": "Том учится в университете.",
+              "answer": "student",
+              "explain": "Так называют того, кто учится в университете.",
+              "options": [
+                "month",
+                "student",
+                "song",
+                "rain"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Our English ___ helps us learn.",
+              "ru": "Наш учитель английского помогает нам учиться.",
+              "answer": "teacher",
+              "explain": "Teacher обучает других.",
+              "options": [
+                "teacher",
+                "nose",
+                "cake",
+                "leaf"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "There are ten children in my ___.",
+              "ru": "В моём классе десять детей.",
+              "answer": "class",
+              "explain": "Class здесь означает группу учеников.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "Our English ___ starts at nine.",
+              "ru": "Наш урок английского начинается в девять.",
+              "answer": "lesson",
+              "explain": "Lesson означает отдельное занятие.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "study_2",
+          "unit": "study",
+          "title": "За партой",
+          "intro_words": [
+            "pencil_n",
+            "book_n",
+            "notebook_n",
+            "page_n",
+            "homework_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "pencil",
+              "answer": "карандаш",
+              "options": [
+                "яблоко",
+                "музыка",
+                "река",
+                "карандаш"
+              ],
+              "explain": "Pencil — карандаш."
+            },
+            {
+              "type": "context_meaning",
+              "word": "book",
+              "answer": "книга",
+              "options": [
+                "сад",
+                "цветок",
+                "торт",
+                "книга"
+              ],
+              "explain": "В этом предложении book означает «книга».",
+              "sentence": "This book is about cats."
+            },
+            {
+              "type": "choose_translation",
+              "word": "notebook",
+              "answer": "тетрадь",
+              "options": [
+                "тетрадь",
+                "чай",
+                "лето",
+                "сад"
+              ],
+              "explain": "Notebook — тетрадь."
+            },
+            {
+              "type": "context_meaning",
+              "word": "page",
+              "answer": "страница",
+              "options": [
+                "страница",
+                "лето",
+                "мяч",
+                "дерево"
+              ],
+              "explain": "В этом предложении page означает «страница».",
+              "sentence": "Open the next page."
+            },
+            {
+              "type": "choose_translation",
+              "word": "homework",
+              "answer": "домашнее задание",
+              "options": [
+                "домашнее задание",
+                "дерево",
+                "лето",
+                "собака"
+              ],
+              "explain": "Homework — домашнее задание."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I draw with a ___.",
+              "ru": "Я рисую карандашом.",
+              "answer": "pencil",
+              "explain": "Линию от карандаша можно стереть.",
+              "options": [
+                "milk",
+                "pencil",
+                "rain",
+                "snow"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I read a ___ before bed.",
+              "ru": "Я читаю книгу перед сном.",
+              "answer": "book",
+              "explain": "Read a book означает читать книгу.",
+              "options": [
+                "book",
+                "cake",
+                "leaf",
+                "dog"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I write new words in my ___.",
+              "ru": "Я записываю новые слова в тетрадь.",
+              "answer": "notebook",
+              "explain": "В тетради делают записи.",
+              "options": [
+                "milk",
+                "rain",
+                "soup",
+                "notebook"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "Please turn to ___ ten.",
+              "ru": "Откройте десятую страницу.",
+              "answer": "page",
+              "explain": "Page ten означает десятую страницу.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I do my ___ after school.",
+              "ru": "Я делаю домашнее задание после школы.",
+              "answer": "homework",
+              "explain": "Устойчивое сочетание — do homework.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "study_test",
+          "unit": "study",
+          "title": "Проверка · Учёба",
+          "sourceLessons": [
+            "study_1",
+            "study_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Дом",
+      "lessons": [
+        {
+          "id": "home_1",
+          "unit": "home",
+          "title": "Моя квартира",
+          "intro_words": [
+            "door_n",
+            "window_n",
+            "floor_n",
+            "wall_n",
+            "key_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "door",
+              "answer": "дверь",
+              "options": [
+                "собака",
+                "цветок",
+                "дверь",
+                "чай"
+              ],
+              "explain": "Door — дверь."
+            },
+            {
+              "type": "context_meaning",
+              "word": "window",
+              "answer": "окно",
+              "options": [
+                "окно",
+                "музыка",
+                "дерево",
+                "сад"
+              ],
+              "explain": "В этом предложении window означает «окно».",
+              "sentence": "The window is open."
+            },
+            {
+              "type": "choose_translation",
+              "word": "floor",
+              "answer": "пол",
+              "options": [
+                "дерево",
+                "сад",
+                "пол",
+                "снег"
+              ],
+              "explain": "Floor — пол."
+            },
+            {
+              "type": "context_meaning",
+              "word": "wall",
+              "answer": "стена",
+              "options": [
+                "чай",
+                "лето",
+                "стена",
+                "сад"
+              ],
+              "explain": "В этом предложении wall означает «стена».",
+              "sentence": "The wall is white."
+            },
+            {
+              "type": "choose_translation",
+              "word": "key",
+              "answer": "ключ",
+              "options": [
+                "торт",
+                "кошка",
+                "ключ",
+                "река"
+              ],
+              "explain": "Key — ключ."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Please close the front ___.",
+              "ru": "Пожалуйста, закрой входную дверь.",
+              "answer": "door",
+              "explain": "Front door означает входную дверь.",
+              "options": [
+                "apple",
+                "door",
+                "leaf",
+                "moon"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I see the sky through the ___.",
+              "ru": "Я вижу небо через окно.",
+              "answer": "window",
+              "explain": "Сквозь стекло окна видно небо.",
+              "options": [
+                "tea",
+                "milk",
+                "rice",
+                "window"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The rug is on the ___.",
+              "ru": "Коврик лежит на полу.",
+              "answer": "floor",
+              "explain": "On the floor означает на полу.",
+              "options": [
+                "egg",
+                "sky",
+                "sun",
+                "floor"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "A clock hangs on the ___.",
+              "ru": "На стене висят часы.",
+              "answer": "wall",
+              "explain": "Часы висят на стене.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I open the lock with a ___.",
+              "ru": "Я открываю замок ключом.",
+              "answer": "key",
+              "explain": "Ключ подходит к замку.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "home_2",
+          "unit": "home",
+          "title": "Комнаты и мебель",
+          "intro_words": [
+            "kitchen_n",
+            "bedroom_n",
+            "bed_n",
+            "chair_n",
+            "table_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "kitchen",
+              "answer": "кухня",
+              "options": [
+                "кухня",
+                "река",
+                "снег",
+                "лето"
+              ],
+              "explain": "Kitchen — кухня."
+            },
+            {
+              "type": "context_meaning",
+              "word": "bedroom",
+              "answer": "спальня",
+              "options": [
+                "цветок",
+                "сад",
+                "дерево",
+                "спальня"
+              ],
+              "explain": "В этом предложении bedroom означает «спальня».",
+              "sentence": "My bedroom is small."
+            },
+            {
+              "type": "choose_translation",
+              "word": "bed",
+              "answer": "постель",
+              "options": [
+                "яблоко",
+                "лето",
+                "постель",
+                "снег"
+              ],
+              "explain": "Bed — постель."
+            },
+            {
+              "type": "context_meaning",
+              "word": "chair",
+              "answer": "стул",
+              "options": [
+                "стул",
+                "цветок",
+                "дерево",
+                "лето"
+              ],
+              "explain": "В этом предложении chair означает «стул».",
+              "sentence": "Sit on this chair."
+            },
+            {
+              "type": "choose_translation",
+              "word": "table",
+              "answer": "стол",
+              "options": [
+                "стол",
+                "снег",
+                "чай",
+                "лето"
+              ],
+              "explain": "Table — стол."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We cook dinner in the ___.",
+              "ru": "Мы готовим ужин на кухне.",
+              "answer": "kitchen",
+              "explain": "Комната для готовки называется kitchen.",
+              "options": [
+                "pen",
+                "cup",
+                "hat",
+                "kitchen"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I sleep in my ___.",
+              "ru": "Я сплю в своей спальне.",
+              "answer": "bedroom",
+              "explain": "Bedroom — комната для сна.",
+              "options": [
+                "bedroom",
+                "nose",
+                "tomato",
+                "pencil"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I go to ___ at ten.",
+              "ru": "Я ложусь спать в десять.",
+              "answer": "bed",
+              "explain": "Go to bed означает ложиться спать.",
+              "options": [
+                "milk",
+                "water",
+                "bed",
+                "sugar"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "The ___ has four legs and a back.",
+              "ru": "У стула четыре ножки и спинка.",
+              "answer": "chair",
+              "explain": "Спинка и четыре ножки есть у стула.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "Dinner is on the ___.",
+              "ru": "Ужин на столе.",
+              "answer": "table",
+              "explain": "On the table означает на столе.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "home_test",
+          "unit": "home",
+          "title": "Проверка · Дом",
+          "sourceLessons": [
+            "home_1",
+            "home_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Покупки",
+      "lessons": [
+        {
+          "id": "shopping_1",
+          "unit": "shopping",
+          "title": "На кассе",
+          "intro_words": [
+            "price_n",
+            "money_n",
+            "card_n",
+            "gift_n",
+            "shop_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "price",
+              "answer": "цена",
+              "options": [
+                "чай",
+                "сад",
+                "цена",
+                "дерево"
+              ],
+              "explain": "Price — цена."
+            },
+            {
+              "type": "context_meaning",
+              "word": "money",
+              "answer": "деньги",
+              "options": [
+                "сад",
+                "лето",
+                "деньги",
+                "музыка"
+              ],
+              "explain": "В этом предложении money означает «деньги».",
+              "sentence": "I have no money."
+            },
+            {
+              "type": "choose_translation",
+              "word": "card",
+              "answer": "карточка",
+              "options": [
+                "карточка",
+                "лето",
+                "яблоко",
+                "луна"
+              ],
+              "explain": "Card — карточка."
+            },
+            {
+              "type": "context_meaning",
+              "word": "gift",
+              "answer": "подарок",
+              "options": [
+                "собака",
+                "цветок",
+                "торт",
+                "подарок"
+              ],
+              "explain": "В этом предложении gift означает «подарок».",
+              "sentence": "I have a gift for you."
+            },
+            {
+              "type": "choose_translation",
+              "word": "shop",
+              "answer": "магазин",
+              "options": [
+                "мяч",
+                "сад",
+                "чай",
+                "магазин"
+              ],
+              "explain": "Shop — магазин."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "What is the ___ of this coat?",
+              "ru": "Какова цена этого пальто?",
+              "answer": "price",
+              "explain": "Price — сумма, которую нужно заплатить.",
+              "options": [
+                "song",
+                "price",
+                "moon",
+                "cloud"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I keep my ___ in a wallet.",
+              "ru": "Я храню деньги в кошельке.",
+              "answer": "money",
+              "explain": "Money — общее название денег.",
+              "options": [
+                "snow",
+                "rain",
+                "money",
+                "wind"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Can I pay by ___ here?",
+              "ru": "Здесь можно оплатить картой?",
+              "answer": "card",
+              "explain": "Pay by card означает оплату картой.",
+              "options": [
+                "cake",
+                "rain",
+                "soup",
+                "card"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I have a birthday ___ for Mum.",
+              "ru": "У меня есть подарок маме на день рождения.",
+              "answer": "gift",
+              "explain": "Birthday gift означает подарок на день рождения.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "This ___ sells shoes.",
+              "ru": "В этом магазине продают обувь.",
+              "answer": "shop",
+              "explain": "Shop здесь означает магазин.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "shopping_2",
+          "unit": "shopping",
+          "title": "В примерочной",
+          "intro_words": [
+            "shirt_n",
+            "dress_n",
+            "size_n",
+            "jacket_n",
+            "hat_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "shirt",
+              "answer": "рубашка",
+              "options": [
+                "луна",
+                "чай",
+                "рубашка",
+                "река"
+              ],
+              "explain": "Shirt — рубашка."
+            },
+            {
+              "type": "context_meaning",
+              "word": "dress",
+              "answer": "платье",
+              "options": [
+                "цветок",
+                "платье",
+                "снег",
+                "луна"
+              ],
+              "explain": "В этом предложении dress означает «платье».",
+              "sentence": "I like your dress."
+            },
+            {
+              "type": "choose_translation",
+              "word": "size",
+              "answer": "размер",
+              "options": [
+                "цветок",
+                "размер",
+                "мяч",
+                "кошка"
+              ],
+              "explain": "Size — размер."
+            },
+            {
+              "type": "context_meaning",
+              "word": "jacket",
+              "answer": "куртка",
+              "options": [
+                "снег",
+                "кошка",
+                "чай",
+                "куртка"
+              ],
+              "explain": "В этом предложении jacket означает «куртка».",
+              "sentence": "Your jacket is warm."
+            },
+            {
+              "type": "choose_translation",
+              "word": "hat",
+              "answer": "шляпа",
+              "options": [
+                "дерево",
+                "лето",
+                "цветок",
+                "шляпа"
+              ],
+              "explain": "Hat — шляпа."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "My white ___ has a collar and buttons.",
+              "ru": "У моей белой рубашки есть воротник и пуговицы.",
+              "answer": "shirt",
+              "explain": "Shirt — рубашка с воротником.",
+              "options": [
+                "cloud",
+                "nose",
+                "shirt",
+                "book"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "She wears a long red ___.",
+              "ru": "Она носит длинное красное платье.",
+              "answer": "dress",
+              "explain": "Dress здесь обозначает платье.",
+              "options": [
+                "park",
+                "river",
+                "table",
+                "dress"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "What ___ shoes do you wear?",
+              "ru": "Какой размер обуви ты носишь?",
+              "answer": "size",
+              "explain": "What size означает какого размера.",
+              "options": [
+                "cake",
+                "size",
+                "desk",
+                "soup"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I put on my ___ over my shirt.",
+              "ru": "Я надеваю куртку поверх рубашки.",
+              "answer": "jacket",
+              "explain": "Jacket — верхняя одежда.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "He wears a ___ on his head.",
+              "ru": "Он носит шляпу на голове.",
+              "answer": "hat",
+              "explain": "Hat — головной убор.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "shopping_test",
+          "unit": "shopping",
+          "title": "Проверка · Покупки",
+          "sourceLessons": [
+            "shopping_1",
+            "shopping_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Здоровье",
+      "lessons": [
+        {
+          "id": "health_1",
+          "unit": "health",
+          "title": "У врача",
+          "intro_words": [
+            "doctor_n",
+            "nurse_n",
+            "hospital_n",
+            "medicine_n",
+            "fever_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "doctor",
+              "answer": "врач",
+              "options": [
+                "яблоко",
+                "чай",
+                "врач",
+                "собака"
+              ],
+              "explain": "Doctor — врач."
+            },
+            {
+              "type": "context_meaning",
+              "word": "nurse",
+              "answer": "медсестра",
+              "options": [
+                "сад",
+                "яблоко",
+                "медсестра",
+                "чай"
+              ],
+              "explain": "В этом предложении nurse означает «медсестра».",
+              "sentence": "The nurse is kind."
+            },
+            {
+              "type": "choose_translation",
+              "word": "hospital",
+              "answer": "больница",
+              "options": [
+                "луна",
+                "мяч",
+                "больница",
+                "чай"
+              ],
+              "explain": "Hospital — больница."
+            },
+            {
+              "type": "context_meaning",
+              "word": "medicine",
+              "answer": "лекарство",
+              "options": [
+                "лекарство",
+                "кошка",
+                "лето",
+                "яблоко"
+              ],
+              "explain": "В этом предложении medicine означает «лекарство».",
+              "sentence": "Take this medicine with water."
+            },
+            {
+              "type": "choose_translation",
+              "word": "fever",
+              "answer": "жар",
+              "options": [
+                "сад",
+                "жар",
+                "чай",
+                "снег"
+              ],
+              "explain": "Fever — жар."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I am ill and need to see a ___.",
+              "ru": "Я болею, мне нужно к врачу.",
+              "answer": "doctor",
+              "explain": "See a doctor означает обратиться к врачу.",
+              "options": [
+                "doctor",
+                "leaf",
+                "pen",
+                "bottle"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The ___ helps the doctor.",
+              "ru": "Медсестра помогает врачу.",
+              "answer": "nurse",
+              "explain": "Nurse — специалист по уходу за пациентами.",
+              "options": [
+                "chair",
+                "nurse",
+                "cloud",
+                "cake"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "An ambulance takes him to the ___.",
+              "ru": "Скорая везёт его в больницу.",
+              "answer": "hospital",
+              "explain": "Hospital — место, где лечат пациентов.",
+              "options": [
+                "hospital",
+                "cloud",
+                "leaf",
+                "egg"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "This ___ is for my cough.",
+              "ru": "Это лекарство от кашля.",
+              "answer": "medicine",
+              "explain": "Medicine здесь означает лекарство.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I have a high ___.",
+              "ru": "У меня высокая температура.",
+              "answer": "fever",
+              "explain": "A high fever означает сильный жар.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "health_2",
+          "unit": "health",
+          "title": "Части тела",
+          "intro_words": [
+            "hand_n",
+            "face_n",
+            "nose_n",
+            "tooth_n",
+            "ear_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "hand",
+              "answer": "рука",
+              "options": [
+                "собака",
+                "снег",
+                "рука",
+                "музыка"
+              ],
+              "explain": "Hand — рука."
+            },
+            {
+              "type": "context_meaning",
+              "word": "face",
+              "answer": "лицо",
+              "options": [
+                "сад",
+                "лицо",
+                "река",
+                "лето"
+              ],
+              "explain": "В этом предложении face означает «лицо».",
+              "sentence": "Wash your face."
+            },
+            {
+              "type": "choose_translation",
+              "word": "nose",
+              "answer": "нос",
+              "options": [
+                "мяч",
+                "чай",
+                "нос",
+                "кошка"
+              ],
+              "explain": "Nose — нос."
+            },
+            {
+              "type": "context_meaning",
+              "word": "tooth",
+              "answer": "зуб",
+              "options": [
+                "кошка",
+                "зуб",
+                "сад",
+                "чай"
+              ],
+              "explain": "В этом предложении tooth означает «зуб».",
+              "sentence": "My tooth hurts."
+            },
+            {
+              "type": "choose_translation",
+              "word": "ear",
+              "answer": "ухо",
+              "options": [
+                "яблоко",
+                "река",
+                "ухо",
+                "собака"
+              ],
+              "explain": "Ear — ухо."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I have five fingers on each ___.",
+              "ru": "На каждой руке у меня пять пальцев.",
+              "answer": "hand",
+              "explain": "Hand — часть руки от запястья до пальцев.",
+              "options": [
+                "neck",
+                "leg",
+                "knee",
+                "hand"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I see my ___ in the mirror.",
+              "ru": "Я вижу своё лицо в зеркале.",
+              "answer": "face",
+              "explain": "Face означает лицо.",
+              "options": [
+                "face",
+                "sound",
+                "song",
+                "music"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I smell flowers with my ___.",
+              "ru": "Я чувствую запах цветов носом.",
+              "answer": "nose",
+              "explain": "Орган обоняния называется nose.",
+              "options": [
+                "nose",
+                "knee",
+                "shoulder",
+                "arm"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "The dentist looks at my ___.",
+              "ru": "Стоматолог осматривает мой зуб.",
+              "answer": "tooth",
+              "explain": "Один зуб — tooth, несколько — teeth.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I hear a sound in my left ___.",
+              "ru": "Я слышу звук в левом ухе.",
+              "answer": "ear",
+              "explain": "Ear — орган слуха.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "health_test",
+          "unit": "health",
+          "title": "Проверка · Здоровье",
+          "sourceLessons": [
+            "health_1",
+            "health_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "title": "Город",
+      "lessons": [
+        {
+          "id": "city_1",
+          "unit": "city",
+          "title": "Рядом с домом",
+          "intro_words": [
+            "street_n",
+            "park_n",
+            "bank_n",
+            "library_n",
+            "cinema_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "street",
+              "answer": "улица",
+              "options": [
+                "лето",
+                "улица",
+                "кошка",
+                "снег"
+              ],
+              "explain": "Street — улица."
+            },
+            {
+              "type": "context_meaning",
+              "word": "park",
+              "answer": "парк",
+              "options": [
+                "собака",
+                "кошка",
+                "чай",
+                "парк"
+              ],
+              "explain": "В этом предложении park означает «парк».",
+              "sentence": "We meet in the park."
+            },
+            {
+              "type": "choose_translation",
+              "word": "bank",
+              "answer": "банк",
+              "options": [
+                "лето",
+                "торт",
+                "банк",
+                "сад"
+              ],
+              "explain": "Bank — банк."
+            },
+            {
+              "type": "context_meaning",
+              "word": "library",
+              "answer": "библиотека",
+              "options": [
+                "библиотека",
+                "торт",
+                "цветок",
+                "луна"
+              ],
+              "explain": "В этом предложении library означает «библиотека».",
+              "sentence": "The library is open."
+            },
+            {
+              "type": "choose_translation",
+              "word": "cinema",
+              "answer": "кино",
+              "options": [
+                "луна",
+                "торт",
+                "цветок",
+                "кино"
+              ],
+              "explain": "Cinema — кино."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Cars drive down our ___.",
+              "ru": "Машины едут по нашей улице.",
+              "answer": "street",
+              "explain": "Street — улица в городе.",
+              "options": [
+                "hat",
+                "street",
+                "moon",
+                "desk"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We have a picnic in the ___.",
+              "ru": "Мы устраиваем пикник в парке.",
+              "answer": "park",
+              "explain": "Для пикника в городе можно пойти в парк.",
+              "options": [
+                "cup",
+                "hat",
+                "park",
+                "leaf"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "I get money from the ___.",
+              "ru": "Я получаю деньги в банке.",
+              "answer": "bank",
+              "explain": "В этом контексте bank — финансовое учреждение.",
+              "options": [
+                "cloud",
+                "bank",
+                "apple",
+                "rain"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I borrow books from the ___.",
+              "ru": "Я беру книги в библиотеке.",
+              "answer": "library",
+              "explain": "В библиотеке книги можно взять на время.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "We watch films at the ___.",
+              "ru": "Мы смотрим фильмы в кино.",
+              "answer": "cinema",
+              "explain": "At the cinema означает в кинотеатре.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "id": "city_2",
+          "unit": "city",
+          "title": "Как добраться",
+          "intro_words": [
+            "bus_n",
+            "taxi_n",
+            "station_n",
+            "car_n",
+            "bicycle_n"
+          ],
+          "exercises": [
+            {
+              "type": "choose_translation",
+              "word": "bus",
+              "answer": "автобус",
+              "options": [
+                "собака",
+                "автобус",
+                "снег",
+                "чай"
+              ],
+              "explain": "Bus — автобус."
+            },
+            {
+              "type": "context_meaning",
+              "word": "taxi",
+              "answer": "такси",
+              "options": [
+                "такси",
+                "цветок",
+                "кошка",
+                "луна"
+              ],
+              "explain": "В этом предложении taxi означает «такси».",
+              "sentence": "I need a taxi."
+            },
+            {
+              "type": "choose_translation",
+              "word": "station",
+              "answer": "станция",
+              "options": [
+                "цветок",
+                "станция",
+                "кошка",
+                "река"
+              ],
+              "explain": "Station — станция."
+            },
+            {
+              "type": "context_meaning",
+              "word": "car",
+              "answer": "автомобиль",
+              "options": [
+                "снег",
+                "луна",
+                "мяч",
+                "автомобиль"
+              ],
+              "explain": "В этом предложении car означает «автомобиль».",
+              "sentence": "Our car is blue."
+            },
+            {
+              "type": "choose_translation",
+              "word": "bicycle",
+              "answer": "велосипед",
+              "options": [
+                "луна",
+                "собака",
+                "сад",
+                "велосипед"
+              ],
+              "explain": "Bicycle — велосипед."
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "We wait at the ___ stop.",
+              "ru": "Мы ждём на автобусной остановке.",
+              "answer": "bus",
+              "explain": "Bus stop — остановка автобуса.",
+              "options": [
+                "banana",
+                "bus",
+                "leaf",
+                "cake"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "Please call a ___ for me.",
+              "ru": "Пожалуйста, вызовите мне такси.",
+              "answer": "taxi",
+              "explain": "Call a taxi означает вызвать такси.",
+              "options": [
+                "pencil",
+                "banana",
+                "egg",
+                "taxi"
+              ]
+            },
+            {
+              "type": "cloze_choice",
+              "sentence": "The train leaves the ___ at noon.",
+              "ru": "Поезд отправляется со станции в полдень.",
+              "answer": "station",
+              "explain": "Station — место прибытия и отправления поездов.",
+              "options": [
+                "apple",
+                "station",
+                "tree",
+                "leaf"
+              ]
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "My dad drives a red ___.",
+              "ru": "Мой папа водит красный автомобиль.",
+              "answer": "car",
+              "explain": "Drive a car означает водить автомобиль.",
+              "showTranslation": true
+            },
+            {
+              "type": "cloze_typed",
+              "sentence": "I ride my ___ to school.",
+              "ru": "Я езжу в школу на велосипеде.",
+              "answer": "bicycle",
+              "explain": "Ride a bicycle означает ездить на велосипеде.",
+              "showTranslation": true
+            }
+          ]
+        },
+        {
+          "type": "unit_test",
+          "id": "city_test",
+          "unit": "city",
+          "title": "Проверка · Город",
+          "sourceLessons": [
+            "city_1",
+            "city_2"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "grammar_1",
+      "title": "Грамматика A1 · Основы",
+      "lessons": [
+        {
+          "id": "grammar_l1",
+          "unit": "grammar_1",
+          "title": "To be • am, is, are",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Чтобы сказать, кто ты, где ты или как себя чувствуешь, используй глагол be. В настоящем времени его форма зависит от подлежащего."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I",
+                  "am"
+                ],
+                [
+                  "he, she, it",
+                  "is"
+                ],
+                [
+                  "we, you, they",
+                  "are"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I am happy.",
+                  "form": "am",
+                  "ru": "Я счастлив."
+                },
+                {
+                  "en": "She is a doctor.",
+                  "form": "is",
+                  "ru": "Она врач."
+                },
+                {
+                  "en": "We are at home.",
+                  "form": "are",
+                  "ru": "Мы дома."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "По-русски мы говорим «Я дома». По-английски глагол нужен даже в таком коротком предложении."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "I ___ hungry.",
+              "options": [
+                "is",
+                "am",
+                "are"
+              ],
+              "answer": "am",
+              "explain": "С I нужна форма am."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "He ___ ten.",
+              "options": [
+                "is",
+                "am",
+                "are"
+              ],
+              "answer": "is",
+              "explain": "С he ставим is."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "You ___ kind.",
+              "options": [
+                "are",
+                "am",
+                "is"
+              ],
+              "answer": "are",
+              "explain": "С you всегда используем are."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "My books ___ here.",
+              "options": [
+                "is",
+                "am",
+                "are"
+              ],
+              "answer": "are",
+              "explain": "Books во множественном числе."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "My mum at work.",
+              "options": [
+                "My mum are at work.",
+                "My mum am at work.",
+                "My mum is at work."
+              ],
+              "answer": "My mum is at work.",
+              "explain": "После my mum нужен глагол is."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "They tired.",
+              "options": [
+                "They be tired.",
+                "They are tired.",
+                "They am tired."
+              ],
+              "answer": "They are tired.",
+              "explain": "С they нужен глагол are."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Я готов.",
+              "words": [
+                "I",
+                "am",
+                "ready"
+              ],
+              "answers": [
+                "I am ready."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мы друзья.",
+              "words": [
+                "we",
+                "are",
+                "friends"
+              ],
+              "answers": [
+                "We are friends."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l2",
+          "unit": "grammar_1",
+          "title": "Артикли • a, an, the",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Когда впервые называем один предмет, который можно посчитать, ставим a или an. Когда собеседник уже знает, о каком предмете речь, ставим the."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "согласный звук",
+                  "a dog"
+                ],
+                [
+                  "гласный звук",
+                  "an egg"
+                ],
+                [
+                  "знакомый предмет",
+                  "the dog"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I see a cat.",
+                  "form": "a",
+                  "ru": "Я вижу кошку."
+                },
+                {
+                  "en": "She has an orange.",
+                  "form": "an",
+                  "ru": "У неё есть апельсин."
+                },
+                {
+                  "en": "The cat is black.",
+                  "form": "The",
+                  "ru": "Эта кошка чёрная."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Выбирай a или an по первому звуку следующего слова, даже если это прилагательное."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "He eats ___ apple.",
+              "options": [
+                "a",
+                "two",
+                "an"
+              ],
+              "answer": "an",
+              "explain": "Apple начинается с гласного звука."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I need ___ pen.",
+              "options": [
+                "an",
+                "a",
+                "three"
+              ],
+              "answer": "a",
+              "explain": "Pen начинается с согласного звука."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I have a dog. ___ dog is small.",
+              "options": [
+                "An",
+                "The",
+                "These"
+              ],
+              "answer": "The",
+              "explain": "Мы уже знаем, о какой собаке речь."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "It is ___ old car.",
+              "options": [
+                "an",
+                "a",
+                "two"
+              ],
+              "answer": "an",
+              "explain": "Слушай первый звук слова old."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "She is teacher.",
+              "options": [
+                "She is a teacher.",
+                "She is an teacher.",
+                "She is two teacher."
+              ],
+              "answer": "She is a teacher.",
+              "explain": "Перед названием профессии в единственном числе ставим артикль."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He has a umbrella.",
+              "options": [
+                "He has umbrella.",
+                "He has three umbrella.",
+                "He has an umbrella."
+              ],
+              "answer": "He has an umbrella.",
+              "explain": "Umbrella начинается с гласного звука."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мне нужна сумка.",
+              "words": [
+                "I",
+                "need",
+                "a",
+                "bag"
+              ],
+              "answers": [
+                "I need a bag."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Это яйцо.",
+              "words": [
+                "it",
+                "is",
+                "an",
+                "egg"
+              ],
+              "answers": [
+                "It is an egg."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l3",
+          "unit": "grammar_1",
+          "title": "Множественное число",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Для нескольких предметов обычно добавляем к существительному окончание -s. После s, x, sh и ch часто нужно -es. После согласной буквы меняем конечную y на -ies."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "book",
+                  "books"
+                ],
+                [
+                  "box",
+                  "boxes"
+                ],
+                [
+                  "baby",
+                  "babies"
+                ],
+                [
+                  "child",
+                  "children"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I have two dogs.",
+                  "form": "dogs",
+                  "ru": "У меня две собаки."
+                },
+                {
+                  "en": "We need three boxes.",
+                  "form": "boxes",
+                  "ru": "Нам нужны три коробки."
+                },
+                {
+                  "en": "The children are here.",
+                  "form": "children",
+                  "ru": "Дети здесь."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "После гласной букву y сохраняем. У некоторых слов особая форма, её нужно запомнить."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "I see four ___.",
+              "options": [
+                "cats",
+                "cat",
+                "cates"
+              ],
+              "answer": "cats",
+              "explain": "После four нужно множественное число."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "She has two ___.",
+              "options": [
+                "watch",
+                "watchs",
+                "watches"
+              ],
+              "answer": "watches",
+              "explain": "После ch добавляем -es."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We have three ___.",
+              "options": [
+                "babys",
+                "baby",
+                "babies"
+              ],
+              "answer": "babies",
+              "explain": "После согласной y меняем на -ies."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "He has five ___.",
+              "options": [
+                "toyes",
+                "toys",
+                "toy"
+              ],
+              "answer": "toys",
+              "explain": "Перед y стоит гласная o."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "Two bus are late.",
+              "options": [
+                "Two bus is late.",
+                "Two buses are late.",
+                "Two buses is late."
+              ],
+              "answer": "Two buses are late.",
+              "explain": "К bus можно добавить -es."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "I see three childs.",
+              "options": [
+                "I see three children.",
+                "I see three child.",
+                "I see three childrens."
+              ],
+              "answer": "I see three children.",
+              "explain": "Children уже означает несколько детей."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У нас шесть книг.",
+              "words": [
+                "we",
+                "have",
+                "six",
+                "books"
+              ],
+              "answers": [
+                "We have six books."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У неё две кошки.",
+              "words": [
+                "she",
+                "has",
+                "two",
+                "cats"
+              ],
+              "answers": [
+                "She has two cats."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l4",
+          "unit": "grammar_1",
+          "title": "This, that, these, those",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Когда показываешь на предмет, учитывай расстояние и число. Для близкого предмета выбирай this, для далёкого — that."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "рядом • один",
+                  "this"
+                ],
+                [
+                  "вдали • один",
+                  "that"
+                ],
+                [
+                  "рядом • несколько",
+                  "these"
+                ],
+                [
+                  "вдали • несколько",
+                  "those"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "This is my desk.",
+                  "form": "This",
+                  "ru": "Это мой стол."
+                },
+                {
+                  "en": "Those are my shoes.",
+                  "form": "Those",
+                  "ru": "Вон те туфли мои."
+                },
+                {
+                  "en": "These are my keys.",
+                  "form": "These",
+                  "ru": "Это мои ключи."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "С this и that ставь is, с these и those — are."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "___ cup is hot.",
+              "options": [
+                "These",
+                "This",
+                "Those"
+              ],
+              "answer": "This",
+              "explain": "Cup обозначает один предмет."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ trees are tall.",
+              "options": [
+                "Those",
+                "That",
+                "This"
+              ],
+              "answer": "Those",
+              "explain": "Trees обозначает несколько деревьев."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ house is big.",
+              "options": [
+                "That",
+                "These",
+                "Those"
+              ],
+              "answer": "That",
+              "explain": "House в единственном числе."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ shoes are new.",
+              "options": [
+                "This",
+                "That",
+                "These"
+              ],
+              "answer": "These",
+              "explain": "Shoes во множественном числе."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "These is my friends.",
+              "options": [
+                "These am my friends.",
+                "These be my friends.",
+                "These are my friends."
+              ],
+              "answer": "These are my friends.",
+              "explain": "После these ставим are."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "That are my bike.",
+              "options": [
+                "That am my bike.",
+                "That is my bike.",
+                "That be my bike."
+              ],
+              "answer": "That is my bike.",
+              "explain": "С that нужен глагол is."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Это мои ручки.",
+              "words": [
+                "these",
+                "are",
+                "my",
+                "pens"
+              ],
+              "answers": [
+                "These are my pens."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Вон то моя школа.",
+              "words": [
+                "that",
+                "is",
+                "my",
+                "school"
+              ],
+              "answers": [
+                "That is my school."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l5",
+          "unit": "grammar_1",
+          "title": "Кто и чей",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Личное местоимение показывает, кто действует. Перед названием вещи ставим притяжательное слово, чтобы сказать, кому она принадлежит."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I / you",
+                  "my / your"
+                ],
+                [
+                  "he / she / it",
+                  "his / her / its"
+                ],
+                [
+                  "we / they",
+                  "our / their"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "My name is Anna.",
+                  "form": "My",
+                  "ru": "Меня зовут Анна."
+                },
+                {
+                  "en": "She likes music.",
+                  "form": "She",
+                  "ru": "Она любит музыку."
+                },
+                {
+                  "en": "This is their room.",
+                  "form": "their",
+                  "ru": "Это их комната."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Форма зависит от владельца. И для его книги, и для его мяча подходит his."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "___ is my brother.",
+              "options": [
+                "His",
+                "Him",
+                "He"
+              ],
+              "answer": "He",
+              "explain": "Нужно подлежащее he."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ house is white.",
+              "options": [
+                "We",
+                "Our",
+                "Us"
+              ],
+              "answer": "Our",
+              "explain": "Перед house ставим our."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ play tennis.",
+              "options": [
+                "Their",
+                "They",
+                "Them"
+              ],
+              "answer": "They",
+              "explain": "Кто играет? They."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Is this ___ bag?",
+              "options": [
+                "your",
+                "you",
+                "yours"
+              ],
+              "answer": "your",
+              "explain": "Перед bag нужна форма your."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "She sister is seven.",
+              "options": [
+                "Her sister is seven.",
+                "Hers sister is seven.",
+                "She’s sister is seven."
+              ],
+              "answer": "Her sister is seven.",
+              "explain": "Перед sister ставим her."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "Our are a family.",
+              "options": [
+                "Us are a family.",
+                "We is a family.",
+                "We are a family."
+              ],
+              "answer": "We are a family.",
+              "explain": "В начале нужен ответ на вопрос «кто?»."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мой отец любит чай.",
+              "words": [
+                "my",
+                "father",
+                "likes",
+                "tea"
+              ],
+              "answers": [
+                "My father likes tea."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Она читает свою книгу.",
+              "words": [
+                "she",
+                "reads",
+                "her",
+                "book"
+              ],
+              "answers": [
+                "She reads her book."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l6",
+          "unit": "grammar_1",
+          "title": "Have got • что у меня есть",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Чтобы рассказать о своих вещах или семье, используй have got или has got. В вопросе перенеси have или has в начало, а для отрицания добавь not."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I, we, you, they",
+                  "have got"
+                ],
+                [
+                  "he, she, it",
+                  "has got"
+                ],
+                [
+                  "нет",
+                  "haven’t got / hasn’t got"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "We have got a garden.",
+                  "form": "have got",
+                  "ru": "У нас есть сад."
+                },
+                {
+                  "en": "He has got a ball.",
+                  "form": "has got",
+                  "ru": "У него есть мяч."
+                },
+                {
+                  "en": "I haven't got a bike.",
+                  "form": "haven't got",
+                  "ru": "У меня нет велосипеда."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "После has форма got остаётся такой же."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "She ___ got a phone.",
+              "options": [
+                "has",
+                "have",
+                "having"
+              ],
+              "answer": "has",
+              "explain": "С she ставим has."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "They ___ got a car.",
+              "options": [
+                "has",
+                "having",
+                "have"
+              ],
+              "answer": "have",
+              "explain": "С they ставим have."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ you got a pet?",
+              "options": [
+                "Has",
+                "Do",
+                "Have"
+              ],
+              "answer": "Have",
+              "explain": "В начале вопроса перед you ставим Have."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "My cat ___ got green eyes.",
+              "options": [
+                "have",
+                "has",
+                "having"
+              ],
+              "answer": "has",
+              "explain": "Одна кошка соответствует it."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He have got a red hat.",
+              "options": [
+                "He haves got a red hat.",
+                "He has got a red hat.",
+                "He having got a red hat."
+              ],
+              "answer": "He has got a red hat.",
+              "explain": "С he нужен глагол has."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "We hasn't got a dog.",
+              "options": [
+                "We haven't got a dog.",
+                "We don't got a dog.",
+                "We isn't got a dog."
+              ],
+              "answer": "We haven't got a dog.",
+              "explain": "Для отрицания с we нужно haven’t."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У меня есть сестра.",
+              "words": [
+                "I",
+                "have",
+                "got",
+                "a",
+                "sister"
+              ],
+              "answers": [
+                "I have got a sister."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У неё есть кошка?",
+              "words": [
+                "has",
+                "she",
+                "got",
+                "a",
+                "cat"
+              ],
+              "answers": [
+                "Has she got a cat?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_1_test",
+          "unit": "grammar_1",
+          "title": "Основы",
+          "type": "unit_test",
+          "sourceLessons": [
+            "grammar_l1",
+            "grammar_l2",
+            "grammar_l3",
+            "grammar_l4",
+            "grammar_l5",
+            "grammar_l6"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "grammar_2",
+      "title": "Грамматика A1 · Действия и место",
+      "lessons": [
+        {
+          "id": "grammar_l7",
+          "unit": "grammar_2",
+          "title": "Present Simple • привычки",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Для привычек и постоянных действий используем Present Simple. С he, she, it добавляй к глаголу -s или -es. После согласной конечная y меняется на -ies."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I, we, you, they",
+                  "play"
+                ],
+                [
+                  "he, she, it",
+                  "plays"
+                ],
+                [
+                  "go / watch",
+                  "goes / watches"
+                ],
+                [
+                  "study",
+                  "studies"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I walk to school.",
+                  "form": "walk",
+                  "ru": "Я хожу в школу пешком."
+                },
+                {
+                  "en": "He plays tennis.",
+                  "form": "plays",
+                  "ru": "Он играет в теннис."
+                },
+                {
+                  "en": "She studies English.",
+                  "form": "studies",
+                  "ru": "Она учит английский."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Если вместо he стоит имя одного человека, окончание тоже нужно."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "My dad ___ at home.",
+              "options": [
+                "work",
+                "works",
+                "working"
+              ],
+              "answer": "works",
+              "explain": "My dad соответствует he."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "They ___ rice every day.",
+              "options": [
+                "eat",
+                "eats",
+                "eating"
+              ],
+              "answer": "eat",
+              "explain": "После they не добавляем -s."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "She ___ to bed at ten.",
+              "options": [
+                "goes",
+                "go",
+                "going"
+              ],
+              "answer": "goes",
+              "explain": "С she форма go меняется на goes."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We ___ apples.",
+              "options": [
+                "likes",
+                "liking",
+                "like"
+              ],
+              "answer": "like",
+              "explain": "После we нужна основная форма."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He watch TV every evening.",
+              "options": [
+                "He watchs TV every evening.",
+                "He watching TV every evening.",
+                "He watches TV every evening."
+              ],
+              "answer": "He watches TV every evening.",
+              "explain": "После ch добавляем -es."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "My friends lives here.",
+              "options": [
+                "My friends living here.",
+                "My friends live here.",
+                "My friends is live here."
+              ],
+              "answer": "My friends live here.",
+              "explain": "Friends во множественном числе."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мы играем в футбол по воскресеньям.",
+              "words": [
+                "we",
+                "play",
+                "football",
+                "on",
+                "Sundays"
+              ],
+              "answers": [
+                "We play football on Sundays.",
+                "On Sundays we play football."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Она любит собак.",
+              "words": [
+                "she",
+                "likes",
+                "dogs"
+              ],
+              "answers": [
+                "She likes dogs."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l8",
+          "unit": "grammar_2",
+          "title": "Present Simple • отрицание",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Чтобы сказать, что кто-то чего-то не делает, поставь перед глаголом do not или does not. В разговоре их часто сокращают."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I, we, you, they",
+                  "do not → don't"
+                ],
+                [
+                  "he, she, it",
+                  "does not → doesn't"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I don't eat meat.",
+                  "form": "don't eat",
+                  "ru": "Я не ем мясо."
+                },
+                {
+                  "en": "She doesn't swim.",
+                  "form": "doesn't swim",
+                  "ru": "Она не плавает."
+                },
+                {
+                  "en": "They do not work here.",
+                  "form": "do not work",
+                  "ru": "Они здесь не работают."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "После doesn't глагол теряет окончание -s. Оно уже есть в does."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "He ___ like milk.",
+              "options": [
+                "don't",
+                "aren't",
+                "doesn't"
+              ],
+              "answer": "doesn't",
+              "explain": "С he выбираем doesn't."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I ___ play tennis.",
+              "options": [
+                "doesn't",
+                "don't",
+                "am not"
+              ],
+              "answer": "don't",
+              "explain": "С I ставим don't."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "My brother doesn't ___ coffee.",
+              "options": [
+                "drinks",
+                "drink",
+                "drinking"
+              ],
+              "answer": "drink",
+              "explain": "После doesn't нужна основная форма."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We ___ watch TV.",
+              "options": [
+                "don't",
+                "doesn't",
+                "aren't"
+              ],
+              "answer": "don't",
+              "explain": "Для we выбираем don't."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "She doesn't reads books.",
+              "options": [
+                "She doesn't read books.",
+                "She doesn't reading books.",
+                "She doesn't to read books."
+              ],
+              "answer": "She doesn't read books.",
+              "explain": "После doesn't убираем -s."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "They not eat fish.",
+              "options": [
+                "They doesn't eat fish.",
+                "They isn't eat fish.",
+                "They don't eat fish."
+              ],
+              "answer": "They don't eat fish.",
+              "explain": "С they нужен вспомогательный глагол do."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Я не люблю холодную воду.",
+              "words": [
+                "I",
+                "do",
+                "not",
+                "like",
+                "cold",
+                "water"
+              ],
+              "answers": [
+                "I do not like cold water."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Он не играет в шахматы.",
+              "words": [
+                "he",
+                "doesn't",
+                "play",
+                "chess"
+              ],
+              "answers": [
+                "He doesn't play chess."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l9",
+          "unit": "grammar_2",
+          "title": "Present Simple • вопросы",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "В начале общего вопроса поставь Do или Does, затем назови того, кто выполняет действие, и добавь глагол без окончания."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I, we, you, they",
+                  "Do … play?"
+                ],
+                [
+                  "he, she, it",
+                  "Does … play?"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "Do you like tea?",
+                  "form": "Do",
+                  "ru": "Ты любишь чай?"
+                },
+                {
+                  "en": "Does he work here?",
+                  "form": "Does",
+                  "ru": "Он здесь работает?"
+                },
+                {
+                  "en": "Where do they live?",
+                  "form": "do",
+                  "ru": "Где они живут?"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Если есть вопросительное слово where или when, оно стоит перед do или does."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "___ she play football?",
+              "options": [
+                "Does",
+                "Do",
+                "Is"
+              ],
+              "answer": "Does",
+              "explain": "С she вопрос начинается с Does."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ you speak English?",
+              "options": [
+                "Does",
+                "Are",
+                "Do"
+              ],
+              "answer": "Do",
+              "explain": "С you используем Do."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Does he ___ cats?",
+              "options": [
+                "likes",
+                "liking",
+                "like"
+              ],
+              "answer": "like",
+              "explain": "После does нужна основная форма."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Where ___ your parents work?",
+              "options": [
+                "does",
+                "do",
+                "are"
+              ],
+              "answer": "do",
+              "explain": "Parents во множественном числе."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "Does she eats bread?",
+              "options": [
+                "Does she eating bread?",
+                "Does she eat bread?",
+                "Does she to eat bread?"
+              ],
+              "answer": "Does she eat bread?",
+              "explain": "После does ставим eat."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "Does they live in London?",
+              "options": [
+                "Do they live in London?",
+                "Is they live in London?",
+                "Am they live in London?"
+              ],
+              "answer": "Do they live in London?",
+              "explain": "С they выбираем Do."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Ты читаешь книги?",
+              "words": [
+                "do",
+                "you",
+                "read",
+                "books"
+              ],
+              "answers": [
+                "Do you read books?"
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Где работает твоя мама?",
+              "words": [
+                "where",
+                "does",
+                "your",
+                "mum",
+                "work"
+              ],
+              "answers": [
+                "Where does your mum work?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l10",
+          "unit": "grammar_2",
+          "title": "There is и there are",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Когда говорим, что где-то что-то есть, начинаем с there is или there are. Затем называем предмет и место."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "один предмет",
+                  "there is"
+                ],
+                [
+                  "несколько",
+                  "there are"
+                ],
+                [
+                  "вещество",
+                  "there is"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "There is a cup on the table.",
+                  "form": "There is",
+                  "ru": "На столе чашка."
+                },
+                {
+                  "en": "There are two beds here.",
+                  "form": "There are",
+                  "ru": "Здесь две кровати."
+                },
+                {
+                  "en": "Is there a park nearby?",
+                  "form": "Is there",
+                  "ru": "Поблизости есть парк?"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "В вопросе ставь is или are перед there."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "There ___ a shop here.",
+              "options": [
+                "are",
+                "is",
+                "am"
+              ],
+              "answer": "is",
+              "explain": "A shop означает один магазин."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "There ___ four chairs in the room.",
+              "options": [
+                "are",
+                "is",
+                "am"
+              ],
+              "answer": "are",
+              "explain": "Four chairs во множественном числе."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "There ___ milk in the fridge.",
+              "options": [
+                "is",
+                "are",
+                "am"
+              ],
+              "answer": "is",
+              "explain": "Milk здесь неисчисляемое."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ there any books on the desk?",
+              "options": [
+                "Is",
+                "Am",
+                "Are"
+              ],
+              "answer": "Are",
+              "explain": "С books нужен глагол are."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "There a dog in the garden.",
+              "options": [
+                "There are a dog in the garden.",
+                "There am a dog in the garden.",
+                "There is a dog in the garden."
+              ],
+              "answer": "There is a dog in the garden.",
+              "explain": "Перед a dog требуется is."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "There is two windows in my room.",
+              "options": [
+                "There am two windows in my room.",
+                "There are two windows in my room.",
+                "There be two windows in my room."
+              ],
+              "answer": "There are two windows in my room.",
+              "explain": "С two windows ставим are."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "На кровати кошка.",
+              "words": [
+                "there",
+                "is",
+                "a",
+                "cat",
+                "on",
+                "the",
+                "bed"
+              ],
+              "answers": [
+                "There is a cat on the bed."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Здесь есть банк?",
+              "words": [
+                "is",
+                "there",
+                "a",
+                "bank",
+                "here"
+              ],
+              "answers": [
+                "Is there a bank here?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l11",
+          "unit": "grammar_2",
+          "title": "Can • умения",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Can показывает, что кто-то умеет или может что-то сделать. Для всех лиц форма одна. В вопросе ставь can перед подлежащим."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "умею",
+                  "can swim"
+                ],
+                [
+                  "не умею",
+                  "can't swim"
+                ],
+                [
+                  "вопрос",
+                  "Can you swim?"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I can sing.",
+                  "form": "can sing",
+                  "ru": "Я умею петь."
+                },
+                {
+                  "en": "He can't drive.",
+                  "form": "can't drive",
+                  "ru": "Он не умеет водить."
+                },
+                {
+                  "en": "Can you dance?",
+                  "form": "Can you dance",
+                  "ru": "Ты умеешь танцевать?"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Сразу после can ставим глагол без to и без окончания -s."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "She can ___ fast.",
+              "options": [
+                "runs",
+                "to run",
+                "run"
+              ],
+              "answer": "run",
+              "explain": "После can нужна основная форма."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "They ___ swim.",
+              "options": [
+                "cans",
+                "can",
+                "to can"
+              ],
+              "answer": "can",
+              "explain": "Форма can не меняется."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Can he ___ rice?",
+              "options": [
+                "cooks",
+                "cook",
+                "cooking"
+              ],
+              "answer": "cook",
+              "explain": "В вопросе после he нужен cook."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I can't ___ you.",
+              "options": [
+                "see",
+                "to see",
+                "seeing"
+              ],
+              "answer": "see",
+              "explain": "После can't не ставим to."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He cans read.",
+              "options": [
+                "He can read.",
+                "He is can read.",
+                "He can to read."
+              ],
+              "answer": "He can read.",
+              "explain": "С he к can не добавляем -s."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "We can to help you.",
+              "options": [
+                "We can helps you.",
+                "We can helping you.",
+                "We can help you."
+              ],
+              "answer": "We can help you.",
+              "explain": "После can ставим help."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Ты умеешь плавать?",
+              "words": [
+                "can",
+                "you",
+                "swim"
+              ],
+              "answers": [
+                "Can you swim?"
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Я умею играть на гитаре.",
+              "words": [
+                "I",
+                "can",
+                "play",
+                "the",
+                "guitar"
+              ],
+              "answers": [
+                "I can play the guitar."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l12",
+          "unit": "grammar_2",
+          "title": "Предлоги места",
+          "level": "A1",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "In означает «внутри», on — «на поверхности», under — «под», next to — «рядом с». Для адреса или места как точки часто используем at."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "внутри",
+                  "in a box"
+                ],
+                [
+                  "на поверхности",
+                  "on a desk"
+                ],
+                [
+                  "под",
+                  "under a chair"
+                ],
+                [
+                  "рядом с",
+                  "next to a shop"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "The key is in my bag.",
+                  "form": "in",
+                  "ru": "Ключ у меня в сумке."
+                },
+                {
+                  "en": "The cat is under the bed.",
+                  "form": "under",
+                  "ru": "Кошка под кроватью."
+                },
+                {
+                  "en": "The book is on the desk.",
+                  "form": "on",
+                  "ru": "Книга на парте."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "В выражении at home артикль не нужен. В next to оба слова важны."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "The school is next ___ the park.",
+              "options": [
+                "to",
+                "at",
+                "on"
+              ],
+              "answer": "to",
+              "explain": "Рядом с чем-то — next to."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "My parents are ___ home.",
+              "options": [
+                "to",
+                "of",
+                "at"
+              ],
+              "answer": "at",
+              "explain": "Дома — at home."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We live ___ a small town.",
+              "options": [
+                "to",
+                "of",
+                "in"
+              ],
+              "answer": "in",
+              "explain": "В городе — in a town."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "The picture is ___ the wall.",
+              "options": [
+                "to",
+                "on",
+                "of"
+              ],
+              "answer": "on",
+              "explain": "На поверхности стены — on the wall."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "The bank is next the shop.",
+              "options": [
+                "The bank is next of the shop.",
+                "The bank is next to the shop.",
+                "The bank is next at the shop."
+              ],
+              "answer": "The bank is next to the shop.",
+              "explain": "После next нужен предлог to."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "My shoes are under of the bed.",
+              "options": [
+                "My shoes are under to the bed.",
+                "My shoes are under the bed.",
+                "My shoes are under at the bed."
+              ],
+              "answer": "My shoes are under the bed.",
+              "explain": "Между under и the bed не нужен второй предлог."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мяч под столом.",
+              "words": [
+                "the",
+                "ball",
+                "is",
+                "under",
+                "the",
+                "table"
+              ],
+              "answers": [
+                "The ball is under the table."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Ручка в коробке.",
+              "words": [
+                "the",
+                "pen",
+                "is",
+                "in",
+                "the",
+                "box"
+              ],
+              "answers": [
+                "The pen is in the box."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_2_test",
+          "unit": "grammar_2",
+          "title": "Действия и место",
+          "type": "unit_test",
+          "sourceLessons": [
+            "grammar_l7",
+            "grammar_l8",
+            "grammar_l9",
+            "grammar_l10",
+            "grammar_l11",
+            "grammar_l12"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    },
+    {
+      "id": "grammar_3",
+      "title": "Грамматика A2 · Время и сравнения",
+      "lessons": [
+        {
+          "id": "grammar_l13",
+          "unit": "grammar_3",
+          "title": "Предлоги времени",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Перед точным временем ставь at. С днями недели и датами используй on. С месяцами, годами и временами года выбирай in."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "точное время",
+                  "at six"
+                ],
+                [
+                  "день",
+                  "on Friday"
+                ],
+                [
+                  "месяц",
+                  "in May"
+                ],
+                [
+                  "сезон",
+                  "in winter"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I get up at seven.",
+                  "form": "at",
+                  "ru": "Я встаю в семь."
+                },
+                {
+                  "en": "We meet on Monday.",
+                  "form": "on",
+                  "ru": "Мы встречаемся в понедельник."
+                },
+                {
+                  "en": "It is hot in summer.",
+                  "form": "in",
+                  "ru": "Летом жарко."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Для частей дня обычно подходит in, но ночью — at night."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "Lunch is ___ twelve o'clock.",
+              "options": [
+                "on",
+                "at",
+                "in"
+              ],
+              "answer": "at",
+              "explain": "Перед точным временем ставим at."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "My birthday is ___ June.",
+              "options": [
+                "in",
+                "at",
+                "on"
+              ],
+              "answer": "in",
+              "explain": "С месяцем используем in."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "The lesson is ___ Tuesday.",
+              "options": [
+                "on",
+                "at",
+                "in"
+              ],
+              "answer": "on",
+              "explain": "Перед днём недели ставим on."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I read ___ the evening.",
+              "options": [
+                "on",
+                "at",
+                "in"
+              ],
+              "answer": "in",
+              "explain": "Вечером — in the evening."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "We sleep in night.",
+              "options": [
+                "We sleep on night.",
+                "We sleep to night.",
+                "We sleep at night."
+              ],
+              "answer": "We sleep at night.",
+              "explain": "Ночью — at night."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "School starts on September.",
+              "options": [
+                "School starts at September.",
+                "School starts in September.",
+                "School starts to September."
+              ],
+              "answer": "School starts in September.",
+              "explain": "Перед названием месяца ставим in."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Вечеринка в субботу.",
+              "words": [
+                "the",
+                "party",
+                "is",
+                "on",
+                "Saturday"
+              ],
+              "answers": [
+                "The party is on Saturday."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мы завтракаем в восемь.",
+              "words": [
+                "we",
+                "have",
+                "breakfast",
+                "at",
+                "eight"
+              ],
+              "answers": [
+                "We have breakfast at eight.",
+                "At eight we have breakfast."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l14",
+          "unit": "grammar_3",
+          "title": "Present Continuous",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Для действия, которое происходит сейчас, используй am, is или are и глагол с окончанием -ing."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I",
+                  "am reading"
+                ],
+                [
+                  "he, she, it",
+                  "is reading"
+                ],
+                [
+                  "we, you, they",
+                  "are reading"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I am cooking.",
+                  "form": "am cooking",
+                  "ru": "Я сейчас готовлю."
+                },
+                {
+                  "en": "He is running.",
+                  "form": "is running",
+                  "ru": "Он сейчас бежит."
+                },
+                {
+                  "en": "We are writing.",
+                  "form": "are writing",
+                  "ru": "Мы сейчас пишем."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Перед -ing конечная немая e обычно исчезает. В коротких словах вроде run последняя согласная удваивается."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "She ___ sleeping now.",
+              "options": [
+                "am",
+                "are",
+                "is"
+              ],
+              "answer": "is",
+              "explain": "С she ставим is."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "They are ___ outside.",
+              "options": [
+                "play",
+                "playing",
+                "plays"
+              ],
+              "answer": "playing",
+              "explain": "После are для действия сейчас нужна форма с -ing."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "I ___ making tea.",
+              "options": [
+                "is",
+                "am",
+                "are"
+              ],
+              "answer": "am",
+              "explain": "С I нужен глагол am."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "The baby is ___.",
+              "options": [
+                "crying",
+                "cry",
+                "cries"
+              ],
+              "answer": "crying",
+              "explain": "К cry добавляем -ing."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "We watching a film.",
+              "options": [
+                "We are watching a film.",
+                "We is watching a film.",
+                "We am watching a film."
+              ],
+              "answer": "We are watching a film.",
+              "explain": "Перед watching с we нужно are."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He is swim now.",
+              "options": [
+                "He is swiming now.",
+                "He is swims now.",
+                "He is swimming now."
+              ],
+              "answer": "He is swimming now.",
+              "explain": "В swim удваиваем m перед -ing."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Я мою руки.",
+              "words": [
+                "I",
+                "am",
+                "washing",
+                "my",
+                "hands"
+              ],
+              "answers": [
+                "I am washing my hands."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Они едят пиццу.",
+              "words": [
+                "they",
+                "are",
+                "eating",
+                "pizza"
+              ],
+              "answers": [
+                "They are eating pizza."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l15",
+          "unit": "grammar_3",
+          "title": "Past Simple • was и were",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Чтобы описать состояние или место в прошлом, замени am и is на was, а are на were."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "I, he, she, it",
+                  "was"
+                ],
+                [
+                  "you, we, they",
+                  "were"
+                ],
+                [
+                  "отрицание",
+                  "wasn't / weren't"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "I was tired yesterday.",
+                  "form": "was",
+                  "ru": "Вчера я устал."
+                },
+                {
+                  "en": "They were at school.",
+                  "form": "were",
+                  "ru": "Они были в школе."
+                },
+                {
+                  "en": "Were you there?",
+                  "form": "Were",
+                  "ru": "Ты там был?"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Для вопроса перенеси was или were в начало. Дополнительный глагол did не нужен."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "She ___ at home yesterday.",
+              "options": [
+                "was",
+                "were",
+                "be"
+              ],
+              "answer": "was",
+              "explain": "С she в прошлом ставим was."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We ___ happy then.",
+              "options": [
+                "was",
+                "be",
+                "were"
+              ],
+              "answer": "were",
+              "explain": "С we нужна форма were."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "___ you busy yesterday?",
+              "options": [
+                "Was",
+                "Did",
+                "Were"
+              ],
+              "answer": "Were",
+              "explain": "С you вопрос начинается с Were."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "It ___ cold last night.",
+              "options": [
+                "were",
+                "was",
+                "did"
+              ],
+              "answer": "was",
+              "explain": "С it используем was."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "I were ill yesterday.",
+              "options": [
+                "I did ill yesterday.",
+                "I was ill yesterday.",
+                "I am ill yesterday."
+              ],
+              "answer": "I was ill yesterday.",
+              "explain": "Вчера — прошлое время, с I ставим was."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "The children was hungry.",
+              "options": [
+                "The children were hungry.",
+                "The children did hungry.",
+                "The children be hungry."
+              ],
+              "answer": "The children were hungry.",
+              "explain": "Children во множественном числе."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Он был в парке.",
+              "words": [
+                "he",
+                "was",
+                "in",
+                "the",
+                "park"
+              ],
+              "answers": [
+                "He was in the park."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Они были дома?",
+              "words": [
+                "were",
+                "they",
+                "at",
+                "home"
+              ],
+              "answers": [
+                "Were they at home?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l16",
+          "unit": "grammar_3",
+          "title": "Past Simple • правильные глаголы",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Для завершённого действия в прошлом к правильному глаголу добавляй -ed. Если на конце уже есть e, добавь только -d. После согласной y меняется на -ied."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "play",
+                  "played"
+                ],
+                [
+                  "like",
+                  "liked"
+                ],
+                [
+                  "study",
+                  "studied"
+                ],
+                [
+                  "stop",
+                  "stopped"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "We played tennis yesterday.",
+                  "form": "played",
+                  "ru": "Вчера мы играли в теннис."
+                },
+                {
+                  "en": "She liked the film.",
+                  "form": "liked",
+                  "ru": "Ей понравился фильм."
+                },
+                {
+                  "en": "He studied French.",
+                  "form": "studied",
+                  "ru": "Он учил французский."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "В вопросе с did и в отрицании с didn't используй начальную форму."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "I ___ home yesterday.",
+              "options": [
+                "walk",
+                "walked",
+                "walking"
+              ],
+              "answer": "walked",
+              "explain": "К walk добавляем -ed."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "She ___ the door last night.",
+              "options": [
+                "opened",
+                "opens",
+                "opening"
+              ],
+              "answer": "opened",
+              "explain": "Для прошлого к open добавляем -ed."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Did you ___ the game?",
+              "options": [
+                "watch",
+                "watched",
+                "watching"
+              ],
+              "answer": "watch",
+              "explain": "После did используем watch."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "He didn't ___ me.",
+              "options": [
+                "called",
+                "calling",
+                "call"
+              ],
+              "answer": "call",
+              "explain": "После didn't нужна основная форма."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "We visit our friends yesterday.",
+              "options": [
+                "We visiting our friends yesterday.",
+                "We visits our friends yesterday.",
+                "We visited our friends yesterday."
+              ],
+              "answer": "We visited our friends yesterday.",
+              "explain": "К visit добавляем -ed."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "The bus stoped here yesterday.",
+              "options": [
+                "The bus stops here yesterday.",
+                "The bus stopped here yesterday.",
+                "The bus stopping here yesterday."
+              ],
+              "answer": "The bus stopped here yesterday.",
+              "explain": "В stop удваиваем p перед -ed."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Я убрал свою комнату.",
+              "words": [
+                "I",
+                "cleaned",
+                "my",
+                "room"
+              ],
+              "answers": [
+                "I cleaned my room."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Тебе понравилась книга?",
+              "words": [
+                "did",
+                "you",
+                "like",
+                "the",
+                "book"
+              ],
+              "answers": [
+                "Did you like the book?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l17",
+          "unit": "grammar_3",
+          "title": "Past Simple • неправильные глаголы",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "У неправильных глаголов особая форма прошедшего времени. Учи её вместе с начальной формой."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "go / come",
+                  "went / came"
+                ],
+                [
+                  "see / eat",
+                  "saw / ate"
+                ],
+                [
+                  "buy / take",
+                  "bought / took"
+                ],
+                [
+                  "have / get",
+                  "had / got"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "She went home.",
+                  "form": "went",
+                  "ru": "Она пошла домой."
+                },
+                {
+                  "en": "I saw a bird.",
+                  "form": "saw",
+                  "ru": "Я увидел птицу."
+                },
+                {
+                  "en": "They ate lunch.",
+                  "form": "ate",
+                  "ru": "Они пообедали."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "После did или didn't возвращай начальную форму даже у неправильных глаголов."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "We ___ to the park yesterday.",
+              "options": [
+                "goed",
+                "going",
+                "went"
+              ],
+              "answer": "went",
+              "explain": "Прошедшая форма go — went."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "He ___ a bike last week.",
+              "options": [
+                "buyed",
+                "bought",
+                "buying"
+              ],
+              "answer": "bought",
+              "explain": "Прошедшая форма buy — bought."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "She ___ my bag yesterday.",
+              "options": [
+                "taked",
+                "took",
+                "taking"
+              ],
+              "answer": "took",
+              "explain": "Прошедшая форма take — took."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Did they ___ home?",
+              "options": [
+                "come",
+                "came",
+                "coming"
+              ],
+              "answer": "come",
+              "explain": "После did ставим come."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "I haved a cold last week.",
+              "options": [
+                "I had a cold last week.",
+                "I having a cold last week.",
+                "I has a cold last week."
+              ],
+              "answer": "I had a cold last week.",
+              "explain": "Прошедшая форма have — had."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "He didn't saw the bus.",
+              "options": [
+                "He didn't seen the bus.",
+                "He didn't seeing the bus.",
+                "He didn't see the bus."
+              ],
+              "answer": "He didn't see the bus.",
+              "explain": "После didn't нужна форма see."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Мы ели рыбу.",
+              "words": [
+                "we",
+                "ate",
+                "fish"
+              ],
+              "answers": [
+                "We ate fish."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Она получила письмо.",
+              "words": [
+                "she",
+                "got",
+                "a",
+                "letter"
+              ],
+              "answers": [
+                "She got a letter."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l18",
+          "unit": "grammar_3",
+          "title": "Much, many, some, any",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Many относится к предметам, которые можно посчитать, much — к неисчисляемым. Чтобы сказать «немного» или «несколько», в утверждении часто используют some, в вопросе или отрицании — any."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "сколько штук",
+                  "how many"
+                ],
+                [
+                  "какое количество",
+                  "how much"
+                ],
+                [
+                  "есть немного",
+                  "some"
+                ],
+                [
+                  "совсем нет",
+                  "not … any"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "How many eggs do we need?",
+                  "form": "many",
+                  "ru": "Сколько яиц нам нужно?"
+                },
+                {
+                  "en": "I have some bread.",
+                  "form": "some",
+                  "ru": "У меня есть немного хлеба."
+                },
+                {
+                  "en": "We don't have any milk.",
+                  "form": "any",
+                  "ru": "У нас совсем нет молока."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "В предложении угощения или просьбе можно использовать some даже в вопросе."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "How ___ water do you drink?",
+              "options": [
+                "much",
+                "many",
+                "any"
+              ],
+              "answer": "much",
+              "explain": "Water здесь неисчисляемое."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "How ___ apples are there?",
+              "options": [
+                "much",
+                "some",
+                "many"
+              ],
+              "answer": "many",
+              "explain": "Яблоки можно посчитать."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "There is ___ rice in the bowl.",
+              "options": [
+                "many",
+                "a",
+                "some"
+              ],
+              "answer": "some",
+              "explain": "Rice здесь неисчисляемое, нужно some."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "We don't have ___ chairs at all.",
+              "options": [
+                "much",
+                "any",
+                "a"
+              ],
+              "answer": "any",
+              "explain": "При полном отсутствии используем not … any."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "How much friends do you have?",
+              "options": [
+                "How any friends do you have?",
+                "How many friends do you have?",
+                "How some friends do you have?"
+              ],
+              "answer": "How many friends do you have?",
+              "explain": "Друзей можно посчитать."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "How many sugar do you need?",
+              "options": [
+                "How much sugar do you need?",
+                "How any sugar do you need?",
+                "How some sugar do you need?"
+              ],
+              "answer": "How much sugar do you need?",
+              "explain": "Sugar здесь неисчисляемое."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У меня есть немного сыра.",
+              "words": [
+                "I",
+                "have",
+                "some",
+                "cheese"
+              ],
+              "answers": [
+                "I have some cheese."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "У них нет денег.",
+              "words": [
+                "they",
+                "don't",
+                "have",
+                "any",
+                "money"
+              ],
+              "answers": [
+                "They don't have any money."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_l19",
+          "unit": "grammar_3",
+          "title": "Сравнительная степень",
+          "level": "A2",
+          "type": "grammar",
+          "explanation": [
+            {
+              "type": "text",
+              "text": "Для сравнения двух предметов добавь к короткому прилагательному -er. Перед длинным обычно ставь more. Второй предмет вводи словом than."
+            },
+            {
+              "type": "table",
+              "rows": [
+                [
+                  "old",
+                  "older"
+                ],
+                [
+                  "big",
+                  "bigger"
+                ],
+                [
+                  "easy",
+                  "easier"
+                ],
+                [
+                  "expensive",
+                  "more expensive"
+                ],
+                [
+                  "good / bad",
+                  "better / worse"
+                ]
+              ]
+            },
+            {
+              "type": "examples",
+              "items": [
+                {
+                  "en": "Tom is taller than Sam.",
+                  "form": "taller",
+                  "ru": "Том выше Сэма."
+                },
+                {
+                  "en": "This test is easier.",
+                  "form": "easier",
+                  "ru": "Этот тест легче."
+                },
+                {
+                  "en": "My bike is more expensive.",
+                  "form": "more expensive",
+                  "ru": "Мой велосипед дороже."
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Не ставь more перед формой с -er. В big удваивается g, а в easy буква y меняется на i."
+            }
+          ],
+          "exercises": [
+            {
+              "type": "choose_form",
+              "sentence": "My brother is ___ than me.",
+              "options": [
+                "old",
+                "older",
+                "oldest"
+              ],
+              "answer": "older",
+              "explain": "Перед than нужна сравнительная степень."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "This box is ___ than that one.",
+              "options": [
+                "bigger",
+                "biger",
+                "biggest"
+              ],
+              "answer": "bigger",
+              "explain": "В big удваивается g."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "This book is ___ than that one.",
+              "options": [
+                "more interesting",
+                "interesting",
+                "most interesting"
+              ],
+              "answer": "more interesting",
+              "explain": "С длинным interesting используем more."
+            },
+            {
+              "type": "choose_form",
+              "sentence": "Today is ___ than yesterday.",
+              "options": [
+                "good",
+                "best",
+                "better"
+              ],
+              "answer": "better",
+              "explain": "Сравнительная форма good — better."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "This car is more faster than mine.",
+              "options": [
+                "This car is fast than mine.",
+                "This car is fastest than mine.",
+                "This car is faster than mine."
+              ],
+              "answer": "This car is faster than mine.",
+              "explain": "Для fast достаточно окончания -er."
+            },
+            {
+              "type": "fix_mistake",
+              "sentence": "My bag is heavyer than yours.",
+              "options": [
+                "My bag is more heavier than yours.",
+                "My bag is heavier than yours.",
+                "My bag is heaviest than yours."
+              ],
+              "answer": "My bag is heavier than yours.",
+              "explain": "В heavy меняем y на i перед -er."
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Она моложе меня.",
+              "words": [
+                "she",
+                "is",
+                "younger",
+                "than",
+                "me"
+              ],
+              "answers": [
+                "She is younger than me."
+              ]
+            },
+            {
+              "type": "build_sentence",
+              "ru": "Здесь теплее.",
+              "words": [
+                "it",
+                "is",
+                "warmer",
+                "here"
+              ],
+              "answers": [
+                "It is warmer here.",
+                "Here it is warmer."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grammar_3_test",
+          "unit": "grammar_3",
+          "title": "Время и сравнения",
+          "type": "unit_test",
+          "sourceLessons": [
+            "grammar_l13",
+            "grammar_l14",
+            "grammar_l15",
+            "grammar_l16",
+            "grammar_l17",
+            "grammar_l18",
+            "grammar_l19"
+          ],
+          "questionCount": 12,
+          "passPercent": 80
+        }
+      ]
+    }
+  ]
+}

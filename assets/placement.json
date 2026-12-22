@@ -1,0 +1,290 @@
+[
+  {
+    "level": "A1",
+    "type": "choose_translation",
+    "prompt": "apple",
+    "options": [
+      "яблоко",
+      "груша",
+      "слива",
+      "лимон"
+    ],
+    "answer": "яблоко"
+  },
+  {
+    "level": "A1",
+    "type": "choose_translation",
+    "prompt": "window",
+    "options": [
+      "стена",
+      "дверь",
+      "пол",
+      "окно"
+    ],
+    "answer": "окно"
+  },
+  {
+    "level": "A1",
+    "type": "choose_translation",
+    "prompt": "sister",
+    "options": [
+      "дочь",
+      "мама",
+      "сестра",
+      "бабушка"
+    ],
+    "answer": "сестра"
+  },
+  {
+    "level": "A1",
+    "type": "choose_translation",
+    "prompt": "yellow",
+    "options": [
+      "синий",
+      "белый",
+      "жёлтый",
+      "зелёный"
+    ],
+    "answer": "жёлтый"
+  },
+  {
+    "level": "A1",
+    "type": "cloze_choice",
+    "prompt": "I drink ___ when I am thirsty.",
+    "options": [
+      "bread",
+      "water",
+      "cheese",
+      "salt"
+    ],
+    "answer": "water"
+  },
+  {
+    "level": "A1",
+    "type": "cloze_choice",
+    "prompt": "We use our ears to ___.",
+    "options": [
+      "hear",
+      "see",
+      "read",
+      "write"
+    ],
+    "answer": "hear"
+  },
+  {
+    "level": "A1",
+    "type": "cloze_choice",
+    "prompt": "There are seven days in a ___.",
+    "options": [
+      "week",
+      "month",
+      "year",
+      "day"
+    ],
+    "answer": "week"
+  },
+  {
+    "level": "A1",
+    "type": "cloze_choice",
+    "prompt": "I wear ___ on my feet.",
+    "options": [
+      "gloves",
+      "hats",
+      "shirts",
+      "shoes"
+    ],
+    "answer": "shoes"
+  },
+  {
+    "level": "A2",
+    "type": "choose_translation",
+    "prompt": "luggage",
+    "options": [
+      "очередь",
+      "поездка",
+      "багаж",
+      "граница"
+    ],
+    "answer": "багаж"
+  },
+  {
+    "level": "A2",
+    "type": "choose_translation",
+    "prompt": "borrow",
+    "options": [
+      "подарить",
+      "продать",
+      "взять взаймы",
+      "заработать"
+    ],
+    "answer": "взять взаймы"
+  },
+  {
+    "level": "A2",
+    "type": "choose_translation",
+    "prompt": "crowded",
+    "options": [
+      "далёкий",
+      "переполненный",
+      "пустой",
+      "безопасный"
+    ],
+    "answer": "переполненный"
+  },
+  {
+    "level": "A2",
+    "type": "choose_translation",
+    "prompt": "appointment",
+    "options": [
+      "назначенная встреча",
+      "отпуск",
+      "покупка",
+      "подарок"
+    ],
+    "answer": "назначенная встреча"
+  },
+  {
+    "level": "A2",
+    "type": "cloze_choice",
+    "prompt": "I missed the bus, so I had to ___ for the next one.",
+    "options": [
+      "wait",
+      "lend",
+      "spend",
+      "repair"
+    ],
+    "answer": "wait"
+  },
+  {
+    "level": "A2",
+    "type": "cloze_choice",
+    "prompt": "At the gate, show your ___ with your seat number and flight details.",
+    "options": [
+      "shopping list",
+      "recipe",
+      "menu",
+      "boarding pass"
+    ],
+    "answer": "boarding pass"
+  },
+  {
+    "level": "A2",
+    "type": "cloze_choice",
+    "prompt": "Please ___ the lights before you leave the empty room.",
+    "options": [
+      "put on",
+      "look up",
+      "turn off",
+      "fill in"
+    ],
+    "answer": "turn off"
+  },
+  {
+    "level": "A2",
+    "type": "cloze_choice",
+    "prompt": "This coat is too small. Can I try a larger ___?",
+    "options": [
+      "price",
+      "colour",
+      "size",
+      "pocket"
+    ],
+    "answer": "size"
+  },
+  {
+    "level": "B1",
+    "type": "choose_translation",
+    "prompt": "reliable",
+    "options": [
+      "рассеянный",
+      "надёжный",
+      "сомнительный",
+      "временный"
+    ],
+    "answer": "надёжный"
+  },
+  {
+    "level": "B1",
+    "type": "choose_translation",
+    "prompt": "achievement",
+    "options": [
+      "достижение",
+      "препятствие",
+      "обязанность",
+      "разочарование"
+    ],
+    "answer": "достижение"
+  },
+  {
+    "level": "B1",
+    "type": "choose_translation",
+    "prompt": "avoid",
+    "options": [
+      "избегать",
+      "предполагать",
+      "поддерживать",
+      "позволять"
+    ],
+    "answer": "избегать"
+  },
+  {
+    "level": "B1",
+    "type": "choose_translation",
+    "prompt": "despite",
+    "options": [
+      "благодаря",
+      "вместо",
+      "согласно",
+      "несмотря на"
+    ],
+    "answer": "несмотря на"
+  },
+  {
+    "level": "B1",
+    "type": "cloze_choice",
+    "prompt": "We had to ___ the match until Friday because of heavy rain.",
+    "options": [
+      "replace",
+      "borrow",
+      "postpone",
+      "contain"
+    ],
+    "answer": "postpone"
+  },
+  {
+    "level": "B1",
+    "type": "cloze_choice",
+    "prompt": "I look forward to ___ you again.",
+    "options": [
+      "see",
+      "saw",
+      "seeing",
+      "seen"
+    ],
+    "answer": "seeing"
+  },
+  {
+    "level": "B1",
+    "type": "cloze_choice",
+    "prompt": "We need to ___ a solution to this problem.",
+    "options": [
+      "run out of",
+      "come up with",
+      "look down on",
+      "break into"
+    ],
+    "answer": "come up with"
+  },
+  {
+    "level": "B1",
+    "type": "cloze_choice",
+    "prompt": "You can borrow my bicycle as ___ as you bring it back tonight.",
+    "options": [
+      "tall",
+      "long",
+      "near",
+      "wide"
+    ],
+    "answer": "long"
+  }
+]

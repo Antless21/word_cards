@@ -1,0 +1,701 @@
+[
+  {
+    "id": "cafe",
+    "title": "В кафе",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Бариста",
+        "en": "Good morning! What would you like?",
+        "ru": "Доброе утро! Что будете заказывать?",
+        "highlights": {
+          "morning": "утро"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "A cup of tea, please.",
+        "ru": "Чашку чая, пожалуйста.",
+        "highlights": {
+          "cup": "чашка",
+          "tea": "чай"
+        }
+      },
+      {
+        "speaker": "Бариста",
+        "en": "Would you like milk or lemon?",
+        "ru": "Вам с молоком или с лимоном?",
+        "highlights": {
+          "milk": "молоко",
+          "lemon": "лимон"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "Lemon, please. Do you have any cake?",
+        "ru": "С лимоном, пожалуйста. У вас есть торт?",
+        "highlights": {
+          "cake": "торт"
+        }
+      },
+      {
+        "speaker": "Бариста",
+        "en": "Yes, we have chocolate cake.",
+        "ru": "Да, у нас есть шоколадный торт.",
+        "highlights": {
+          "chocolate": "шоколадный"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "Great! One slice, please. How much is that?",
+        "ru": "Отлично! Один кусочек, пожалуйста. Сколько с меня?",
+        "highlights": {
+          "slice": "кусочек"
+        }
+      },
+      {
+        "speaker": "Бариста",
+        "en": "Five pounds, please.",
+        "ru": "Пять фунтов, пожалуйста.",
+        "highlights": {
+          "five": "пять"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "Can I pay by card?",
+        "ru": "Можно оплатить картой?",
+        "highlights": {
+          "pay": "платить",
+          "card": "карта"
+        }
+      },
+      {
+        "speaker": "Бариста",
+        "en": "Of course. Here is your receipt.",
+        "ru": "Конечно. Вот ваш чек.",
+        "highlights": {
+          "receipt": "чек"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Какой напиток заказала Анна?",
+        "options": [
+          "Кофе с молоком",
+          "Чай с лимоном",
+          "Чай с молоком"
+        ],
+        "answer": "Чай с лимоном"
+      },
+      {
+        "sentence": "Что Анна взяла к чаю?",
+        "options": [
+          "Кусочек шоколадного торта",
+          "Яблочный пирог",
+          "Печенье"
+        ],
+        "answer": "Кусочек шоколадного торта"
+      },
+      {
+        "sentence": "Сколько стоит весь заказ?",
+        "options": [
+          "Три фунта",
+          "Семь фунтов",
+          "Пять фунтов"
+        ],
+        "answer": "Пять фунтов"
+      }
+    ]
+  },
+  {
+    "id": "train",
+    "title": "На вокзале",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Максим",
+        "en": "A ticket to York, please.",
+        "ru": "Билет до Йорка, пожалуйста.",
+        "highlights": {
+          "ticket": "билет"
+        }
+      },
+      {
+        "speaker": "Кассир",
+        "en": "Single or return?",
+        "ru": "В одну сторону или туда и обратно?",
+        "highlights": {
+          "return": "обратный"
+        }
+      },
+      {
+        "speaker": "Максим",
+        "en": "Single, please. When is the next train?",
+        "ru": "В одну сторону. Когда следующий поезд?",
+        "highlights": {
+          "train": "поезд"
+        }
+      },
+      {
+        "speaker": "Кассир",
+        "en": "At nine. It leaves from platform three.",
+        "ru": "В девять. Он отправляется с третьей платформы.",
+        "highlights": {
+          "platform": "платформа"
+        }
+      },
+      {
+        "speaker": "Максим",
+        "en": "Can I pay by card?",
+        "ru": "Можно заплатить картой?",
+        "highlights": {
+          "card": "карта"
+        }
+      },
+      {
+        "speaker": "Кассир",
+        "en": "Yes. Here is your ticket.",
+        "ru": "Да. Вот ваш билет.",
+        "highlights": {
+          "ticket": "билет"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Куда едет Максим?",
+        "answer": "В Йорк",
+        "options": [
+          "В Йорк",
+          "В Лидс",
+          "В Лондон"
+        ]
+      },
+      {
+        "sentence": "Какой билет ему нужен?",
+        "answer": "В одну сторону",
+        "options": [
+          "В одну сторону",
+          "Туда и обратно",
+          "Проездной на неделю"
+        ]
+      },
+      {
+        "sentence": "Откуда отправляется поезд?",
+        "answer": "С третьей платформы",
+        "options": [
+          "С девятой платформы",
+          "С третьей платформы",
+          "С первой платформы"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "title": "В отеле",
+    "level": "A2",
+    "lines": [
+      {
+        "speaker": "Ирина",
+        "en": "Hello! I have a reservation for two nights.",
+        "ru": "Здравствуйте! У меня бронь на две ночи.",
+        "highlights": {
+          "reservation": "бронь"
+        }
+      },
+      {
+        "speaker": "Администратор",
+        "en": "Welcome. May I see your passport?",
+        "ru": "Добро пожаловать. Можно ваш паспорт?",
+        "highlights": {
+          "passport": "паспорт"
+        }
+      },
+      {
+        "speaker": "Ирина",
+        "en": "Here it is. Is breakfast included?",
+        "ru": "Вот он. Завтрак включён?",
+        "highlights": {
+          "breakfast": "завтрак"
+        }
+      },
+      {
+        "speaker": "Администратор",
+        "en": "Yes, from seven to ten in the restaurant.",
+        "ru": "Да, с семи до десяти в ресторане.",
+        "highlights": {
+          "restaurant": "ресторан"
+        }
+      },
+      {
+        "speaker": "Ирина",
+        "en": "What floor is my room on?",
+        "ru": "На каком этаже мой номер?",
+        "highlights": {
+          "floor": "этаж"
+        }
+      },
+      {
+        "speaker": "Администратор",
+        "en": "The second floor. Here is your key.",
+        "ru": "На втором. Вот ваш ключ.",
+        "highlights": {
+          "key": "ключ"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "На сколько ночей забронирован номер?",
+        "answer": "На две",
+        "options": [
+          "На две",
+          "На три",
+          "На одну"
+        ]
+      },
+      {
+        "sentence": "До скольких подают завтрак?",
+        "answer": "До десяти",
+        "options": [
+          "До семи",
+          "До девяти",
+          "До десяти"
+        ]
+      },
+      {
+        "sentence": "Где номер Ирины?",
+        "answer": "На втором этаже",
+        "options": [
+          "На третьем этаже",
+          "На втором этаже",
+          "На первом этаже"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shop",
+    "title": "Покупка куртки",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Лев",
+        "en": "Do you have this jacket in blue?",
+        "ru": "У вас есть такая куртка синего цвета?",
+        "highlights": {
+          "jacket": "куртка"
+        }
+      },
+      {
+        "speaker": "Продавец",
+        "en": "Yes. What size do you need?",
+        "ru": "Да. Какой размер вам нужен?",
+        "highlights": {
+          "size": "размер"
+        }
+      },
+      {
+        "speaker": "Лев",
+        "en": "Medium, please. Can I try it on?",
+        "ru": "Средний, пожалуйста. Можно примерить?",
+        "highlights": {
+          "medium": "средний"
+        }
+      },
+      {
+        "speaker": "Продавец",
+        "en": "Of course. The mirror is over there.",
+        "ru": "Конечно. Зеркало вон там.",
+        "highlights": {
+          "mirror": "зеркало"
+        }
+      },
+      {
+        "speaker": "Лев",
+        "en": "It fits. How much is it?",
+        "ru": "Подходит. Сколько она стоит?",
+        "highlights": {
+          "fits": "подходит"
+        }
+      },
+      {
+        "speaker": "Продавец",
+        "en": "Thirty pounds.",
+        "ru": "Тридцать фунтов.",
+        "highlights": {
+          "thirty": "тридцать"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Что хочет купить Лев?",
+        "answer": "Куртку",
+        "options": [
+          "Шляпу",
+          "Рубашку",
+          "Куртку"
+        ]
+      },
+      {
+        "sentence": "Какого цвета вещь он ищет?",
+        "answer": "Синего",
+        "options": [
+          "Синего",
+          "Чёрного",
+          "Красного"
+        ]
+      },
+      {
+        "sentence": "Сколько она стоит?",
+        "answer": "30 фунтов",
+        "options": [
+          "13 фунтов",
+          "20 фунтов",
+          "30 фунтов"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "office",
+    "title": "Встреча в офисе",
+    "level": "A2",
+    "lines": [
+      {
+        "speaker": "Олег",
+        "en": "Are you free on Monday morning?",
+        "ru": "Ты свободна в понедельник утром?",
+        "highlights": {
+          "morning": "утро"
+        }
+      },
+      {
+        "speaker": "Сара",
+        "en": "No, I have a meeting. How about Tuesday?",
+        "ru": "Нет, у меня встреча. Как насчёт вторника?",
+        "highlights": {
+          "meeting": "встреча"
+        }
+      },
+      {
+        "speaker": "Олег",
+        "en": "Tuesday is fine. Can we meet at eleven?",
+        "ru": "Вторник подходит. Встретимся в одиннадцать?",
+        "highlights": {
+          "eleven": "одиннадцать"
+        }
+      },
+      {
+        "speaker": "Сара",
+        "en": "Yes, in my office on the third floor.",
+        "ru": "Да, в моём офисе на третьем этаже.",
+        "highlights": {
+          "office": "офис"
+        }
+      },
+      {
+        "speaker": "Олег",
+        "en": "Great. I will bring the new plan.",
+        "ru": "Отлично. Я принесу новый план.",
+        "highlights": {
+          "plan": "план"
+        }
+      },
+      {
+        "speaker": "Сара",
+        "en": "Thanks. I will send you an email today.",
+        "ru": "Спасибо. Сегодня я отправлю тебе письмо.",
+        "highlights": {
+          "email": "электронное письмо"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "На какой день договорились?",
+        "answer": "На вторник",
+        "options": [
+          "На вторник",
+          "На среду",
+          "На понедельник"
+        ]
+      },
+      {
+        "sentence": "Во сколько они встретятся?",
+        "answer": "В одиннадцать",
+        "options": [
+          "В три",
+          "В одиннадцать",
+          "В десять"
+        ]
+      },
+      {
+        "sentence": "Что принесёт Олег?",
+        "answer": "Новый план",
+        "options": [
+          "Новый план",
+          "Ноутбук",
+          "Ключи"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "title": "Перед уроком",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Катя",
+        "en": "What is our first lesson today?",
+        "ru": "Какой у нас сегодня первый урок?",
+        "highlights": {
+          "lesson": "урок"
+        }
+      },
+      {
+        "speaker": "Марк",
+        "en": "English. It starts at nine.",
+        "ru": "Английский. Он начинается в девять.",
+        "highlights": {
+          "english": "английский язык"
+        }
+      },
+      {
+        "speaker": "Катя",
+        "en": "What room are we in?",
+        "ru": "В каком мы кабинете?",
+        "highlights": {
+          "room": "кабинет"
+        }
+      },
+      {
+        "speaker": "Марк",
+        "en": "Room six, next to the library.",
+        "ru": "В шестом, рядом с библиотекой.",
+        "highlights": {
+          "library": "библиотека"
+        }
+      },
+      {
+        "speaker": "Катя",
+        "en": "I have my book but no pencil.",
+        "ru": "У меня есть книга, но нет карандаша.",
+        "highlights": {
+          "pencil": "карандаш"
+        }
+      },
+      {
+        "speaker": "Марк",
+        "en": "I have two pencils. Here you are!",
+        "ru": "У меня два карандаша. Держи!",
+        "highlights": {
+          "two": "два"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Какой урок будет первым?",
+        "answer": "Английский",
+        "options": [
+          "Математика",
+          "Музыка",
+          "Английский"
+        ]
+      },
+      {
+        "sentence": "Где находится кабинет?",
+        "answer": "Рядом с библиотекой",
+        "options": [
+          "У входа",
+          "Напротив столовой",
+          "Рядом с библиотекой"
+        ]
+      },
+      {
+        "sentence": "Чего нет у Кати?",
+        "answer": "Карандаша",
+        "options": [
+          "Тетради",
+          "Карандаша",
+          "Книги"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "street",
+    "title": "Как пройти в парк",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Анна",
+        "en": "Excuse me, where is the park?",
+        "ru": "Извините, где парк?",
+        "highlights": {
+          "park": "парк"
+        }
+      },
+      {
+        "speaker": "Прохожий",
+        "en": "Go straight ahead to the bank.",
+        "ru": "Идите прямо до банка.",
+        "highlights": {
+          "bank": "банк"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "Do I turn left there?",
+        "ru": "Там повернуть налево?",
+        "highlights": {
+          "left": "налево"
+        }
+      },
+      {
+        "speaker": "Прохожий",
+        "en": "No, turn right. The park is next to the cinema.",
+        "ru": "Нет, направо. Парк рядом с кинотеатром.",
+        "highlights": {
+          "right": "направо"
+        }
+      },
+      {
+        "speaker": "Анна",
+        "en": "Is it a long walk?",
+        "ru": "Долго идти пешком?",
+        "highlights": {
+          "walk": "прогулка"
+        }
+      },
+      {
+        "speaker": "Прохожий",
+        "en": "No, just five minutes.",
+        "ru": "Нет, всего пять минут.",
+        "highlights": {
+          "five": "пять"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Куда хочет попасть Анна?",
+        "answer": "В парк",
+        "options": [
+          "В кинотеатр",
+          "В парк",
+          "В банк"
+        ]
+      },
+      {
+        "sentence": "Куда нужно повернуть у банка?",
+        "answer": "Направо",
+        "options": [
+          "Налево",
+          "Направо",
+          "Назад"
+        ]
+      },
+      {
+        "sentence": "Сколько времени идти?",
+        "answer": "Пять минут",
+        "options": [
+          "Пять минут",
+          "Десять минут",
+          "Полчаса"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "title": "В гостях",
+    "level": "A1",
+    "lines": [
+      {
+        "speaker": "Нина",
+        "en": "Welcome to my new home!",
+        "ru": "Добро пожаловать в мой новый дом!",
+        "highlights": {
+          "home": "дом"
+        }
+      },
+      {
+        "speaker": "Денис",
+        "en": "I like your garden. Do you have a dog?",
+        "ru": "Мне нравится твой сад. У тебя есть собака?",
+        "highlights": {
+          "garden": "сад"
+        }
+      },
+      {
+        "speaker": "Нина",
+        "en": "No, I have a cat. She is in the kitchen.",
+        "ru": "Нет, у меня кошка. Она на кухне.",
+        "highlights": {
+          "cat": "кошка"
+        }
+      },
+      {
+        "speaker": "Денис",
+        "en": "What is her name?",
+        "ru": "Как её зовут?",
+        "highlights": {
+          "name": "имя"
+        }
+      },
+      {
+        "speaker": "Нина",
+        "en": "Luna. Would you like some tea?",
+        "ru": "Луна. Хочешь чаю?",
+        "highlights": {
+          "tea": "чай"
+        }
+      },
+      {
+        "speaker": "Денис",
+        "en": "Yes, please. No sugar for me.",
+        "ru": "Да, пожалуйста. Мне без сахара.",
+        "highlights": {
+          "sugar": "сахар"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "sentence": "Какое животное есть у Нины?",
+        "answer": "Кошка",
+        "options": [
+          "Собака",
+          "Кролик",
+          "Кошка"
+        ]
+      },
+      {
+        "sentence": "Где сейчас Луна?",
+        "answer": "На кухне",
+        "options": [
+          "В спальне",
+          "На кухне",
+          "В саду"
+        ]
+      },
+      {
+        "sentence": "Чего Денис не хочет добавлять в чай?",
+        "answer": "Сахар",
+        "options": [
+          "Лимон",
+          "Сахар",
+          "Молоко"
+        ]
+      }
+    ]
+  }
+]

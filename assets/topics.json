@@ -1,0 +1,184 @@
+[
+  {
+    "id": "food_drinks",
+    "name": "Еда и напитки",
+    "icon": "🍎",
+    "subtopics": [
+      {
+        "id": "fruit",
+        "name": "Фрукты",
+        "icon": "🍐"
+      },
+      {
+        "id": "veg",
+        "name": "Овощи",
+        "icon": "🥕"
+      },
+      {
+        "id": "drinks",
+        "name": "Напитки",
+        "icon": "🥛"
+      },
+      {
+        "id": "dishes",
+        "name": "Блюда",
+        "icon": "🍲"
+      },
+      {
+        "id": "utensils",
+        "name": "Посуда и приборы",
+        "icon": "🍴"
+      },
+      {
+        "id": "other_food",
+        "name": "Другие продукты и еда",
+        "icon": "🛒"
+      }
+    ]
+  },
+  {
+    "id": "family",
+    "name": "Семья",
+    "icon": "👫"
+  },
+  {
+    "id": "home",
+    "name": "Дом",
+    "icon": "🏠"
+  },
+  {
+    "id": "clothes",
+    "name": "Одежда",
+    "icon": "👕"
+  },
+  {
+    "id": "health",
+    "name": "Тело и здоровье",
+    "icon": "🫀"
+  },
+  {
+    "id": "travel",
+    "name": "Путешествия",
+    "icon": "✈️"
+  },
+  {
+    "id": "transport",
+    "name": "Транспорт",
+    "icon": "🚌"
+  },
+  {
+    "id": "city",
+    "name": "Город",
+    "icon": "🏙️"
+  },
+  {
+    "id": "work",
+    "name": "Работа",
+    "icon": "💼"
+  },
+  {
+    "id": "study",
+    "name": "Учёба",
+    "icon": "📚"
+  },
+  {
+    "id": "technology",
+    "name": "Технологии",
+    "icon": "💻"
+  },
+  {
+    "id": "weather",
+    "name": "Погода",
+    "icon": "☀️"
+  },
+  {
+    "id": "nature",
+    "name": "Природа",
+    "icon": "🌿"
+  },
+  {
+    "id": "time",
+    "name": "Время и даты",
+    "icon": "📅"
+  },
+  {
+    "id": "numbers",
+    "name": "Числа",
+    "icon": "🔢"
+  },
+  {
+    "id": "shopping",
+    "name": "Покупки",
+    "icon": "🛍️"
+  },
+  {
+    "id": "emotions",
+    "name": "Эмоции",
+    "icon": "💛"
+  },
+  {
+    "id": "sport",
+    "name": "Хобби и спорт",
+    "icon": "⚽"
+  },
+  {
+    "id": "animals",
+    "name": "Животные",
+    "icon": "🐾"
+  },
+  {
+    "id": "actions",
+    "name": "Глаголы действия",
+    "icon": "🏃"
+  },
+  {
+    "id": "description",
+    "name": "Прилагательные",
+    "icon": "🎨"
+  },
+  {
+    "id": "polite",
+    "name": "Вежливые фразы",
+    "icon": "💬"
+  },
+  {
+    "id": "arts",
+    "name": "Искусство и музыка",
+    "icon": "🎸"
+  },
+  {
+    "id": "people",
+    "name": "Люди и общество",
+    "icon": "👥"
+  },
+  {
+    "id": "communication",
+    "name": "Общение и язык",
+    "icon": "✉️"
+  },
+  {
+    "id": "measurement",
+    "name": "Счёт и измерения",
+    "icon": "📏"
+  },
+  {
+    "id": "position",
+    "name": "Место и направление",
+    "icon": "🧭"
+  },
+  {
+    "id": "adverbs",
+    "name": "Наречия",
+    "icon": "⏳"
+  },
+  {
+    "id": "ideas",
+    "name": "Понятия и события",
+    "icon": "💡"
+  },
+  {
+    "id": "language",
+    "name": "Местоимения и связки",
+    "icon": "🔗"
+  }
+]

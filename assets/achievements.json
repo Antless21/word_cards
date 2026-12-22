@@ -1,0 +1,72 @@
+[
+  {
+    "id": "first",
+    "title": "Первый шаг",
+    "description": "Дать первый верный ответ",
+    "metric": "right",
+    "target": 1
+  },
+  {
+    "id": "lesson",
+    "title": "На пути",
+    "description": "Пройти первый урок",
+    "metric": "lesson",
+    "target": 1
+  },
+  {
+    "id": "game",
+    "title": "Игра началась",
+    "description": "Завершить игру",
+    "metric": "game",
+    "target": 1
+  },
+  {
+    "id": "week",
+    "title": "Семь дней",
+    "description": "Заниматься 7 дней подряд",
+    "metric": "streak",
+    "target": 7
+  },
+  {
+    "id": "day",
+    "title": "Всё по плану",
+    "description": "Закрыть все квесты за день",
+    "metric": "perfectDays",
+    "target": 1
+  },
+  {
+    "id": "hundred",
+    "title": "Сотня",
+    "description": "Дать 100 верных ответов",
+    "metric": "right",
+    "target": 100
+  },
+  {
+    "id": "known",
+    "title": "Надолго",
+    "description": "Довести 10 слов до статуса «Выучено»",
+    "metric": "learned",
+    "target": 10
+  },
+  {
+    "id": "master",
+    "title": "На полпути к тысяче",
+    "description": "Дать 500 верных ответов",
+    "metric": "right",
+    "target": 500
+  },
+  {
+    "id": "month",
+    "title": "Месяц практики",
+    "description": "Заниматься 30 дней подряд",
+    "metric": "streak",
+    "target": 30
+  },
+  {
+    "id": "reader",
+    "title": "Сила привычки",
+    "description": "Пройти 20 уроков",
+    "metric": "lesson",
+    "target": 20
+  }
+]

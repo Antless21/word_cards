@@ -1,0 +1,58 @@
+[
+  {
+    "title": "CEFR-J · Уровни слов",
+    "text": "Уровни подобраны с опорой на The CEFR-J Wordlist Version 1.5 и адаптированы для курса. Они служат ориентиром.\n\nCompiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved on 1/20/2020. © Tono Laboratory, TUFS.",
+    "links": {
+      "Сайт CEFR-J": "http://www.cefr-j.org/download.html",
+      "Список слов и условия использования": "https://github.com/openlanguageprofiles/olp-en-cefrj"
+    }
+  },
+  {
+    "title": "Tatoeba · Примеры и переводы",
+    "text": "Примеры взяты из текстового корпуса Tatoeba по лицензии CC BY 2.0 FR. В подборке связаны английские и русские предложения. В заданиях отдельные слова скрываются. Авторы и ссылки на оригиналы указаны под каждым заимствованным примером. Аудиозаписи Tatoeba не используются.\n\nЧастотность рассчитана по 15 785 356 словам в английских предложениях Tatoeba. Совпадающие по написанию слова учитываются вместе.",
+    "links": {
+      "Проект Tatoeba": "https://tatoeba.org/",
+      "Как указать авторство": "https://en.wiki.tatoeba.org/articles/show/faq",
+      "Лицензия CC BY 2.0 FR": "https://creativecommons.org/licenses/by/2.0/fr/"
+    }
+  },
+  {
+    "title": "Произношение · IPA",
+    "text": "В карточках можно выбрать британскую или американскую транскрипцию. Использованы исходные записи приложения, данные американских словарей и автоматически полученные с помощью eSpeak NG варианты произношения.",
+    "links": {
+      "eSpeak NG": "https://github.com/espeak-ng/espeak-ng"
+    }
+  },
+  {
+    "title": "ipa-dict · Английский США",
+    "links": {
+      "Словарь ipa-dict": "https://github.com/open-dict-data/ipa-dict",
+      "Условия MIT": "https://github.com/open-dict-data/ipa-dict/blob/master/LICENSE"
+    },
+    "license": "The MIT License (MIT)\n\nCopyright (c) 2016 dohliam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "text": "Использована только американская часть en_US. Транскрипции адаптированы для карточек."
+  },
+  {
+    "title": "cmudict-ipa",
+    "links": {
+      "Исходный словарь и лицензия MIT": "https://github.com/lingz/cmudict-ipa",
+      "Исходная разметка ударений · syllabify": "https://github.com/kylebgorman/syllabify"
+    },
+    "license": "The MIT License (MIT)\n\nCopyright (c) 2016 Lingliang Zhang\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE."
+  },
+  {
+    "title": "CMUdict",
+    "links": {
+      "Словарь Университета Карнеги — Меллона": "https://github.com/cmusphinx/cmudict",
+      "Условия использования": "https://github.com/cmusphinx/cmudict/blob/master/LICENSE"
+    },
+    "license": "Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions\nare met:\n\n1. Redistributions of source code must retain the above copyright\n   notice, this list of conditions and the following disclaimer.\n   The contents of this file are deemed to be source code.\n\n2. Redistributions in binary form must reproduce the above copyright\n   notice, this list of conditions and the following disclaimer in\n   the documentation and/or other materials provided with the\n   distribution.\n\nThis work was supported in part by funding from the Defense Advanced\nResearch Projects Agency, the Office of Naval Research and the National\nScience Foundation of the United States of America, and by member\ncompanies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge\nthe contributions of many volunteers to the expansion and improvement of\nthis dictionary.\n\nTHIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND\nANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,\nTHE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY\nNOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\nSPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\nLIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\nDATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\nOF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+  },
+  {
+    "title": "Inter · Шрифт",
+    "links": {
+      "Сайт шрифта Inter": "https://rsms.me/inter/"
+    },
+    "licenseFile": "assets/fonts/OFL.txt"
+  }
+]

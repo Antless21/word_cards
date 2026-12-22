@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Английские карточки</title>
+  <rect width="512" height="512" fill="#14151C"/>
+  <g id="cards">
+    <rect x="99" y="106" width="235" height="289" rx="38" fill="#8B93FF" transform="rotate(-14 216.5 250.5)"/>
+    <g transform="rotate(8 285 275)">
+      <rect x="152" y="117" width="268" height="316" rx="45" fill="#14151C"/>
+      <rect x="164" y="129" width="244" height="292" rx="33" fill="#F5F5FF"/>
+      <path d="M225 348 280 207 Q286 192 292 207 L347 348 M243 307 H329" fill="none" stroke="#454BBA" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M389 56 Q398 56 401 73 Q408 113 450 122 Q467 125 467 134 Q467 143 450 146 Q408 155 401 195 Q398 212 389 212 Q380 212 377 195 Q370 155 328 146 Q311 143 311 134 Q311 125 328 122 Q370 113 377 73 Q380 56 389 56Z" fill="#FFC857" stroke="#14151C" stroke-width="13"/>
+  </g>
+</svg>
