@@ -42,33 +42,45 @@ class DictionaryEntry {
     final en = alternatives(word);
     final ru = alternatives(translation);
     final known = en.isEmpty ? null : repository.matching(en.first, ru);
-    final sameMeaning =
-        known != null &&
-        known.ru.any((meaning) => ru.any((value) => normalize(value) == normalize(meaning)));
+    // A personal translation keeps its wording and order, even after an asset update.
+    final first = ru.firstOrNull;
+    final pos = known?.senses
+        .where(
+          (sense) => sense.ru.any((value) => first != null && normalize(value) == normalize(first)),
+        )
+        .firstOrNull
+        ?.pos;
     return Word(
       personalId: id,
       en: en,
       ru: ru,
+      pos: pos ?? '',
       ipa: known?.ipa,
-      note: note.trim().isNotEmpty ? note.trim() : (sameMeaning ? known.note : null),
+      note: note.trim().isNotEmpty ? note.trim() : known?.note,
       ipaUS: known?.ipaUS,
-      ruHint: sameMeaning ? known.ruHint : null,
-      ruForms: sameMeaning ? known.ruForms : const [],
-      examples: sameMeaning ? known.examples : const [],
+      ruHint: known?.ruHint,
+      ruForms: known?.ruForms ?? const [],
+      examples: known?.examples ?? const [],
     );
   }
+
+  List<String> get displayTranslations =>
+      repository.translations.russian(toCard()).take(5).toList();
 
   bool containsWord(Word other) {
     final english = alternatives(word).map(normalize).toSet();
     return other.en.any((variant) => english.contains(normalize(variant))) &&
-        alternatives(translation)
-            .any((value) => other.ru.map(normalize).contains(normalize(value)));
+        alternatives(translation).any(
+          (value) =>
+              repository.translations.russian(other).map(normalize).contains(normalize(value)),
+        );
   }
 
   bool matches(String query) =>
       normalize(word).contains(query) ||
       normalize(translation).contains(query) ||
-      normalize(note).contains(query);
+      normalize(note).contains(query) ||
+      displayTranslations.any((value) => normalize(value).contains(query));
 }
 
 const dictionaryKey = 'word_cards.dictionary.v1';

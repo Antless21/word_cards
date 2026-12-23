@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:math';
 
+part 'translations.dart';
+
 class Example {
   const Example({required this.en, required this.ru, this.source});
   final String en, ru;
@@ -52,6 +54,8 @@ class AnswerResult {
   final bool dontKnow;
 
   bool get accepted => match.kind != AnswerKind.wrong;
+  String get mainAnswer => prompt.fromEnglish ? prompt.word.ru.first : prompt.word.en.first;
+  bool get alternative => accepted && normalize(match.solution) != normalize(mainAnswer);
 }
 
 // Check all variants for an exact match before considering typos.
@@ -218,12 +222,14 @@ List<WordPart> differenceParts(String value, String other) {
 class Word {
   const Word({
     required this.en,
-    required this.ru,
+    List<String> ru = const [],
+    this._senses,
+    this.uncertain = false,
     this.examples = const [],
     this.personalId,
     this.ipa,
     this.id = '',
-    this.pos = '',
+    String pos = '',
     this.level = '',
     this.topics = const [],
     this.subtopics = const [],
@@ -234,14 +240,26 @@ class Word {
     this.ipaUS,
     this.ruForms = const [],
     this.ruHint,
-  });
-  final String id, pos, level;
+  }) : _legacyRu = ru,
+       _legacyPos = pos;
+  final String id, level;
+  final bool uncertain;
+  final List<Sense>? _senses;
+  final List<String> _legacyRu;
+  final String _legacyPos;
+  List<Sense> get senses => _senses ?? [Sense(pos: _legacyPos, ru: _legacyRu, primary: true)];
+  String get pos => _senses?.singleWhere((s) => s.primary).pos ?? _legacyPos;
+  List<String> get ru => _senses == null
+      ? _legacyRu
+      : _senses.length == 1
+      ? _senses.first.ru
+      : [for (final s in _primaryFirst(_senses)) ...s.ru];
   final String? personalId, ipa, legacyKey, sense, note;
   final String? ipaUS;
   final List<String> ruForms;
   final String? ruHint;
   String? ipaFor(String accent) => accent == 'en-US' ? ipaUS ?? ipa : ipa;
-  final List<String> en, ru, topics, subtopics;
+  final List<String> en, topics, subtopics;
   final List<Example> examples;
   final int frequency;
   String get reference => personalId == null ? id : 'personal:$personalId';
@@ -249,10 +267,10 @@ class Word {
   factory Word.fromJson(Map<String, dynamic> map) => Word(
     id: map['id'],
     en: List.unmodifiable([map['en'] as String, ...(map['aliases'] as List? ?? []).cast<String>()]),
-    ru: List<String>.unmodifiable(map['ru'] as List),
-    level: map['level'],
-    pos: map['pos'],
-    ipa: '/${map["transcription"]}/',
+    senses: _readSenses(map),
+    uncertain: map['uncertain'] ?? false,
+    level: map['level'] ?? '',
+    ipa: map['transcription'] == null ? null : '/${map["transcription"]}/',
     legacyKey: map['legacyKey'],
     sense: map['sense'],
     note: (map['note'] as String?)?.trim(),
@@ -261,8 +279,8 @@ class Word {
     ruHint: map['ruHint'],
     frequency: map['frequency'] ?? 0,
     subtopics: List<String>.unmodifiable(map['subtopics'] ?? const []),
-    topics: List<String>.unmodifiable(map['topics'] as List),
-    examples: List.unmodifiable([for (final e in map['examples']) Example.fromJson(e)]),
+    topics: List<String>.unmodifiable(map['topics'] ?? const []),
+    examples: List.unmodifiable([for (final e in map['examples'] ?? const []) Example.fromJson(e)]),
   );
 
   String statsKey(bool fromEnglish) {
@@ -382,7 +400,14 @@ List<Word> drawWords(
 }
 
 class TrainingRound {
-  TrainingRound(this.deck, this.stats, {required int count, this.fromEnglish = true}) {
+  final TranslationIndex translations;
+  TrainingRound(
+    this.deck,
+    this.stats, {
+    required int count,
+    this.fromEnglish = true,
+    TranslationIndex? translations,
+  }) : translations = translations ?? TranslationIndex(deck) {
     words = drawWords(deck, count, stats, fromEnglish);
   }
 
@@ -418,7 +443,7 @@ class TrainingRound {
   int get total => _review?.length ?? words.length;
   bool get finished => index == total;
   Word get word => _review?[index].word ?? words[index];
-  List<String> get expected => fromEnglish ? word.ru : word.en;
+  List<String> get expected => translations.answers(word, fromEnglish);
   WordStats get currentStats => stats[word.statsKey(fromEnglish)] ?? const WordStats();
   int get firstCorrect => words.length - firstErrors;
   int get corrected => firstErrors - mistakes.length;
@@ -450,14 +475,14 @@ class TrainingRound {
         !dontKnow &&
         fromEnglish &&
         word.en.any((en) => normalize(en) == normalized) &&
-        !word.ru.any((ru) => normalize(ru) == normalized);
+        !expected.any((ru) => normalize(ru) == normalized);
     if (needsRussian) return false;
     final prompt = (word: word, fromEnglish: fromEnglish);
     final input = dontKnow ? '' : answer.trim();
     final result = AnswerResult(
       prompt: prompt,
       input: input,
-      match: compareAnswer(input, expected),
+      match: translations.compare(word, fromEnglish, input),
       hintsUsed: hintsUsed,
       dontKnow: dontKnow,
     );

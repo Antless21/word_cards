@@ -17,6 +17,7 @@ import 'package:word_cards/quest_service.dart';
 import 'package:word_cards/reminders.dart';
 import 'package:word_cards/repository.dart';
 import 'package:word_cards/settings_service.dart';
+import 'package:word_cards/theme.dart';
 import 'package:word_cards/training.dart';
 import 'package:word_cards/word_store.dart';
 
@@ -113,32 +114,94 @@ void main() {
     expect(streakState(days, 23), (streak: 21, freezes: 0));
     expect(streakState(days, 24).streak, 0);
   });
-  test('18 заданий из 24, два промаха подряд останавливают тест', () {
-    expect(bank.length, 24);
-    final first = Placement(bank);
-    first.submit('wrong');
-    first.submit('wrong');
-    expect(first.done, isTrue);
-    expect(first.level, 'A1');
-    final trial = Placement(bank, random: Random(1));
-    expect(trial.questions.length, 18);
-    for (int i = 0; i < 12; i++) {
-      trial.submit(trial.current['answer']);
+  group('Короткий тест уровня', () {
+    Placement run(String path) {
+      final exam = Placement(bank, random: Random(5));
+      final prompts = <String>{};
+      for (final step in path.split('')) {
+        expect(exam.done, isFalse);
+        expect(prompts.add(exam.current['prompt']), isTrue);
+        exam.submit(switch (step) {
+          '+' => exam.current['answer'],
+          '?' => null,
+          _ => 'ошибка',
+        });
+      }
+      expect(exam.index, path.length);
+      return exam;
     }
-    trial.submit('wrong');
-    trial.submit('wrong');
-    expect(trial.done, isTrue);
-    expect(trial.level, 'A2');
-    final perfect = Placement(bank);
-    while (!perfect.done) {
-      perfect.submit(perfect.current['answer']);
+
+    test('два верных открывают следующий уровень', () {
+      expect(run('++').current['level'], 'A2');
+      expect(run('++++').current['level'], 'B1');
+    });
+    test('при 1:1 в обоих порядках остаёмся на том же уровне', () {
+      for (final path in ['+-', '-+']) {
+        expect(run(path).current['level'], 'A1');
+      }
+    });
+    for (final (path, result) in [
+      ('--', 'A1'),
+      ('??', 'A1'),
+      ('+-?', 'A1'),
+      ('++-+-', 'A1'),
+      ('+-+++--', 'A2'),
+      ('++++--', 'A2'),
+      ('++++-+?', 'A2'),
+      ('++++++', 'B1'),
+      ('?++-+++-+', 'B1'),
+    ]) {
+      test('$path → $result', () {
+        final exam = run(path);
+        expect(exam.done, isTrue);
+        expect(exam.level, result);
+        exam.submit(null);
+        expect(exam.index, path.length);
+      });
     }
-    expect(perfect.level, 'B1');
-    final mixed = Placement(bank);
-    while (!mixed.done) {
-      mixed.submit([12, 14].contains(mixed.index) ? 'wrong' : mixed.current['answer']);
+    test('разные выборки без повторов и без изменения банка', () {
+      List<String> prompts(int seed) {
+        final exam = Placement(bank, random: Random(seed));
+        final prompts = <String>[];
+        while (!exam.done) {
+          prompts.add(exam.current['prompt']);
+          exam.submit(exam.index % 3 == 1 ? null : exam.current['answer']);
+        }
+        expect(prompts.toSet(), hasLength(9));
+        return prompts;
+      }
+
+      final before = jsonEncode(bank);
+      expect(prompts(1), isNot(equals(prompts(2))));
+      expect(jsonEncode(bank), before);
+    });
+  });
+  testWidgets('«Не знаю» отвечает, пропуск сохраняет прежний уровень без зачёта уроков', (t) async {
+    await settings.update(level: 'B1');
+    await t.pumpWidget(MaterialApp(theme: AppTheme.light, home: const Onboarding()));
+    Future<void> tap(String label) async {
+      final item = find.text(label);
+      await t.ensureVisible(item);
+      await t.tap(item);
+      await t.pumpAndSettle();
     }
-    expect(mixed.level, 'A2');
+
+    for (var i = 0; i < 3; i++) {
+      await tap('Дальше');
+    }
+    await tap('Пройти тест уровня');
+    await t.runAsync(() => rootBundle.loadString('assets/placement.json'));
+    await t.pumpAndSettle();
+    expect(find.text('Вопрос 1 · A1'), findsOneWidget);
+    expect(find.byType(LinearProgressIndicator), findsNothing);
+    await tap('Не знаю');
+    expect(find.text('Вопрос 2 · A1'), findsOneWidget);
+    expect(find.text('Уровень можно изменить позже'), findsOneWidget);
+    await tap('Пропустить тест');
+    expect(settings.onboarded, isTrue);
+    expect(settings.level, 'B1');
+    expect((await ProgressStore().load()).stars, isEmpty);
+    expect(await WordStore.load(), isEmpty);
   });
   test('А2 зачтён без лишних XP, звёзды и ошибки сохранены', () async {
     final store = ProgressStore();

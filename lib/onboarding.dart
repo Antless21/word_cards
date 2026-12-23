@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
@@ -8,57 +7,13 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'course.dart';
 import 'course_repository.dart';
 import 'learning_progress.dart';
+import 'placement.dart';
 import 'repository.dart';
 import 'settings_service.dart';
 import 'theme.dart';
 import 'word_store.dart';
 
-class Placement {
-  final List<Json> questions = [];
-  int index = 0, errors = 0, consecutive = 0;
-  bool stopped = false;
-  String level = 'A1';
-  bool get done => stopped || index == questions.length;
-  Json get current => questions[index];
-  Placement(List<Json> bank, {Random? random}) {
-    final rng = random ?? Random();
-    for (final name in levels) {
-      final batch = <Json>[];
-      for (final type in ['choose_translation', 'cloze_choice']) {
-        final pool = bank.where((q) => q['type'] == type && q['level'] == name).toList()
-          ..shuffle(rng);
-        if (pool.length != 4) throw const FormatException('Проверьте банк теста');
-        for (final q in pool) {
-          final choices = List<String>.from(q['options']);
-          if (choices.length != 4 ||
-              choices.toSet().length != 4 ||
-              !choices.contains(q['answer'])) {
-            throw const FormatException('Проверьте варианты');
-          }
-        }
-        batch.addAll(pool.take(3));
-      }
-      questions.addAll(batch..shuffle(rng));
-    }
-  }
-  void submit(String answer) {
-    if (done) return;
-    final q = current;
-    if (q['answer'] == answer) {
-      consecutive = 0;
-    } else {
-      consecutive++;
-      errors++;
-    }
-    index++;
-    if (consecutive == 2) stopped = true;
-    if (index % 6 == 0) {
-      if (errors <= 1) level = q['level'];
-      errors = 0;
-      consecutive = 0;
-    }
-  }
-}
+export 'placement.dart' show Placement;
 
 Future<void> applyLevel(String level) async {
   if (level == 'A1') return;
@@ -110,10 +65,16 @@ class _OnboardingState extends State<Onboarding> {
   }
 
   void finish() => run(() async {
-    if (test != null) await applyLevel(test!.level);
-    await settings.update(goal: goal, target: target, level: test?.level);
+    final level = test?.done == true ? test!.level : null;
+    if (level != null) await applyLevel(level);
+    await settings.update(goal: goal, target: target, level: level);
     if (mounted && widget.replay) Navigator.pop(context, true);
   });
+  void answer(String? value) => setState(() {
+    test!.submit(value);
+    selected = null;
+  });
+
   void beginTest() => run(() async {
     final bank = jsonDecode(await rootBundle.loadString('assets/placement.json')) as List;
     test = Placement(bank.cast<Json>());
@@ -202,7 +163,7 @@ class _OnboardingState extends State<Onboarding> {
                       const StatusIcon(Icons.route_outlined),
                       Spacing.medium,
                       const Text(
-                        'В тесте до 18 вопросов без таймера. Две ошибки подряд на одном уровне завершают тест.',
+                        'На каждом уровне будет два или три вопроса. Таймера нет.',
                         textAlign: TextAlign.center,
                       ),
                       Spacing.large,
@@ -224,8 +185,6 @@ class _OnboardingState extends State<Onboarding> {
                     Spacing.large,
                     action('Начать', finish),
                   ] else ...[
-                    LinearProgressIndicator(value: exam.index / exam.questions.length),
-                    Spacing.medium,
                     Text(
                       'Вопрос ${exam.index + 1} · ${exam.current['level']}',
                       style: t.titleMedium,
@@ -241,14 +200,29 @@ class _OnboardingState extends State<Onboarding> {
                     for (final option in List<String>.from(exam.current['options']))
                       choice(option, selected == option, () => setState(() => selected = option)),
                     Spacing.large,
-                    action(
-                      'Дальше',
-                      selected == null
-                          ? null
-                          : () => setState(() {
-                              exam.submit(selected!);
-                              selected = null;
-                            }),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: OutlinedButton(
+                            onPressed: busy ? null : () => answer(null),
+                            child: const Text('Не знаю'),
+                          ),
+                        ),
+                        const SizedBox(width: Spacing.sm),
+                        Expanded(
+                          child: action('Дальше', selected == null ? null : () => answer(selected)),
+                        ),
+                      ],
+                    ),
+                    Spacing.small,
+                    TextButton(
+                      onPressed: busy ? null : finish,
+                      child: const Text('Пропустить тест'),
+                    ),
+                    Text(
+                      'Уровень можно изменить позже',
+                      style: t.bodySmall,
+                      textAlign: TextAlign.center,
                     ),
                   ],
                 ],

@@ -237,6 +237,7 @@ class _DictionaryPageState extends State<DictionaryPage> {
 
   Widget buildEntry(int index) {
     final entry = entries[index];
+    final translations = entry.displayTranslations;
     final theme = Theme.of(context);
     return ListTile(
       contentPadding: EdgeInsets.zero,
@@ -249,7 +250,9 @@ class _DictionaryPageState extends State<DictionaryPage> {
       subtitle: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(entry.translation),
+          Text(translations.firstOrNull ?? entry.translation),
+          if (translations.length > 1)
+            Text('Также: ${translations.skip(1).join(', ')}', style: theme.textTheme.bodyMedium),
           Text(
             statusOf(entry).label,
             style: theme.textTheme.labelMedium?.copyWith(color: context.palette.primary),
@@ -1019,7 +1022,13 @@ class _WordCardsState extends State<WordCards> {
       }
       if (!mounted) return;
       setState(() {
-        round = TrainingRound(deck, stats, count: widget.count, fromEnglish: widget.fromEnglish);
+        round = TrainingRound(
+          deck,
+          stats,
+          count: widget.count,
+          fromEnglish: widget.fromEnglish,
+          translations: repository.translations,
+        );
         status = StatsStatus.ready;
       });
       pronounceQuestion();
@@ -1059,7 +1068,13 @@ class _WordCardsState extends State<WordCards> {
   }
 
   void startRound() {
-    round = TrainingRound(deck, round.stats, count: widget.count, fromEnglish: widget.fromEnglish);
+    round = TrainingRound(
+      deck,
+      round.stats,
+      count: widget.count,
+      fromEnglish: widget.fromEnglish,
+      translations: repository.translations,
+    );
     serial++;
     input.clear();
     pronounceQuestion();
@@ -1120,7 +1135,7 @@ class _WordCardsState extends State<WordCards> {
           DictionaryEntry(
             id,
             word.en.join('; '),
-            word.ru.join('; '),
+            repository.translations.russian(word).take(5).join('; '),
             word.note ?? '',
             updatedAt: DateTime.now().toUtc().toIso8601String(),
           ),
@@ -1473,7 +1488,11 @@ class AnswerReview extends StatelessWidget {
     final text = theme.textTheme;
     final colors = theme.colorScheme;
     final (label, icon, color) = switch (result.match.kind) {
-      AnswerKind.exact => ('Верно!', Icons.check_circle_outline, context.palette.success),
+      AnswerKind.exact => (
+        result.alternative ? 'Верно! Основной вариант: ${result.mainAnswer}' : 'Верно!',
+        Icons.check_circle_outline,
+        context.palette.success,
+      ),
       AnswerKind.almost => (
         'Почти! Правильно: ${result.match.solution}',
         Icons.spellcheck,
@@ -1486,6 +1505,7 @@ class AnswerReview extends StatelessWidget {
       ),
     };
 
+    final translations = repository.translations.russian(word);
     Widget meanings(List<String> terms, bool target) {
       final style = target ? text.titleLarge : text.bodyLarge;
       return Column(
@@ -1545,10 +1565,11 @@ class AnswerReview extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: Spacing.sm),
-              if (result.prompt.fromEnglish) meanings(word.ru, true),
+              if (result.prompt.fromEnglish) meanings([translations.first], true),
               if (!result.prompt.fromEnglish || word.en.length > 1)
                 meanings(word.en, !result.prompt.fromEnglish),
-              if (!result.prompt.fromEnglish && word.ru.length > 1) meanings(word.ru, false),
+              if (translations.length > 1)
+                Text('Также: ${translations.skip(1).join(', ')}', style: text.bodyLarge),
               if (word.note case final note? when note.isNotEmpty) ...[
                 Spacing.small,
                 Text(note, style: text.bodySmall),

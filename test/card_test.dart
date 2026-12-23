@@ -106,6 +106,21 @@ void main() {
     }
   });
 
+  for (final (id, reverse, input, primary, also) in [
+    ('plane_n_aircraft', false, 'плоскость', 'самолёт', 'Также: плоскость'),
+    ('shop_n', true, 'store', 'shop', null),
+  ]) {
+    testWidgets('Показываем основной вариант после ответа «$input»', (t) async {
+      await showCards(t, card: repository.wordById(id)!, reverse: reverse);
+      expect(find.text(primary), findsNothing);
+      expect(find.textContaining('Также:'), findsNothing);
+      await t.enterText(find.byType(TextField), input);
+      await tapText(t, 'Проверить');
+      expect(find.text('Верно! Основной вариант: $primary'), findsOneWidget);
+      if (also != null) expect(find.text(also), findsOneWidget);
+    });
+  }
+
   testWidgets('до ответа нет разбора, после двух подсказок виден разбор опечатки', (tester) async {
     await showCards(tester, reverse: true);
     expect(find.text('Примеры'), findsNothing);
@@ -125,7 +140,7 @@ void main() {
     expect(find.text('/bred/'), findsOneWidget);
     expect(tester.widget<TextField>(find.byType(TextField)).readOnly, isTrue);
     expect(find.text('/bred/'), findsOneWidget);
-    expect(find.text('хлебушек'), findsOneWidget);
+    expect(find.text('Также: хлебушек'), findsOneWidget);
     expect(find.text('Верно 1 из 1'), findsOneWidget);
     expect(find.textContaining('Приоритет'), findsNothing);
     expect(find.text('Примеры'), findsOneWidget);
@@ -271,7 +286,7 @@ void main() {
     expect(find.text('Без ответа'), findsWidgets);
     expect(
       tester.getTopLeft(find.text('хлеб')).dy,
-      lessThan(tester.getTopLeft(find.text('хлебушек')).dy),
+      lessThan(tester.getTopLeft(find.text('Также: хлебушек')).dy),
     );
     expect(find.text('Учу'), findsOneWidget);
     expect(find.text('Верно 0 из 1'), findsOneWidget);

@@ -40,7 +40,9 @@ jobs:
       - name: Validate learning content
         run: |
           python3 tool/validate_words.py
+          python3 tool/validate_translations.py
           python3 tool/validate_course.py
+          python3 -m unittest tool.test_validate_course tool.test_translations
 
       - name: Build and verify the Pages site
         env:

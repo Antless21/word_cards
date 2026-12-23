@@ -6,16 +6,10 @@ import sys
 from pathlib import Path
 
 LEVELS = set("A1 A2 B1 B2 C1 C2".split())
-POS = set(("noun adjective verb adverb phrase number preposition pronoun "
-           "conjunction determiner interjection auxiliary modal numeral article").split())
-
-
-def filled(value):
-    return isinstance(value, str) and bool(value.strip())
-
-
-def normal(value):
-    return " ".join(value.casefold().replace("ё", "е").split())
+if __package__:
+    from .translations import filled, normal, senses_of
+else:
+    from translations import filled, normal, senses_of
 
 
 def validate(root):
@@ -64,7 +58,7 @@ def validate(root):
             def error(message):
                 errors.append(f"{where}: {message}")
 
-            for field in ("id", "en", "level", "pos", "transcription", "transcriptionUS"):
+            for field in ("id", "en", "level", "transcription", "transcriptionUS"):
                 if not filled(w.get(field)):
                     error(f"нет или пустое поле {field}")
             if "ruForms" in w and (not isinstance(w["ruForms"], list) or not all(filled(v) for v in w["ruForms"])):
@@ -78,8 +72,11 @@ def validate(root):
             level = w.get("level")
             if not filled(level) or level not in LEVELS or level != path.stem.upper():
                 error(f"неверный уровень или файл уровня {level}")
-            if not filled(w.get("pos")) or w["pos"] not in POS:
-                error(f"неизвестная часть речи pos={w.get('pos')}")
+            try:
+                translations = [term for sense in senses_of(w) for term in sense["ru"]]
+            except ValueError as exc:
+                error(str(exc))
+                translations = None
             if "note" in w and not filled(w["note"]):
                 error("note должна быть непустой строкой")
             if "frequency" in w and (type(w["frequency"]) is not int or w["frequency"] < 0):
@@ -96,7 +93,9 @@ def validate(root):
             for field in ("ru", "topics", "aliases"):
                 if field == "aliases" and field not in w:
                     continue
-                values = w.get(field)
+                if field == "ru" and translations is None:
+                    continue
+                values = translations if field == "ru" else w.get(field)
                 if not isinstance(values, list) or not values:
                     error(f"{field}: нужен непустой массив")
                     continue

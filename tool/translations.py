@@ -1,0 +1,51 @@
+"""Common reader for the original ru records and the sense-based format."""
+POS = set(("noun adjective verb adverb phrase number preposition pronoun "
+           "conjunction determiner interjection auxiliary modal numeral article").split())
+
+
+def filled(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def normal(value):
+    return " ".join(value.casefold().replace("ё", "е").split())
+
+
+def senses_of(record, *, legacy=True):
+    if not isinstance(record, dict):
+        raise ValueError("ожидался объект слова")
+    if "senses" in record:
+        if "ru" in record:
+            raise ValueError("одновременно заданы ru и senses")
+        senses = record["senses"]
+    elif legacy:
+        ru = record.get("ru")
+        senses = [{"pos": record.get("pos"), "ru": [ru] if isinstance(ru, str) else ru,
+                   "primary": True}]
+    else:
+        raise ValueError("нет senses")
+    if not isinstance(senses, list) or not senses:
+        raise ValueError("нужен непустой массив senses")
+    if type(record.get("uncertain", False)) is not bool:
+        raise ValueError("uncertain должен быть логическим")
+    seen = set()
+    for index, sense in enumerate(senses, 1):
+        if not isinstance(sense, dict):
+            raise ValueError(f"неверное значение {index}")
+        if not filled(sense.get("pos")) or sense["pos"] not in POS:
+            raise ValueError(f"значение {index}: неизвестная часть речи {sense.get('pos')}")
+        if type(sense.get("primary", False)) is not bool:
+            raise ValueError(f"значение {index}: primary должен быть логическим")
+        if not isinstance(sense.get("ru"), list) or not sense["ru"]:
+            raise ValueError(f"значение {index}: нет переводов")
+        for value in sense["ru"]:
+            if not filled(value):
+                raise ValueError(f"значение {index}: пустой перевод")
+            if normal(value) in seen:
+                raise ValueError(f"повтор перевода «{value}»")
+            seen.add(normal(value))
+    if len(seen) > 5:
+        raise ValueError("больше пяти переводов")
+    if sum(s.get("primary", False) for s in senses) != 1:
+        raise ValueError("нужно ровно одно значение primary: true")
+    return sorted(senses, key=lambda s: not s.get("primary", False))

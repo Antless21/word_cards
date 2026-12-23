@@ -52,7 +52,8 @@ class WordRepository {
   Future<void>? _pending;
   List<Topic> _topics = const [];
   Map<String, Word> _index = const {};
-  final _byEnglish = <String, List<Word>>{};
+  TranslationIndex _translations = TranslationIndex(const []);
+  TranslationIndex get translations => _translations;
 
   bool get isLoaded => _index.isNotEmpty;
 
@@ -77,9 +78,7 @@ class WordRepository {
     }
     _topics = List.unmodifiable(titles);
     _index = Map.unmodifiable(index);
-    for (final word in index.values) {
-      _byEnglish.putIfAbsent(normalize(word.en.first), () => []).add(word);
-    }
+    _translations = TranslationIndex(index.values);
   }
 
   List<Topic> topics() => _topics;
@@ -90,12 +89,7 @@ class WordRepository {
           (topic == null || w.topics.contains(topic)))
         w,
   ];
-  Word? matching(String en, List<String> ru) {
-    final options = _byEnglish[normalize(en)];
-    if (options == null) return null;
-    final values = ru.map(normalize).toSet();
-    return options.where((w) => w.ru.any((t) => values.contains(normalize(t)))).firstOrNull;
-  }
+  Word? matching(String en, List<String> ru) => translations.matching(en, ru);
 }
 
 final repository = WordRepository();

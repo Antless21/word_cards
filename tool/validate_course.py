@@ -7,9 +7,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__:
-    from .validate_words import filled, normal
+    from .translations import filled, normal, senses_of
 else:
-    from validate_words import filled, normal
+    from translations import filled, normal, senses_of
 
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
@@ -65,18 +65,24 @@ class Validator:
                 self.errors.append(f"{path}: нужен непустой массив слов")
                 continue
             for i, row in enumerate(rows, 1):
-                if (not isinstance(row, dict)
-                        or not all(filled(row.get(k)) for k in ("id", "en", "pos"))
-                        or not isinstance(row.get("ru"), list) or not row["ru"]
-                        or not isinstance(row.get("aliases", []), list)
-                        or not all(filled(s) for s in row["ru"] + row.get("aliases", []))):
-                    self.errors.append(f"{path} #{i}: проверьте id, en, pos, ru и aliases")
+                try:
+                    senses = senses_of(row)
+                    if (not all(filled(row.get(k)) for k in ("id", "en"))
+                            or not isinstance(row.get("aliases", []), list)
+                            or not all(filled(s) for s in row.get("aliases", []))):
+                        raise ValueError("проверьте id, en и aliases")
+                except ValueError as exc:
+                    self.errors.append(f"{path} #{i}: {exc}")
                     continue
                 self.ids.add(row["id"])
                 self.names[row["id"]] = row["en"]
-                for word in [row["en"], *row.get("aliases", [])]:
-                    self.pos[normal(word)].add(row["pos"])
-                    self.translations[normal(word)].update(map(normal, row["ru"]))
+                for sense in senses:
+                    names = [row["en"]]
+                    if sense.get("primary"):
+                        names.extend(row.get("aliases", []))
+                    for word in names:
+                        self.pos[normal(word)].add(sense["pos"])
+                        self.translations[normal(word)].update(map(normal, sense["ru"]))
 
     def text(self, obj, key, where):
         value = obj.get(key)

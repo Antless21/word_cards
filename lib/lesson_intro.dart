@@ -118,7 +118,7 @@ class _LessonIntroScreenState extends State<LessonIntroScreen> {
                                     ],
                                     Spacing.medium,
                                     Text(
-                                      word.ru.join(', '),
+                                      word.ru.first,
                                       textAlign: TextAlign.center,
                                       style: theme.textTheme.headlineSmall!.copyWith(
                                         color: c.primary,

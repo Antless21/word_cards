@@ -2,10 +2,15 @@
   {
     "id": "plane_n_surface",
     "en": "plane",
-    "ru": [
-      "плоскость"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "плоскость"
+        ],
+        "primary": true
+      }
     ],
-    "pos": "noun",
     "transcription": "pleɪn",
     "level": "B1",
     "topics": [
@@ -32,11 +37,16 @@
   {
     "id": "cancer_n",
     "en": "cancer",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkænsə",
-    "ru": [
-      "рак"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "рак"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -69,11 +79,16 @@
   {
     "id": "theory_n",
     "en": "theory",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈθɪəri",
-    "ru": [
-      "теория"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "теория"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -106,11 +121,16 @@
   {
     "id": "funeral_n",
     "en": "funeral",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈfjuːnərəl",
-    "ru": [
-      "похороны"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "похороны"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -146,11 +166,16 @@
   {
     "id": "mayor_n",
     "en": "mayor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "meə",
-    "ru": [
-      "мэр"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "мэр"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -186,11 +211,16 @@
   {
     "id": "crisis_n",
     "en": "crisis",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkraɪsɪs",
-    "ru": [
-      "кризис"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "кризис"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -226,11 +256,16 @@
   {
     "id": "patience_n",
     "en": "patience",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpeɪʃəns",
-    "ru": [
-      "терпение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "терпение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -263,11 +298,16 @@
   {
     "id": "universe_n",
     "en": "universe",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈjuːnɪˌvɜːs",
-    "ru": [
-      "вселенная"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "вселенная"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "nature"
@@ -303,11 +343,16 @@
   {
     "id": "literature_n",
     "en": "literature",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɪtrɪtʃə",
-    "ru": [
-      "литература"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "литература"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "arts"
@@ -340,11 +385,16 @@
   {
     "id": "poet_n",
     "en": "poet",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpəʊɪt",
-    "ru": [
-      "поэт"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "поэт"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "arts"
@@ -377,11 +427,16 @@
   {
     "id": "classical_adj",
     "en": "classical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈklæsɪkəl",
-    "ru": [
-      "классический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "классический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -417,11 +472,16 @@
   {
     "id": "reality_n",
     "en": "reality",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪˈælɪti",
-    "ru": [
-      "реальность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "реальность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -458,11 +518,16 @@
   {
     "id": "democracy_n",
     "en": "democracy",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈmɒkrəsi",
-    "ru": [
-      "демократия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "демократия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -495,11 +560,16 @@
   {
     "id": "misunderstanding_n",
     "en": "misunderstanding",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mɪˌsʌndəsˈtændɪŋ",
-    "ru": [
-      "недоразумение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "недоразумение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -532,11 +602,16 @@
   {
     "id": "horizon_n",
     "en": "horizon",
-    "pos": "noun",
     "level": "B1",
     "transcription": "həˈraɪzən",
-    "ru": [
-      "горизонт"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "горизонт"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "nature"
@@ -572,11 +647,16 @@
   {
     "id": "philosophy_n",
     "en": "philosophy",
-    "pos": "noun",
     "level": "B1",
     "transcription": "fɪˈlɒsəfi",
-    "ru": [
-      "философия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "философия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -612,11 +692,16 @@
   {
     "id": "politics_n",
     "en": "politics",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpɒləˌtɪks",
-    "ru": [
-      "политика"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "политика"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -652,11 +737,16 @@
   {
     "id": "election_n",
     "en": "election",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪˈlekʃən",
-    "ru": [
-      "выборы"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "выборы"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -689,11 +779,16 @@
   {
     "id": "compromise_n",
     "en": "compromise",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkɒmprəˌmaɪz",
-    "ru": [
-      "компромисс"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "компромисс"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -729,11 +824,16 @@
   {
     "id": "reputation_n",
     "en": "reputation",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌrepjuːˈteɪʃən",
-    "ru": [
-      "репутация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "репутация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -769,11 +869,16 @@
   {
     "id": "spinach_n",
     "en": "spinach",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈspɪnɪtʃ",
-    "ru": [
-      "шпинат"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "шпинат"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "food_drinks"
@@ -809,11 +914,16 @@
   {
     "id": "decision_n",
     "en": "decision",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈsɪʒən",
-    "ru": [
-      "решение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "решение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -846,11 +956,16 @@
   {
     "id": "gentleman_n",
     "en": "gentleman",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdʒentəlmən",
-    "ru": [
-      "джентльмен"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "джентльмен"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -883,11 +998,16 @@
   {
     "id": "lottery_n",
     "en": "lottery",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɒtəri",
-    "ru": [
-      "лотерея"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "лотерея"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -923,11 +1043,16 @@
   {
     "id": "deaf_adj",
     "en": "deaf",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "def",
-    "ru": [
-      "глухой"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "глухой"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -960,11 +1085,16 @@
   {
     "id": "prove_v",
     "en": "prove",
-    "pos": "verb",
     "level": "B1",
     "transcription": "pruːv",
-    "ru": [
-      "доказать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "доказать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -1001,11 +1131,16 @@
   {
     "id": "atmosphere_n",
     "en": "atmosphere",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈætməsˌfɪə",
-    "ru": [
-      "атмосфера"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "атмосфера"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "weather"
@@ -1041,11 +1176,16 @@
   {
     "id": "access_n",
     "en": "access",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈækses",
-    "ru": [
-      "доступ"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "доступ"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "technology"
@@ -1081,11 +1221,16 @@
   {
     "id": "surgeon_n",
     "en": "surgeon",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsɜːdʒən",
-    "ru": [
-      "хирург"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "хирург"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -1118,11 +1263,16 @@
   {
     "id": "process_n",
     "en": "process",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈprəʊses",
-    "ru": [
-      "процесс"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "процесс"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -1155,11 +1305,16 @@
   {
     "id": "afford_v",
     "en": "afford",
-    "pos": "verb",
     "level": "B1",
     "transcription": "əˈfɔːd",
-    "ru": [
-      "позволить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "позволить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -1192,11 +1347,16 @@
   {
     "id": "economic_adj",
     "en": "economic",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˌiːkəˈnɒmɪk",
-    "ru": [
-      "экономический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "экономический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1232,11 +1392,16 @@
   {
     "id": "financial_adj",
     "en": "financial",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "faɪˈnænʃəl",
-    "ru": [
-      "финансовый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "финансовый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1272,11 +1437,16 @@
   {
     "id": "priest_n",
     "en": "priest",
-    "pos": "noun",
     "level": "B1",
     "transcription": "priːst",
-    "ru": [
-      "священник"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "священник"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -1309,11 +1479,16 @@
   {
     "id": "humor_n",
     "en": "humor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈhjuːmə",
-    "ru": [
-      "юмор"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "юмор"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -1349,11 +1524,16 @@
   {
     "id": "protect_v",
     "en": "protect",
-    "pos": "verb",
     "level": "B1",
     "transcription": "prəˈtekt",
-    "ru": [
-      "защитить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "защитить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -1389,11 +1569,16 @@
   {
     "id": "poverty_n",
     "en": "poverty",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpɒvəti",
-    "ru": [
-      "бедность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "бедность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -1429,11 +1614,16 @@
   {
     "id": "prize_n",
     "en": "prize",
-    "pos": "noun",
     "level": "B1",
     "transcription": "praɪz",
-    "ru": [
-      "приз"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "приз"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "sport"
@@ -1466,11 +1656,16 @@
   {
     "id": "surface_n",
     "en": "surface",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsɜːfɪs",
-    "ru": [
-      "поверхность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "поверхность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -1503,11 +1698,16 @@
   {
     "id": "independent_adj",
     "en": "independent",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˌɪndɪˈpendənt",
-    "ru": [
-      "независимый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "независимый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1543,11 +1743,16 @@
   {
     "id": "income_n",
     "en": "income",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɪŋkʌm",
-    "ru": [
-      "доход"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "доход"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -1580,11 +1785,16 @@
   {
     "id": "logic_n",
     "en": "logic",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɒdʒɪk",
-    "ru": [
-      "логика"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "логика"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -1620,11 +1830,16 @@
   {
     "id": "anger_n",
     "en": "anger",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈæŋɡə",
-    "ru": [
-      "гнев"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "гнев"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -1660,11 +1875,16 @@
   {
     "id": "mud_n",
     "en": "mud",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mʌd",
-    "ru": [
-      "грязь"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "грязь"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "nature"
@@ -1700,11 +1920,16 @@
   {
     "id": "blind_adj",
     "en": "blind",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "blaɪnd",
-    "ru": [
-      "слепой"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "слепой"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1741,11 +1966,16 @@
   {
     "id": "honesty_n",
     "en": "honesty",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɒnɪsti",
-    "ru": [
-      "честность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "честность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -1778,11 +2008,16 @@
   {
     "id": "personally_adv",
     "en": "personally",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈpɜːsənəli",
-    "ru": [
-      "лично"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "лично"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -1815,11 +2050,16 @@
   {
     "id": "homeless_adj",
     "en": "homeless",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈhəʊmləs",
-    "ru": [
-      "бездомный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "бездомный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1856,11 +2096,16 @@
   {
     "id": "stubborn_adj",
     "en": "stubborn",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈstʌbən",
-    "ru": [
-      "упрямый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "упрямый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -1896,11 +2141,16 @@
   {
     "id": "experiment_n",
     "en": "experiment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "eksˈperɪmənt",
-    "ru": [
-      "эксперимент"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "эксперимент"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -1933,11 +2183,16 @@
   {
     "id": "sympathy_n",
     "en": "sympathy",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsɪmpəθi",
-    "ru": [
-      "сочувствие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "сочувствие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -1973,11 +2228,16 @@
   {
     "id": "justice_n",
     "en": "justice",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdʒʌstɪs",
-    "ru": [
-      "справедливость"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "справедливость"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2010,11 +2270,16 @@
   {
     "id": "mission_n",
     "en": "mission",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈmɪʃən",
-    "ru": [
-      "миссия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "миссия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -2047,11 +2312,16 @@
   {
     "id": "luxury_n",
     "en": "luxury",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlʌkʃəri",
-    "ru": [
-      "роскошь"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "роскошь"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2084,11 +2354,16 @@
   {
     "id": "presence_n",
     "en": "presence",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈprezəns",
-    "ru": [
-      "присутствие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "присутствие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2124,11 +2399,16 @@
   {
     "id": "historical_adj",
     "en": "historical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "hɪsˈtɒrɪkəl",
-    "ru": [
-      "исторический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "исторический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -2164,11 +2444,16 @@
   {
     "id": "tragedy_n",
     "en": "tragedy",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈtrædʒədi",
-    "ru": [
-      "трагедия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "трагедия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2204,11 +2489,16 @@
   {
     "id": "marriage_n",
     "en": "marriage",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈmærɪdʒ",
-    "ru": [
-      "брак"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "брак"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "family"
@@ -2244,11 +2534,16 @@
   {
     "id": "fax_n",
     "en": "fax",
-    "pos": "noun",
     "level": "B1",
     "transcription": "fæks",
-    "ru": [
-      "факс"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "факс"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "technology"
@@ -2284,11 +2579,16 @@
   {
     "id": "helpless_adj",
     "en": "helpless",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈhelpləs",
-    "ru": [
-      "беспомощный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "беспомощный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -2324,11 +2624,16 @@
   {
     "id": "sweat_n",
     "en": "sweat",
-    "pos": "noun",
     "level": "B1",
     "transcription": "swet",
-    "ru": [
-      "пот"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "пот"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -2361,11 +2666,16 @@
   {
     "id": "investigation_n",
     "en": "investigation",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnˌvestɪˈɡeɪʃən",
-    "ru": [
-      "расследование"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "расследование"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2398,11 +2708,16 @@
   {
     "id": "insurance_n",
     "en": "insurance",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnˈʃɔːrəns",
-    "ru": [
-      "страховка"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "страховка"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -2435,11 +2750,16 @@
   {
     "id": "warning_n",
     "en": "warning",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈwɔːnɪŋ",
-    "ru": [
-      "предупреждение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "предупреждение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2472,11 +2792,16 @@
   {
     "id": "rid_v",
     "en": "rid",
-    "pos": "verb",
     "level": "B1",
     "transcription": "rɪd",
-    "ru": [
-      "избавиться"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "избавиться"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -2513,11 +2838,16 @@
   {
     "id": "compliment_n",
     "en": "compliment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkɒmplɪmənt",
-    "ru": [
-      "комплимент"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "комплимент"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2550,11 +2880,16 @@
   {
     "id": "escape_v",
     "en": "escape",
-    "pos": "verb",
     "level": "B1",
     "transcription": "esˈkeɪp",
-    "ru": [
-      "сбежать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "сбежать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -2590,11 +2925,16 @@
   {
     "id": "punishment_n",
     "en": "punishment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpʌnɪʃmənt",
-    "ru": [
-      "наказание"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "наказание"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2630,11 +2970,16 @@
   {
     "id": "property_n",
     "en": "property",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈprɒpəti",
-    "ru": [
-      "собственность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "собственность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2667,11 +3012,16 @@
   {
     "id": "recovery_n",
     "en": "recovery",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪˈkʌvəri",
-    "ru": [
-      "выздоровление"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "выздоровление"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -2707,11 +3057,16 @@
   {
     "id": "stress_n",
     "en": "stress",
-    "pos": "noun",
     "level": "B1",
     "transcription": "stres",
-    "ru": [
-      "стресс"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "стресс"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -2747,11 +3102,16 @@
   {
     "id": "organization_n",
     "en": "organization",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌɔːɡənaɪˈzeɪʃən",
-    "ru": [
-      "организация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "организация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2787,11 +3147,16 @@
   {
     "id": "republic_n",
     "en": "republic",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪˈpʌblɪk",
-    "ru": [
-      "республика"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "республика"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -2827,11 +3192,16 @@
   {
     "id": "philosopher_n",
     "en": "philosopher",
-    "pos": "noun",
     "level": "B1",
     "transcription": "fɪˈlɒsəfə",
-    "ru": [
-      "философ"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "философ"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -2867,11 +3237,16 @@
   {
     "id": "democratic_adj",
     "en": "democratic",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˌdeməˈkrætɪk",
-    "ru": [
-      "демократический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "демократический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -2907,11 +3282,16 @@
   {
     "id": "victim_n",
     "en": "victim",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈvɪktɪm",
-    "ru": [
-      "жертва"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "жертва"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2947,11 +3327,16 @@
   {
     "id": "proof_n",
     "en": "proof",
-    "pos": "noun",
     "level": "B1",
     "transcription": "pruːf",
-    "ru": [
-      "доказательство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "доказательство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -2987,11 +3372,16 @@
   {
     "id": "unemployment_n",
     "en": "unemployment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ʌnɪmˈplɔɪmənt",
-    "ru": [
-      "безработица"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "безработица"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -3027,11 +3417,16 @@
   {
     "id": "safely_adv",
     "en": "safely",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈseɪfli",
-    "ru": [
-      "благополучно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "благополучно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -3064,11 +3459,16 @@
   {
     "id": "choir_n",
     "en": "choir",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkwaɪə",
-    "ru": [
-      "хор"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "хор"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "arts"
@@ -3105,11 +3505,16 @@
   {
     "id": "citizenship_n",
     "en": "citizenship",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsɪtɪzənˌʃɪp",
-    "ru": [
-      "гражданство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "гражданство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -3142,11 +3547,16 @@
   {
     "id": "rarely_adv",
     "en": "rarely",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈreəli",
-    "ru": [
-      "редко"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "редко"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -3179,11 +3589,16 @@
   {
     "id": "resist_v",
     "en": "resist",
-    "pos": "verb",
     "level": "B1",
     "transcription": "rɪˈzɪst",
-    "ru": [
-      "устоять"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "устоять"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -3216,11 +3631,16 @@
   {
     "id": "poetry_n",
     "en": "poetry",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpəʊɪtri",
-    "ru": [
-      "поэзия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "поэзия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "arts"
@@ -3257,11 +3677,16 @@
   {
     "id": "emperor_n",
     "en": "emperor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈempərə",
-    "ru": [
-      "император"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "император"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -3297,11 +3722,16 @@
   {
     "id": "cruel_adj",
     "en": "cruel",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈkruːəl",
-    "ru": [
-      "жестокий"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "жестокий"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -3337,11 +3767,16 @@
   {
     "id": "potential_n",
     "en": "potential",
-    "pos": "noun",
     "level": "B1",
     "transcription": "pəˈtenʃəl",
-    "ru": [
-      "потенциал"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "потенциал"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3374,11 +3809,16 @@
   {
     "id": "discovery_n",
     "en": "discovery",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪsˈkʌvəri",
-    "ru": [
-      "открытие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "открытие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -3411,11 +3851,16 @@
   {
     "id": "comma_n",
     "en": "comma",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkɒmə",
-    "ru": [
-      "запятая"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "запятая"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3448,11 +3893,16 @@
   {
     "id": "valuable_adj",
     "en": "valuable",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈvæljuːəbəl",
-    "ru": [
-      "ценный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "ценный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -3485,11 +3935,16 @@
   {
     "id": "humanity_n",
     "en": "humanity",
-    "pos": "noun",
     "level": "B1",
     "transcription": "hjuːˈmænɪti",
-    "ru": [
-      "человечество"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "человечество"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3525,11 +3980,16 @@
   {
     "id": "serious_adj",
     "en": "serious",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈsɪərɪəs",
-    "ru": [
-      "серьёзный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "серьёзный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -3565,11 +4025,16 @@
   {
     "id": "reflection_n",
     "en": "reflection",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪˈflekʃən",
-    "ru": [
-      "отражение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "отражение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3602,11 +4067,16 @@
   {
     "id": "presentation_n",
     "en": "presentation",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌprezənˈteɪʃən",
-    "ru": [
-      "презентация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "презентация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3642,11 +4112,16 @@
   {
     "id": "dozen_n",
     "en": "dozen",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdʌzən",
-    "ru": [
-      "дюжина"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "дюжина"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "numbers"
@@ -3682,11 +4157,16 @@
   {
     "id": "miracle_n",
     "en": "miracle",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈmɪrəkəl",
-    "ru": [
-      "чудо"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "чудо"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -3719,11 +4199,16 @@
   {
     "id": "warn_v",
     "en": "warn",
-    "pos": "verb",
     "level": "B1",
     "transcription": "wɔːn",
-    "ru": [
-      "предупредить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "предупредить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -3756,11 +4241,16 @@
   {
     "id": "curiosity_n",
     "en": "curiosity",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌkjɔːrɪˈɒsɪti",
-    "ru": [
-      "любопытство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "любопытство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -3793,11 +4283,16 @@
   {
     "id": "central_adj",
     "en": "central",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈsentrəl",
-    "ru": [
-      "центральный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "центральный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -3834,11 +4329,16 @@
   {
     "id": "iron_n",
     "en": "iron",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈaɪən",
-    "ru": [
-      "железо"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "железо"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "home"
@@ -3874,11 +4374,16 @@
   {
     "id": "officially_adv",
     "en": "officially",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "əˈfɪʃəli",
-    "ru": [
-      "официально"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "официально"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -3911,11 +4416,16 @@
   {
     "id": "temporary_adj",
     "en": "temporary",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈtemprəri",
-    "ru": [
-      "временный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "временный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -3952,11 +4462,16 @@
   {
     "id": "enthusiasm_n",
     "en": "enthusiasm",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnθˈjuːzɪˌæzəm",
-    "ru": [
-      "энтузиазм"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "энтузиазм"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -3993,11 +4508,16 @@
   {
     "id": "absence_n",
     "en": "absence",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈæbsəns",
-    "ru": [
-      "отсутствие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "отсутствие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4030,11 +4550,16 @@
   {
     "id": "union_n",
     "en": "union",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈjuːnɪən",
-    "ru": [
-      "союз"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "союз"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4067,11 +4592,16 @@
   {
     "id": "approval_n",
     "en": "approval",
-    "pos": "noun",
     "level": "B1",
     "transcription": "əˈpruːvəl",
-    "ru": [
-      "одобрение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "одобрение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4107,11 +4637,16 @@
   {
     "id": "victory_n",
     "en": "victory",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈvɪktəri",
-    "ru": [
-      "победа"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "победа"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "sport"
@@ -4144,11 +4679,16 @@
   {
     "id": "guitarist_n",
     "en": "guitarist",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɡɪˈtɑːrɪst",
-    "ru": [
-      "гитарист"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "гитарист"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "arts"
@@ -4181,11 +4721,16 @@
   {
     "id": "bald_adj",
     "en": "bald",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "bɔːld",
-    "ru": [
-      "лысый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "лысый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description",
@@ -4219,11 +4764,16 @@
   {
     "id": "disappointment_n",
     "en": "disappointment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌdɪsəˈpɔɪntmənt",
-    "ru": [
-      "разочарование"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "разочарование"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -4259,11 +4809,16 @@
   {
     "id": "typical_adj",
     "en": "typical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈtɪpɪkəl",
-    "ru": [
-      "типичный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "типичный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -4296,11 +4851,16 @@
   {
     "id": "telegram_n",
     "en": "telegram",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈtelɪˌɡræm",
-    "ru": [
-      "телеграмма"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "телеграмма"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4336,11 +4896,16 @@
   {
     "id": "politician_n",
     "en": "politician",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌpɒlɪˈtɪʃən",
-    "ru": [
-      "политик"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "политик"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -4376,11 +4941,16 @@
   {
     "id": "arrow_n",
     "en": "arrow",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈærəʊ",
-    "ru": [
-      "стрела"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "стрела"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "sport"
@@ -4413,11 +4983,16 @@
   {
     "id": "critical_adj",
     "en": "critical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈkrɪtɪkəl",
-    "ru": [
-      "критический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "критический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -4454,11 +5029,16 @@
   {
     "id": "constitution_n",
     "en": "constitution",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌkɒnstɪˈtjuːʃən",
-    "ru": [
-      "конституция"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "конституция"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4494,11 +5074,16 @@
   {
     "id": "rely_v",
     "en": "rely",
-    "pos": "verb",
     "level": "B1",
     "transcription": "rɪˈlaɪ",
-    "ru": [
-      "положиться"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "положиться"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -4531,11 +5116,16 @@
   {
     "id": "responsibility_n",
     "en": "responsibility",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪsˌpɒnsəˈbɪlɪti",
-    "ru": [
-      "ответственность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "ответственность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4568,11 +5158,16 @@
   {
     "id": "organ_n",
     "en": "organ",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɔːɡən",
-    "ru": [
-      "орган"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "орган"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -4608,11 +5203,16 @@
   {
     "id": "deny_v",
     "en": "deny",
-    "pos": "verb",
     "level": "B1",
     "transcription": "dɪˈnaɪ",
-    "ru": [
-      "отрицать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "отрицать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -4645,11 +5245,16 @@
   {
     "id": "goddess_n",
     "en": "goddess",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɡɒdes",
-    "ru": [
-      "богиня"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "богиня"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4685,11 +5290,16 @@
   {
     "id": "damage_n",
     "en": "damage",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdæmɪdʒ",
-    "ru": [
-      "ущерб"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "ущерб"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4722,11 +5332,16 @@
   {
     "id": "sunrise_n",
     "en": "sunrise",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsʌnraɪz",
-    "ru": [
-      "восход"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "восход"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "weather"
@@ -4759,11 +5374,34 @@
   {
     "id": "round_adj",
     "en": "round",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "raʊnd",
-    "ru": [
-      "круглый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "круглый"
+        ],
+        "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "раунд"
+        ]
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "круг"
+        ]
+      },
+      {
+        "pos": "preposition",
+        "ru": [
+          "вокруг"
+        ]
+      }
     ],
     "topics": [
       "description"
@@ -4799,11 +5437,16 @@
   {
     "id": "origin_n",
     "en": "origin",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɒrɪˌdʒɪn",
-    "ru": [
-      "происхождение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "происхождение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4836,11 +5479,16 @@
   {
     "id": "bacon_n",
     "en": "bacon",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbeɪkən",
-    "ru": [
-      "бекон"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "бекон"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "food_drinks"
@@ -4879,11 +5527,16 @@
   {
     "id": "champion_n",
     "en": "champion",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈtʃæmpɪən",
-    "ru": [
-      "чемпион"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "чемпион"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "sport"
@@ -4919,11 +5572,16 @@
   {
     "id": "including_preposition",
     "en": "including",
-    "pos": "preposition",
     "level": "B1",
     "transcription": "ɪŋˈkluːdɪŋ",
-    "ru": [
-      "включая"
+    "senses": [
+      {
+        "pos": "preposition",
+        "ru": [
+          "включая"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "language"
@@ -4956,11 +5614,16 @@
   {
     "id": "trigger_n",
     "en": "trigger",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈtrɪɡə",
-    "ru": [
-      "курок"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "курок"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -4993,11 +5656,16 @@
   {
     "id": "balance_n",
     "en": "balance",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbæləns",
-    "ru": [
-      "равновесие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "равновесие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5030,11 +5698,16 @@
   {
     "id": "protection_n",
     "en": "protection",
-    "pos": "noun",
     "level": "B1",
     "transcription": "prəˈtekʃən",
-    "ru": [
-      "защита"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "защита"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5071,11 +5744,16 @@
   {
     "id": "minimum_adj",
     "en": "minimum",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈmɪnɪməm",
-    "ru": [
-      "минимальный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "минимальный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -5112,11 +5790,16 @@
   {
     "id": "rotten_adj",
     "en": "rotten",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈrɒtən",
-    "ru": [
-      "гнилой"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "гнилой"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -5153,11 +5836,16 @@
   {
     "id": "immediately_adv",
     "en": "immediately",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ɪˈmiːdɪətli",
-    "ru": [
-      "немедленно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "немедленно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -5190,11 +5878,16 @@
   {
     "id": "monk_n",
     "en": "monk",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mʌŋk",
-    "ru": [
-      "монах"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "монах"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -5227,11 +5920,16 @@
   {
     "id": "alternative_n",
     "en": "alternative",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɔːlˈtɜːnəˌtɪv",
-    "ru": [
-      "альтернатива"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "альтернатива"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5264,11 +5962,16 @@
   {
     "id": "approach_n",
     "en": "approach",
-    "pos": "noun",
     "level": "B1",
     "transcription": "əˈprəʊtʃ",
-    "ru": [
-      "подход"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "подход"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5301,11 +6004,16 @@
   {
     "id": "element_n",
     "en": "element",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈelɪmənt",
-    "ru": [
-      "элемент"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "элемент"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5338,11 +6046,16 @@
   {
     "id": "operation_n",
     "en": "operation",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌɒpəˈreɪʃən",
-    "ru": [
-      "операция"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "операция"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5375,11 +6088,16 @@
   {
     "id": "region_n",
     "en": "region",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈriːdʒən",
-    "ru": [
-      "регион"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "регион"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -5416,11 +6134,16 @@
   {
     "id": "atomic_adj",
     "en": "atomic",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "əˈtɒmɪk",
-    "ru": [
-      "атомный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "атомный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -5456,11 +6179,16 @@
   {
     "id": "conflict_n",
     "en": "conflict",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkɒnflɪkt",
-    "ru": [
-      "конфликт"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "конфликт"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5496,11 +6224,16 @@
   {
     "id": "talented_adj",
     "en": "talented",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈtæləntɪd",
-    "ru": [
-      "талантливый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "талантливый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -5536,11 +6269,16 @@
   {
     "id": "sidewalk_n",
     "en": "sidewalk",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsaɪdwɔːk",
-    "ru": [
-      "тротуар"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "тротуар"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -5576,11 +6314,16 @@
   {
     "id": "formula_n",
     "en": "formula",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈfɔːmjʊlə",
-    "ru": [
-      "формула"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "формула"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -5616,11 +6359,16 @@
   {
     "id": "liquid_n",
     "en": "liquid",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɪkwɪd",
-    "ru": [
-      "жидкость"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "жидкость"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5653,11 +6401,16 @@
   {
     "id": "babysitter_n",
     "en": "babysitter",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbeɪbɪˌsɪtə",
-    "ru": [
-      "няня"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "няня"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "family"
@@ -5690,11 +6443,16 @@
   {
     "id": "civilization_n",
     "en": "civilization",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌsɪvɪlaɪˈzeɪʃən",
-    "ru": [
-      "цивилизация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "цивилизация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -5731,11 +6489,16 @@
   {
     "id": "composition_n",
     "en": "composition",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌkɒmpəˈzɪʃən",
-    "ru": [
-      "сочинение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "сочинение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5771,11 +6534,16 @@
   {
     "id": "disaster_n",
     "en": "disaster",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈzɑːstə",
-    "ru": [
-      "катастрофа"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "катастрофа"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5811,11 +6579,16 @@
   {
     "id": "rewrite_v",
     "en": "rewrite",
-    "pos": "verb",
     "level": "B1",
     "transcription": "rɪˈraɪt",
-    "ru": [
-      "переписать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "переписать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -5852,11 +6625,16 @@
   {
     "id": "courage_n",
     "en": "courage",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkʌrɪdʒ",
-    "ru": [
-      "смелость"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "смелость"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -5892,11 +6670,16 @@
   {
     "id": "aloud_adv",
     "en": "aloud",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "əˈlaʊd",
-    "ru": [
-      "вслух"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "вслух"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -5929,11 +6712,16 @@
   {
     "id": "instructor_n",
     "en": "instructor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnsˈtrʌktə",
-    "ru": [
-      "инструктор"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "инструктор"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -5966,11 +6754,16 @@
   {
     "id": "convince_v",
     "en": "convince",
-    "pos": "verb",
     "level": "B1",
     "transcription": "kənˈvɪns",
-    "ru": [
-      "убедить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "убедить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -6006,11 +6799,16 @@
   {
     "id": "coal_n",
     "en": "coal",
-    "pos": "noun",
     "level": "B1",
     "transcription": "kəʊl",
-    "ru": [
-      "уголь"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "уголь"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "nature"
@@ -6043,11 +6841,16 @@
   {
     "id": "paradise_n",
     "en": "paradise",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpærəˌdaɪs",
-    "ru": [
-      "рай"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "рай"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6080,11 +6883,16 @@
   {
     "id": "positive_adj",
     "en": "positive",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈpɒzɪˌtɪv",
-    "ru": [
-      "положительный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "положительный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -6120,11 +6928,16 @@
   {
     "id": "chaos_n",
     "en": "chaos",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkeɪɒs",
-    "ru": [
-      "хаос"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "хаос"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6157,11 +6970,16 @@
   {
     "id": "liar_n",
     "en": "liar",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlaɪə",
-    "ru": [
-      "лжец"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "лжец"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6194,11 +7012,16 @@
   {
     "id": "salesman_n",
     "en": "salesman",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈseɪlzmən",
-    "ru": [
-      "продавец"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "продавец"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -6234,11 +7057,16 @@
   {
     "id": "directly_adv",
     "en": "directly",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "daɪˈrektli",
-    "ru": [
-      "напрямую"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "напрямую"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -6271,11 +7099,16 @@
   {
     "id": "development_n",
     "en": "development",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈveləpmənt",
-    "ru": [
-      "развитие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "развитие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -6308,11 +7141,16 @@
   {
     "id": "aggressive_adj",
     "en": "aggressive",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "əˈɡresɪv",
-    "ru": [
-      "агрессивный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "агрессивный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -6348,11 +7186,16 @@
   {
     "id": "global_adj",
     "en": "global",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈɡləʊbəl",
-    "ru": [
-      "глобальный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "глобальный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -6389,11 +7232,16 @@
   {
     "id": "suffer_v",
     "en": "suffer",
-    "pos": "verb",
     "level": "B1",
     "transcription": "ˈsʌfə",
-    "ru": [
-      "страдать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "страдать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -6429,11 +7277,16 @@
   {
     "id": "confirm_v",
     "en": "confirm",
-    "pos": "verb",
     "level": "B1",
     "transcription": "kənˈfɜːm",
-    "ru": [
-      "подтвердить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "подтвердить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -6469,11 +7322,16 @@
   {
     "id": "incident_n",
     "en": "incident",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɪnsɪdənt",
-    "ru": [
-      "инцидент"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "инцидент"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6509,11 +7367,16 @@
   {
     "id": "nickname_n",
     "en": "nickname",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈnɪkneɪm",
-    "ru": [
-      "прозвище"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "прозвище"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6549,11 +7412,16 @@
   {
     "id": "weakness_n",
     "en": "weakness",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈwiːknəs",
-    "ru": [
-      "слабость"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "слабость"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6589,11 +7457,16 @@
   {
     "id": "record_n",
     "en": "record",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈrekɔːd",
-    "ru": [
-      "рекорд"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "рекорд"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6626,11 +7499,16 @@
   {
     "id": "designer_n",
     "en": "designer",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈzaɪnə",
-    "ru": [
-      "дизайнер"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "дизайнер"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -6666,11 +7544,16 @@
   {
     "id": "hunger_n",
     "en": "hunger",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈhʌŋɡə",
-    "ru": [
-      "голод"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "голод"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "food_drinks"
@@ -6709,11 +7592,16 @@
   {
     "id": "active_adj",
     "en": "active",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈæktɪv",
-    "ru": [
-      "активный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "активный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -6749,11 +7637,16 @@
   {
     "id": "edition_n",
     "en": "edition",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪˈdɪʃən",
-    "ru": [
-      "издание"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "издание"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -6786,11 +7679,16 @@
   {
     "id": "confidence_n",
     "en": "confidence",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkɒnfɪdəns",
-    "ru": [
-      "уверенность"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "уверенность"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -6826,11 +7724,16 @@
   {
     "id": "obviously_adv",
     "en": "obviously",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈɒbvɪəsli",
-    "ru": [
-      "явно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "явно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -6863,11 +7766,16 @@
   {
     "id": "previous_adj",
     "en": "previous",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈpriːvɪəs",
-    "ru": [
-      "предыдущий"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "предыдущий"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -6903,11 +7811,16 @@
   {
     "id": "infection_n",
     "en": "infection",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnˈfekʃən",
-    "ru": [
-      "инфекция"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "инфекция"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -6943,11 +7856,16 @@
   {
     "id": "mule_n",
     "en": "mule",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mjuːl",
-    "ru": [
-      "мул"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "мул"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "animals"
@@ -6983,11 +7901,16 @@
   {
     "id": "mess_n",
     "en": "mess",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mes",
-    "ru": [
-      "бардак"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "бардак"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -7020,11 +7943,16 @@
   {
     "id": "translate_v",
     "en": "translate",
-    "pos": "verb",
     "level": "B1",
     "transcription": "trænˈsleɪt",
-    "ru": [
-      "перевести"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "перевести"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -7060,11 +7988,16 @@
   {
     "id": "monument_n",
     "en": "monument",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈmɒnjuːmənt",
-    "ru": [
-      "памятник"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "памятник"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -7100,11 +8033,16 @@
   {
     "id": "promotion_n",
     "en": "promotion",
-    "pos": "noun",
     "level": "B1",
     "transcription": "prəˈməʊʃən",
-    "ru": [
-      "повышение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "повышение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -7137,11 +8075,16 @@
   {
     "id": "absolutely_adv",
     "en": "absolutely",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˌæbsəˈluːtli",
-    "ru": [
-      "абсолютно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "абсолютно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -7174,11 +8117,16 @@
   {
     "id": "debt_n",
     "en": "debt",
-    "pos": "noun",
     "level": "B1",
     "transcription": "det",
-    "ru": [
-      "долг"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "долг"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "shopping"
@@ -7214,11 +8162,16 @@
   {
     "id": "incredibly_adv",
     "en": "incredibly",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ɪŋˈkredɪbli",
-    "ru": [
-      "невероятно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "невероятно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -7251,11 +8204,16 @@
   {
     "id": "existence_n",
     "en": "existence",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪɡˈzɪstəns",
-    "ru": [
-      "существование"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "существование"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -7291,11 +8249,16 @@
   {
     "id": "goods_n",
     "en": "goods",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɡʊdz",
-    "ru": [
-      "товар"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "товар"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "shopping"
@@ -7331,11 +8294,16 @@
   {
     "id": "bare_adj",
     "en": "bare",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "beə",
-    "ru": [
-      "голый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "голый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7371,11 +8339,16 @@
   {
     "id": "impression_n",
     "en": "impression",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪmˈpreʃən",
-    "ru": [
-      "впечатление"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "впечатление"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -7408,11 +8381,16 @@
   {
     "id": "impressive_adj",
     "en": "impressive",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ɪmˈpresɪv",
-    "ru": [
-      "впечатляющий"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "впечатляющий"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7449,11 +8427,16 @@
   {
     "id": "scare_v",
     "en": "scare",
-    "pos": "verb",
     "level": "B1",
     "transcription": "skeə",
-    "ru": [
-      "напугать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "напугать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -7486,11 +8469,16 @@
   {
     "id": "burglar_n",
     "en": "burglar",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbɜːɡlə",
-    "ru": [
-      "грабитель"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "грабитель"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -7526,11 +8514,16 @@
   {
     "id": "definition_n",
     "en": "definition",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌdefɪˈnɪʃən",
-    "ru": [
-      "определение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "определение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -7563,11 +8556,16 @@
   {
     "id": "industrial_adj",
     "en": "industrial",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ɪnˈdʌstrɪəl",
-    "ru": [
-      "промышленный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "промышленный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7600,11 +8598,16 @@
   {
     "id": "unexpected_adj",
     "en": "unexpected",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˌʌnɪksˈpektɪd",
-    "ru": [
-      "неожиданный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "неожиданный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7640,11 +8643,16 @@
   {
     "id": "judge_n",
     "en": "judge",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dʒʌdʒ",
-    "ru": [
-      "судья"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "судья"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -7680,11 +8688,16 @@
   {
     "id": "razor_n",
     "en": "razor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈreɪzə",
-    "ru": [
-      "бритва"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "бритва"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -7721,11 +8734,16 @@
   {
     "id": "barely_adv",
     "en": "barely",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈbeəli",
-    "ru": [
-      "едва"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "едва"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -7758,11 +8776,16 @@
   {
     "id": "definitely_adv",
     "en": "definitely",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈdefɪnətli",
-    "ru": [
-      "определённо"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "определённо"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -7795,11 +8818,16 @@
   {
     "id": "motivation_n",
     "en": "motivation",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌməʊtɪˈveɪʃən",
-    "ru": [
-      "мотивация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "мотивация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "emotions"
@@ -7835,11 +8863,16 @@
   {
     "id": "agreement_n",
     "en": "agreement",
-    "pos": "noun",
     "level": "B1",
     "transcription": "əˈɡriːmənt",
-    "ru": [
-      "соглашение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "соглашение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -7875,11 +8908,16 @@
   {
     "id": "lighter_n",
     "en": "lighter",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlaɪtə",
-    "ru": [
-      "зажигалка"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "зажигалка"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "home"
@@ -7912,11 +8950,16 @@
   {
     "id": "exact_adj",
     "en": "exact",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ɪɡˈzækt",
-    "ru": [
-      "точный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "точный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7953,11 +8996,16 @@
   {
     "id": "religious_adj",
     "en": "religious",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "rɪˈlɪdʒəs",
-    "ru": [
-      "религиозный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "религиозный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -7993,11 +9041,16 @@
   {
     "id": "countless_adj",
     "en": "countless",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈkaʊntləs",
-    "ru": [
-      "бесчисленный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "бесчисленный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8034,11 +9087,16 @@
   {
     "id": "reasonable_adj",
     "en": "reasonable",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈriːzənəbəl",
-    "ru": [
-      "разумный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "разумный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8075,11 +9133,16 @@
   {
     "id": "risk_n",
     "en": "risk",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪsk",
-    "ru": [
-      "риск"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "риск"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8112,11 +9175,16 @@
   {
     "id": "proverb_n",
     "en": "proverb",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈprɒvɜːb",
-    "ru": [
-      "пословица"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "пословица"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -8152,11 +9220,16 @@
   {
     "id": "fight_v",
     "en": "fight",
-    "pos": "verb",
     "level": "B1",
     "transcription": "faɪt",
-    "ru": [
-      "драться"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "драться"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -8192,11 +9265,16 @@
   {
     "id": "express_v",
     "en": "express",
-    "pos": "verb",
     "level": "B1",
     "transcription": "ɪksˈpres",
-    "ru": [
-      "выразить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "выразить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -8229,11 +9307,16 @@
   {
     "id": "guilty_adj",
     "en": "guilty",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈɡɪlti",
-    "ru": [
-      "виноватый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "виноватый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8269,11 +9352,16 @@
   {
     "id": "respect_n",
     "en": "respect",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪsˈpekt",
-    "ru": [
-      "уважение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "уважение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "polite"
@@ -8309,11 +9397,16 @@
   {
     "id": "liver_n",
     "en": "liver",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɪvə",
-    "ru": [
-      "печень"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "печень"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "health"
@@ -8346,11 +9439,16 @@
   {
     "id": "reliable_adj",
     "en": "reliable",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "rɪˈlaɪəbəl",
-    "ru": [
-      "надёжный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "надёжный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8383,11 +9481,16 @@
   {
     "id": "currency_n",
     "en": "currency",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkʌrənsi",
-    "ru": [
-      "валюта"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "валюта"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "shopping"
@@ -8420,11 +9523,16 @@
   {
     "id": "tiny_adj",
     "en": "tiny",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈtaɪni",
-    "ru": [
-      "крошечный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "крошечный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8461,11 +9569,16 @@
   {
     "id": "treatment_n",
     "en": "treatment",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈtriːtmənt",
-    "ru": [
-      "лечение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "лечение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8501,11 +9614,16 @@
   {
     "id": "atlantic_adj",
     "en": "atlantic",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "əˈtlɑːntɪk",
-    "ru": [
-      "атлантический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "атлантический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8538,11 +9656,16 @@
   {
     "id": "congratulate_v",
     "en": "congratulate",
-    "pos": "verb",
     "level": "B1",
     "transcription": "kəŋˈɡrætʃʊˌleɪt",
-    "ru": [
-      "поздравить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "поздравить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -8575,11 +9698,16 @@
   {
     "id": "incredible_adj",
     "en": "incredible",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ɪŋˈkredɪbəl",
-    "ru": [
-      "невероятный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "невероятный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8615,11 +9743,16 @@
   {
     "id": "deadline_n",
     "en": "deadline",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdedlaɪn",
-    "ru": [
-      "срок"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "срок"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -8652,11 +9785,16 @@
   {
     "id": "bull_n",
     "en": "bull",
-    "pos": "noun",
     "level": "B1",
     "transcription": "bʊl",
-    "ru": [
-      "бык"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "бык"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8689,11 +9827,16 @@
   {
     "id": "discrimination_n",
     "en": "discrimination",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪsˌkrɪmɪˈneɪʃən",
-    "ru": [
-      "дискриминация"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "дискриминация"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8730,11 +9873,16 @@
   {
     "id": "applause_n",
     "en": "applause",
-    "pos": "noun",
     "level": "B1",
     "transcription": "əˈplɔːz",
-    "ru": [
-      "аплодисменты"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "аплодисменты"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8770,11 +9918,16 @@
   {
     "id": "excitement_n",
     "en": "excitement",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪkˈsaɪtmənt",
-    "ru": [
-      "волнение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "волнение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -8810,11 +9963,16 @@
   {
     "id": "status_n",
     "en": "status",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsteɪtəs",
-    "ru": [
-      "статус"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "статус"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -8847,11 +10005,16 @@
   {
     "id": "generous_adj",
     "en": "generous",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈdʒenərəs",
-    "ru": [
-      "щедрый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "щедрый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description",
@@ -8885,11 +10048,16 @@
   {
     "id": "snowboard_n",
     "en": "snowboard",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsnəʊbɔːd",
-    "ru": [
-      "сноуборд"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "сноуборд"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "sport"
@@ -8922,11 +10090,16 @@
   {
     "id": "extraordinary_adj",
     "en": "extraordinary",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "eksˈtrɔːdɪnəri",
-    "ru": [
-      "необыкновенный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "необыкновенный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -8959,11 +10132,28 @@
   {
     "id": "tense_adj",
     "en": "tense",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "tens",
-    "ru": [
-      "напрячь"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "напряжённый"
+        ],
+        "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "грамматическое время"
+        ]
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "напрячь"
+        ]
+      }
     ],
     "topics": [
       "description"
@@ -9000,11 +10190,16 @@
   {
     "id": "cattle_n",
     "en": "cattle",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈkætəl",
-    "ru": [
-      "скот"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "скот"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9037,11 +10232,16 @@
   {
     "id": "unlucky_adj",
     "en": "unlucky",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ʌnˈlʌki",
-    "ru": [
-      "невезучий"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "невезучий"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -9074,11 +10274,16 @@
   {
     "id": "wire_n",
     "en": "wire",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈwaɪə",
-    "ru": [
-      "провод"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "провод"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "home"
@@ -9111,11 +10316,16 @@
   {
     "id": "bitter_adj",
     "en": "bitter",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈbɪtə",
-    "ru": [
-      "горький"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "горький"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -9151,11 +10361,16 @@
   {
     "id": "hut_n",
     "en": "hut",
-    "pos": "noun",
     "level": "B1",
     "transcription": "hʌt",
-    "ru": [
-      "хижина"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "хижина"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -9191,11 +10406,16 @@
   {
     "id": "internal_adj",
     "en": "internal",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ɪnˈtɜːnəl",
-    "ru": [
-      "внутренний"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "внутренний"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -9232,11 +10452,16 @@
   {
     "id": "orbit_n",
     "en": "orbit",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɔːbɪt",
-    "ru": [
-      "орбита"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "орбита"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9272,11 +10497,16 @@
   {
     "id": "honest_adj",
     "en": "honest",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈɒnɪst",
-    "ru": [
-      "честный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "честный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -9312,11 +10542,16 @@
   {
     "id": "governor_n",
     "en": "governor",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈɡʌvənə",
-    "ru": [
-      "губернатор"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "губернатор"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -9349,11 +10584,16 @@
   {
     "id": "breath_n",
     "en": "breath",
-    "pos": "noun",
     "level": "B1",
     "transcription": "breθ",
-    "ru": [
-      "дыхание"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "дыхание"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9386,11 +10626,16 @@
   {
     "id": "constantly_adv",
     "en": "constantly",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈkɒnstəntli",
-    "ru": [
-      "постоянно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "постоянно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -9423,11 +10668,16 @@
   {
     "id": "adopt_v",
     "en": "adopt",
-    "pos": "verb",
     "level": "B1",
     "transcription": "əˈdɒpt",
-    "ru": [
-      "усыновить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "усыновить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -9460,11 +10710,16 @@
   {
     "id": "tornado_n",
     "en": "tornado",
-    "pos": "noun",
     "level": "B1",
     "transcription": "tɔːˈneɪdəʊ",
-    "ru": [
-      "торнадо"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "торнадо"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9497,11 +10752,16 @@
   {
     "id": "depression_n",
     "en": "depression",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈpreʃən",
-    "ru": [
-      "депрессия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "депрессия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9537,11 +10797,16 @@
   {
     "id": "silk_n",
     "en": "silk",
-    "pos": "noun",
     "level": "B1",
     "transcription": "sɪlk",
-    "ru": [
-      "шёлк"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "шёлк"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "clothes"
@@ -9577,11 +10842,16 @@
   {
     "id": "relationship_n",
     "en": "relationship",
-    "pos": "noun",
     "level": "B1",
     "transcription": "rɪˈleɪʃənˌʃɪp",
-    "ru": [
-      "отношение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "отношение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9617,11 +10887,16 @@
   {
     "id": "northern_adj",
     "en": "northern",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈnɔːðən",
-    "ru": [
-      "северный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "северный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -9658,11 +10933,16 @@
   {
     "id": "equality_n",
     "en": "equality",
-    "pos": "noun",
     "level": "B1",
     "transcription": "iːˈkwɒlɪti",
-    "ru": [
-      "равенство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "равенство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9698,11 +10978,16 @@
   {
     "id": "diameter_n",
     "en": "diameter",
-    "pos": "noun",
     "level": "B1",
     "transcription": "daɪˈæmɪtə",
-    "ru": [
-      "диаметр"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "диаметр"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -9735,11 +11020,16 @@
   {
     "id": "dj_n",
     "en": "dj",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˌdiːˈdʒeɪ",
-    "ru": [
-      "диджей"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "диджей"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -9772,11 +11062,16 @@
   {
     "id": "laughter_n",
     "en": "laughter",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈlɑːftə",
-    "ru": [
-      "смех"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "смех"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9812,11 +11107,16 @@
   {
     "id": "profession_n",
     "en": "profession",
-    "pos": "noun",
     "level": "B1",
     "transcription": "prəˈfeʃən",
-    "ru": [
-      "профессия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "профессия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "work"
@@ -9852,11 +11152,16 @@
   {
     "id": "despite_preposition",
     "en": "despite",
-    "pos": "preposition",
     "level": "B1",
     "transcription": "dɪsˈpaɪt",
-    "ru": [
-      "несмотря на"
+    "senses": [
+      {
+        "pos": "preposition",
+        "ru": [
+          "несмотря на"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "language"
@@ -9889,11 +11194,16 @@
   {
     "id": "workshop_n",
     "en": "workshop",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈwɜːkʃɒp",
-    "ru": [
-      "мастерская"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "мастерская"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -9929,11 +11239,16 @@
   {
     "id": "construction_n",
     "en": "construction",
-    "pos": "noun",
     "level": "B1",
     "transcription": "kənsˈtrʌkʃən",
-    "ru": [
-      "строительство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "строительство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -9966,11 +11281,16 @@
   {
     "id": "sharp_adj",
     "en": "sharp",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ʃɑːp",
-    "ru": [
-      "острый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "острый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10003,11 +11323,16 @@
   {
     "id": "motto_n",
     "en": "motto",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈmɒtəʊ",
-    "ru": [
-      "девиз"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "девиз"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10040,11 +11365,16 @@
   {
     "id": "parcel_n",
     "en": "parcel",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpɑːsəl",
-    "ru": [
-      "посылка"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "посылка"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10080,11 +11410,16 @@
   {
     "id": "minority_n",
     "en": "minority",
-    "pos": "noun",
     "level": "B1",
     "transcription": "maɪˈnɒrɪti",
-    "ru": [
-      "меньшинство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "меньшинство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10120,11 +11455,16 @@
   {
     "id": "soul_n",
     "en": "soul",
-    "pos": "noun",
     "level": "B1",
     "transcription": "səʊl",
-    "ru": [
-      "душа"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "душа"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10161,11 +11501,16 @@
   {
     "id": "skeleton_n",
     "en": "skeleton",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈskelɪtən",
-    "ru": [
-      "скелет"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "скелет"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10198,11 +11543,16 @@
   {
     "id": "pump_n",
     "en": "pump",
-    "pos": "noun",
     "level": "B1",
     "transcription": "pʌmp",
-    "ru": [
-      "насос"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "насос"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10235,11 +11585,16 @@
   {
     "id": "demand_n",
     "en": "demand",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈmɑːnd",
-    "ru": [
-      "спрос"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "спрос"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10275,11 +11630,16 @@
   {
     "id": "cultural_adj",
     "en": "cultural",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈkʌltʃərəl",
-    "ru": [
-      "культурный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "культурный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10316,11 +11676,16 @@
   {
     "id": "sacred_adj",
     "en": "sacred",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈseɪkrɪd",
-    "ru": [
-      "священный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "священный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10356,11 +11721,16 @@
   {
     "id": "nail_n",
     "en": "nail",
-    "pos": "noun",
     "level": "B1",
     "transcription": "neɪl",
-    "ru": [
-      "гвоздь"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "гвоздь"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10393,11 +11763,16 @@
   {
     "id": "secretly_adv",
     "en": "secretly",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈsiːkrɪtli",
-    "ru": [
-      "тайно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "тайно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -10430,11 +11805,16 @@
   {
     "id": "encyclopedia_n",
     "en": "encyclopedia",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ɪnˌsaɪkləʊˈpiːdɪə",
-    "ru": [
-      "энциклопедия"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "энциклопедия"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10467,11 +11847,16 @@
   {
     "id": "historian_n",
     "en": "historian",
-    "pos": "noun",
     "level": "B1",
     "transcription": "hɪsˈtɔːrɪən",
-    "ru": [
-      "историк"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "историк"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "study"
@@ -10504,11 +11889,16 @@
   {
     "id": "terribly_adv",
     "en": "terribly",
-    "pos": "adverb",
     "level": "B1",
     "transcription": "ˈterɪbli",
-    "ru": [
-      "ужасно"
+    "senses": [
+      {
+        "pos": "adverb",
+        "ru": [
+          "ужасно"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "adverbs"
@@ -10541,11 +11931,16 @@
   {
     "id": "superstition_n",
     "en": "superstition",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈsuːpəsˈtɪʃən",
-    "ru": [
-      "суеверие"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "суеверие"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10581,11 +11976,16 @@
   {
     "id": "dive_v",
     "en": "dive",
-    "pos": "verb",
     "level": "B1",
     "transcription": "daɪv",
-    "ru": [
-      "нырять"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "нырять"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -10621,11 +12021,16 @@
   {
     "id": "conclusion_n",
     "en": "conclusion",
-    "pos": "noun",
     "level": "B1",
     "transcription": "kəŋˈkluːʒən",
-    "ru": [
-      "вывод"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "вывод"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10658,11 +12063,16 @@
   {
     "id": "laboratory_n",
     "en": "laboratory",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ləˈbɒrətri",
-    "ru": [
-      "лаборатория"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "лаборатория"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "home"
@@ -10699,11 +12109,16 @@
   {
     "id": "shrimp_n",
     "en": "shrimp",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ʃrɪmp",
-    "ru": [
-      "креветка"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "креветка"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10739,11 +12154,16 @@
   {
     "id": "unique_adj",
     "en": "unique",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "juːˈniːk",
-    "ru": [
-      "уникальный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "уникальный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10780,11 +12200,16 @@
   {
     "id": "security_n",
     "en": "security",
-    "pos": "noun",
     "level": "B1",
     "transcription": "sɪˈkjɔːrɪti",
-    "ru": [
-      "охрана"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "охрана"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -10821,11 +12246,16 @@
   {
     "id": "abstract_adj",
     "en": "abstract",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈæbstrækt",
-    "ru": [
-      "абстрактный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "абстрактный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10862,11 +12292,16 @@
   {
     "id": "digital_adj",
     "en": "digital",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈdɪdʒɪtəl",
-    "ru": [
-      "цифровой"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "цифровой"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description",
@@ -10904,11 +12339,16 @@
   {
     "id": "tropical_adj",
     "en": "tropical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈtrɒpɪkəl",
-    "ru": [
-      "тропический"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "тропический"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -10945,11 +12385,16 @@
   {
     "id": "recommend_v",
     "en": "recommend",
-    "pos": "verb",
     "level": "B1",
     "transcription": "ˌrekəˈmend",
-    "ru": [
-      "порекомендовать"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "порекомендовать"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -10986,11 +12431,16 @@
   {
     "id": "delete_v",
     "en": "delete",
-    "pos": "verb",
     "level": "B1",
     "transcription": "dɪˈliːt",
-    "ru": [
-      "удалить"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "удалить"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -11023,11 +12473,16 @@
   {
     "id": "eyesight_n",
     "en": "eyesight",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈaɪsaɪt",
-    "ru": [
-      "зрение"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "зрение"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -11060,11 +12515,16 @@
   {
     "id": "burden_n",
     "en": "burden",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbɜːdən",
-    "ru": [
-      "обуза"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "обуза"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -11100,11 +12560,16 @@
   {
     "id": "loud_adj",
     "en": "loud",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "laʊd",
-    "ru": [
-      "громкий"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "громкий"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -11137,11 +12602,16 @@
   {
     "id": "myth_n",
     "en": "myth",
-    "pos": "noun",
     "level": "B1",
     "transcription": "mɪθ",
-    "ru": [
-      "миф"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "миф"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -11174,11 +12644,16 @@
   {
     "id": "spiritual_adj",
     "en": "spiritual",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈspɪrɪˌtʃuːəl",
-    "ru": [
-      "духовный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "духовный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -11215,11 +12690,16 @@
   {
     "id": "general_n",
     "en": "general",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈdʒenərəl",
-    "ru": [
-      "генерал"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "генерал"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -11255,11 +12735,16 @@
   {
     "id": "bakery_n",
     "en": "bakery",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈbeɪkəri",
-    "ru": [
-      "пекарня"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "пекарня"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "city"
@@ -11296,11 +12781,16 @@
   {
     "id": "practical_adj",
     "en": "practical",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "ˈpræktɪkəl",
-    "ru": [
-      "практичный"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "практичный"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -11336,11 +12826,16 @@
   {
     "id": "agriculture_n",
     "en": "agriculture",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈæɡrɪˌkʌltʃə",
-    "ru": [
-      "хозяйство"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "хозяйство"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "food_drinks"
@@ -11379,11 +12874,16 @@
   {
     "id": "calf_n",
     "en": "calf",
-    "pos": "noun",
     "level": "B1",
     "transcription": "kɑːf",
-    "ru": [
-      "телёнок"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "телёнок"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -11419,11 +12919,16 @@
   {
     "id": "powder_n",
     "en": "powder",
-    "pos": "noun",
     "level": "B1",
     "transcription": "ˈpaʊdə",
-    "ru": [
-      "порошок"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "порошок"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "home"
@@ -11456,11 +12961,16 @@
   {
     "id": "departure_n",
     "en": "departure",
-    "pos": "noun",
     "level": "B1",
     "transcription": "dɪˈpɑːtʃə",
-    "ru": [
-      "отъезд"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "отъезд"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "travel"
@@ -11496,11 +13006,16 @@
   {
     "id": "technique_n",
     "en": "technique",
-    "pos": "noun",
     "level": "B1",
     "transcription": "tekˈniːk",
-    "ru": [
-      "техника"
+    "senses": [
+      {
+        "pos": "noun",
+        "ru": [
+          "техника"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "ideas"
@@ -11536,11 +13051,16 @@
   {
     "id": "ripe_adj",
     "en": "ripe",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "raɪp",
-    "ru": [
-      "спелый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "спелый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
@@ -11576,11 +13096,16 @@
   {
     "id": "overcome_v",
     "en": "overcome",
-    "pos": "verb",
     "level": "B1",
     "transcription": "ˌəʊvəˈkʌm",
-    "ru": [
-      "преодолеть"
+    "senses": [
+      {
+        "pos": "verb",
+        "ru": [
+          "преодолеть"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "actions"
@@ -11613,11 +13138,16 @@
   {
     "id": "mass_adj",
     "en": "mass",
-    "pos": "adjective",
     "level": "B1",
     "transcription": "mæs",
-    "ru": [
-      "массовый"
+    "senses": [
+      {
+        "pos": "adjective",
+        "ru": [
+          "массовый"
+        ],
+        "primary": true
+      }
     ],
     "topics": [
       "description"
