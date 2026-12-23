@@ -34,7 +34,6 @@ class _QuickGameState extends _TimedState<QuickGame> {
   @override
   void reset() {
     lost = boosted = null;
-    lastSecond = 0;
     unavailable = widget.audio && !tts.available;
     if (unavailable || words.learned.length < (widget.audio ? 4 : 1)) return;
     round = QuickRound(words.learned, words.basic, audio: widget.audio);
@@ -53,16 +52,12 @@ class _QuickGameState extends _TimedState<QuickGame> {
     super.stopClock();
   }
 
-  int lastSecond = 0;
   @override
   void tick() {
     if (round.finished(elapsed)) {
       stopClock();
       ended = true;
-    } else if (lastSecond == elapsed.inSeconds) {
-      return;
     }
-    lastSecond = elapsed.inSeconds;
     super.tick();
   }
 

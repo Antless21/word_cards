@@ -389,7 +389,8 @@ abstract class _TimedState<T extends _TimedScreen> extends GameState<T> {
   void startClock() {
     if (watch.isRunning) return;
     watch.start();
-    _timer = Timer.periodic(const Duration(milliseconds: 200), (_) => tick());
+    // Both boards display whole seconds. The stopwatch still records exact times.
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) => tick());
   }
 
   void stopClock() {

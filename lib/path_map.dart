@@ -229,7 +229,7 @@ class _PathMapState extends State<_PathMap> with TickerProviderStateMixin {
                       (i % 4 == 1 ? 1 - layout.margin : layout.margin) * layout.w - layout.art / 2,
                   top: points[i].dy - layout.art * .58 - (start + i + 1 == widget.current ? 16 : 0),
                   child: PathDecoration(
-                    kind: (u + i ~/ 2) % 6,
+                    kind: (layout.firstArt[u] + i ~/ 2) % 6,
                     size: layout.art,
                     scroll: scroll,
                     center: layout.centers[start + i],
@@ -392,7 +392,10 @@ class _Geometry {
     art = math.min(step * .8, w * (compact ? .155 : .205));
     top = tile * .31 + 12 + 22 * scale;
     double y = 0;
+    int decorations = 0;
     for (final unit in units) {
+      firstArt.add(decorations);
+      decorations += unit.lessons.length ~/ 2;
       final height = header + top + step * (unit.lessons.length - 1) + tile * .34 + 32;
       heights.add(height);
       for (int i = 0; i < unit.lessons.length; i++) {
@@ -403,6 +406,7 @@ class _Geometry {
   }
   final double w;
   late final double header, step, tile, top, art, margin, caption, minTitle;
+  final firstArt = <int>[];
   final heights = <double>[], centers = <double>[];
   Offset point(int i) =>
       Offset(w * [.225, caption + .23, .775, .77 - caption][i % 4], top + step * i);
