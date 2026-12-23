@@ -7,6 +7,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin
 
+if __package__:
+    from .render_privacy import render
+else:
+    from render_privacy import render
+
 WEB = Path('build/web')
 
 
@@ -65,6 +70,11 @@ def check(base):
 
     for path in ('flutter_bootstrap.js', 'main.dart.js', 'assets/assets/course/course.json'):
         asset(path)
+    policy = asset('assets/assets/privacy.md').read_text(encoding='utf-8')
+    require(render(policy) == asset('privacy.html').read_text(encoding='utf-8'),
+            'Run python3 tool/render_privacy.py before building')
+    for path in ('pubspec.yaml', 'assets/config.json', 'assets/faq.json', 'assets/changelog.json'):
+        asset('assets/' + path)
     require(head.links['manifest'] == 'manifest.json', 'Expected manifest.json next to index.html')
     manifest = json.loads(asset(head.links['manifest']).read_text(encoding='utf-8'))
     for key in ('start_url', 'scope'):

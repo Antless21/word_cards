@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'about_repository.dart';
 import 'quest_service.dart';
 import 'motivation.dart';
 import 'onboarding.dart';
@@ -42,6 +43,8 @@ part 'navigation.dart';
 part 'practice_tiles.dart';
 part 'profile.dart';
 part 'settings_screen.dart';
+part 'about_screen.dart';
+part 'backup_actions.dart';
 part 'round_setup.dart';
 part 'word_face.dart';
 

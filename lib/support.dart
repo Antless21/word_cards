@@ -1,72 +1,63 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import 'about_repository.dart';
 import 'backup.dart';
 import 'theme.dart';
 
-const contact = 'a82303643@gmail.com';
 const reasons = ['Неверный перевод', 'Два верных ответа', 'Ошибка в примере', 'Другое'];
 
-Future<void> sendFeedback(BuildContext context) async {
-  final uri = Uri(
-    scheme: 'mailto',
-    path: contact,
-    query: 'subject=${Uri.encodeComponent('Английские карточки — отзыв')}',
+Uri feedbackUri(AppInfo info, String platform) {
+  final subject = Uri.encodeComponent('${info.name} — отзыв');
+  final body = Uri.encodeComponent(
+    'Здравствуйте!\r\n\r\nХочу рассказать о приложении.\r\n\r\n'
+    'Версия приложения: ${info.version}\r\nПлатформа: $platform',
   );
+  return Uri(scheme: 'mailto', path: info.contact, query: 'subject=$subject&body=$body');
+}
+
+Future<void> sendFeedback(BuildContext context) async {
+  final AppInfo info;
   try {
-    if (await launchUrl(uri)) return;
+    info = await aboutRepository.info;
+  } catch (_) {
+    if (context.mounted) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(const SnackBar(content: Text('Не удалось загрузить адрес для связи.')));
+    }
+    return;
+  }
+  if (!context.mounted) return;
+  final contact = info.contact;
+  final name = defaultTargetPlatform.name;
+  final platform = switch (name) {
+    'iOS' || 'macOS' => name,
+    _ => '${name[0].toUpperCase()}${name.substring(1)}',
+  };
+  final uri = feedbackUri(info, kIsWeb ? 'Веб ($platform)' : platform);
+  try {
+    if (await launchUrl(uri, mode: LaunchMode.externalApplication)) return;
   } catch (_) {}
   if (!context.mounted) return;
   await showDialog<void>(
     context: context,
     builder: (ctx) => AlertDialog(
       title: const Text('Отправить отзыв'),
-      content: const SelectableText('Напиши нам на $contact'),
+      content: SelectableText('Напиши нам на $contact'),
       actions: [
         TextButton(
           onPressed: () async {
-            await Clipboard.setData(const ClipboardData(text: contact));
+            await Clipboard.setData(ClipboardData(text: contact));
             if (ctx.mounted) Navigator.pop(ctx);
           },
           child: const Text('Скопировать адрес'),
         ),
       ],
-    ),
-  );
-}
-
-Future<void> showPrivacy(BuildContext context) async {
-  final text = await rootBundle.loadString('assets/privacy.txt');
-  if (!context.mounted) return;
-  await Navigator.push(
-    context,
-    MaterialPageRoute<void>(
-      builder: (context) => Scaffold(
-        appBar: AppBar(title: const Text('Конфиденциальность')),
-        body: SafeArea(
-          child: PageWidth(
-            child: ListView(
-              padding: Spacing.inset,
-              children: [
-                for (final section in text.trim().split('\n\n')) ...[
-                  Text(section.split('\n').first, style: Theme.of(context).textTheme.titleLarge),
-                  Spacing.small,
-                  SelectableText(section.split('\n').skip(1).join('\n')),
-                  Spacing.large,
-                ],
-                OutlinedButton(
-                  onPressed: () => sendFeedback(context),
-                  child: const Text('Написать разработчику'),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
     ),
   );
 }

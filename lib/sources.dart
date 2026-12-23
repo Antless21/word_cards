@@ -12,7 +12,7 @@ class SourceLink extends StatelessWidget {
 
   Future<void> open(BuildContext context) async {
     try {
-      if (await launchUrl(Uri.parse(address))) return;
+      if (await launchUrl(Uri.parse(address), mode: LaunchMode.externalApplication)) return;
     } catch (error) {
       debugPrint('Source link: ${error.runtimeType}');
     }

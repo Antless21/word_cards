@@ -45,4 +45,8 @@ flutter:
     - assets/phrases.json
     - assets/dialogues.json
     - assets/sources.json
-    - assets/privacy.txt
+    - pubspec.yaml
+    - assets/config.json
+    - assets/faq.json
+    - assets/changelog.json
+    - assets/privacy.md

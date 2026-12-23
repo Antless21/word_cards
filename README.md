@@ -37,6 +37,12 @@ python3 tool/check_web.py /word_cards/
 
 Справка по [источнику публикации](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [workflow Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) и [размещению Flutter в подпапке](https://docs.flutter.dev/ui/navigation/url-strategies#hosting-a-flutter-app-at-a-non-root-location).
 
+## О приложении
+
+Откройте «Профиль» → «Настройки» → «О приложении». Версия берётся из поля `version` в `pubspec.yaml` без номера сборки. Адрес обратной связи хранится в `assets/config.json`. Перед выпуском проверьте его совпадение с адресом в политике. FAQ и историю версий редактируйте в `assets/faq.json` и `assets/changelog.json`. Для даты версии используйте формат ГГГГ-ММ-ДД.
+
+Общий текст политики находится в `assets/privacy.md`. Поддерживаются заголовки первого и второго уровней, абзацы, списки с дефисом и отдельные блоки со ссылками HTTPS. После изменения выполните `python3 tool/render_privacy.py` и включите в коммит обновлённый `web/privacy.html`. Проверка веб-сборки сравнит страницу с текстом из приложения.
+
 ## Проверка
 
 ```sh

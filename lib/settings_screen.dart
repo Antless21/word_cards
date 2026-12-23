@@ -6,8 +6,7 @@ class SettingsScreen extends StatefulWidget {
   State<SettingsScreen> createState() => _SettingsScreenState();
 }
 
-class _SettingsScreenState extends State<SettingsScreen> {
-  bool saving = false;
+class _SettingsScreenState extends State<SettingsScreen> with _BackupActions<SettingsScreen> {
   @override
   void initState() {
     super.initState();
@@ -57,82 +56,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
         ),
       ) ??
       false;
-
-  Future<void> backup(bool importing) async {
-    if (saving) return;
-    setState(() => saving = true);
-    void message(String text) {
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
-    }
-
-    try {
-      if (!importing) {
-        final snapshot = await UserBackup.capture();
-        final bytes = utf8.encode(snapshot.encode());
-        if (bytes.length > UserBackup.maxBytes) {
-          throw const FormatException('Копия превышает 20 МБ.');
-        }
-        final file = await FilePicker.saveFile(
-          fileName: 'word-cards-${snapshot.date.toIso8601String().substring(0, 10)}.json',
-          bytes: bytes,
-          mimeType: 'application/json',
-        );
-        if (file != null || kIsWeb) message('Файл экспорта подготовлен.');
-        return;
-      }
-      final files = await FilePicker.pickFiles(type: FileType.custom, allowedExtensions: ['json']);
-      if (files.isEmpty || !mounted) return;
-      if ((await files.single.length() ?? 0) > UserBackup.maxBytes) {
-        throw const FormatException('Размер файла превышает 20 МБ.');
-      }
-      final bytes = await files.single.readAsBytes();
-      if (bytes.length > UserBackup.maxBytes) {
-        throw const FormatException('Размер файла превышает 20 МБ.');
-      }
-      final snapshot = UserBackup.parse(utf8.decode(bytes));
-      if (!mounted) return;
-      final merge = await showDialog<bool>(
-        context: context,
-        builder: (ctx) => AlertDialog(
-          scrollable: true,
-          title: const Text('Импорт прогресса'),
-          content: Text(
-            'Своих слов — ${snapshot.count}\nЗаписей прогресса — ${snapshot.words}\n${snapshot.xp} XP · ${dayCount(snapshot.streak)}\n\nПри объединении сохранятся новые записи и лучшие результаты. Замена удалит текущие данные, которых нет в файле.',
-          ),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Отмена')),
-            TextButton(
-              onPressed: () => Navigator.pop(ctx, false),
-              style: TextButton.styleFrom(foregroundColor: Theme.of(ctx).colorScheme.error),
-              child: const Text('Заменить'),
-            ),
-            ChunkyButton(
-              onPressed: () => Navigator.pop(ctx, true),
-              child: const Text('Объединить'),
-            ),
-          ],
-        ),
-      );
-      if (merge == null || !mounted) return;
-      final next = merge ? (await UserBackup.capture()).merge(snapshot) : snapshot;
-      await next.restore();
-      await settings.load();
-      await quests.initialize(achievements: quests.rules);
-      await reminders.sync();
-      message('Прогресс восстановлен.');
-      if (mounted) Navigator.pop(context, true);
-    } on FormatException catch (e) {
-      message(e.message);
-    } catch (_) {
-      message(
-        importing
-            ? 'Не удалось завершить импорт. Проверь файл и свободное место.'
-            : 'Не удалось сохранить файл.',
-      );
-    } finally {
-      if (mounted) setState(() => saving = false);
-    }
-  }
 
   Future<void> reset() async {
     if (!await confirm(last: false) || !mounted) return;
@@ -262,6 +185,18 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Spacing.medium,
                   title('Данные и поддержка'),
                   ListTile(
+                    leading: const Icon(Icons.info_outline),
+                    title: const Text('О приложении'),
+                    trailing: const Icon(Icons.chevron_right_rounded),
+                    onTap: () async {
+                      final restored = await Navigator.push<bool>(
+                        context,
+                        MaterialPageRoute(builder: (_) => const AboutScreen()),
+                      );
+                      if (restored == true && context.mounted) Navigator.pop(context, true);
+                    },
+                  ),
+                  ListTile(
                     leading: const Icon(Icons.file_upload_outlined),
                     title: const Text('Экспорт прогресса'),
                     subtitle: const Text('JSON содержит личные слова, отчёты и настройки'),
@@ -283,13 +218,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ListTile(
                     leading: const Icon(Icons.mail_outline),
                     title: const Text('Отправить отзыв'),
-                    subtitle: const Text(contact),
                     onTap: () => sendFeedback(context),
                   ),
                   ListTile(
                     leading: const Icon(Icons.privacy_tip_outlined),
                     title: const Text('Политика конфиденциальности'),
-                    onTap: () => showPrivacy(context),
+                    onTap: () => _openAboutPage(context, const _PrivacyScreen()),
                   ),
                   ListTile(
                     leading: const Icon(Icons.copyright),
