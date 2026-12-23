@@ -299,6 +299,19 @@ class _PathMapState extends State<_PathMap> with TickerProviderStateMixin {
     }
 
     final theme = Theme.of(context);
+    final titleStyle = theme.textTheme.labelLarge!.copyWith(
+      height: 1.17,
+      fontWeight: FontWeight.w700,
+      color: enabled ? context.palette.textPrimary : context.palette.textSecondary,
+    );
+    // Let FittedBox scale a whole word instead of wrapping its last letters.
+    final measure = TextPainter(
+      text: TextSpan(text: title, style: titleStyle),
+      textDirection: Directionality.of(context),
+      textScaler: MediaQuery.textScalerOf(context),
+    )..layout();
+    final titleWidth = math.max(width, measure.minIntrinsicWidth.ceilToDouble() + 2);
+    measure.dispose();
     return [
       Positioned(
         top: point.dy - layout.step / 2,
@@ -339,19 +352,11 @@ class _PathMapState extends State<_PathMap> with TickerProviderStateMixin {
                       child: FittedBox(
                         fit: BoxFit.scaleDown,
                         child: ConstrainedBox(
-                          constraints: BoxConstraints(maxWidth: math.max(width, layout.minTitle)),
+                          constraints: BoxConstraints(maxWidth: titleWidth),
                           child: Text(
                             title,
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
                             textAlign: TextAlign.center,
-                            style: theme.textTheme.labelLarge!.copyWith(
-                              height: 1.17,
-                              fontWeight: FontWeight.w700,
-                              color: enabled
-                                  ? context.palette.textPrimary
-                                  : context.palette.textSecondary,
-                            ),
+                            style: titleStyle,
                           ),
                         ),
                       ),
@@ -385,7 +390,6 @@ class _Geometry {
     final compact = w < 350 || scale > 1.18;
     caption = compact ? .37 : .27;
     margin = compact ? .095 : .16;
-    minTitle = 104 * scale;
     step = math.max(82 * scale, w * .185);
     header = math.max(122, 112 * scale);
     tile = math.min(w * (compact ? .355 : .395), 214);
@@ -405,7 +409,7 @@ class _Geometry {
     }
   }
   final double w;
-  late final double header, step, tile, top, art, margin, caption, minTitle;
+  late final double header, step, tile, top, art, margin, caption;
   final firstArt = <int>[];
   final heights = <double>[], centers = <double>[];
   Offset point(int i) =>
