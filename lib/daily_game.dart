@@ -11,6 +11,7 @@ class DailyGame extends GameScreen {
 
 class _DailyGameState extends GameState<DailyGame> with WidgetsBindingObserver {
   DailyPuzzle? puzzle;
+  int? revealing;
   String input = '';
   bool loading = false, saving = false, failed = false;
   Timer? midnight;
@@ -53,6 +54,7 @@ class _DailyGameState extends GameState<DailyGame> with WidgetsBindingObserver {
   Future<void> load() async {
     if (loading) return;
     setState(() {
+      revealing = null;
       loading = true;
       failed = false;
       input = '';
@@ -99,6 +101,7 @@ class _DailyGameState extends GameState<DailyGame> with WidgetsBindingObserver {
       WordStore.daily(next.target, next.translation, next.won);
       if (!mounted) return;
       setState(() {
+        revealing = next.guesses.length - 1;
         puzzle = next;
         input = '';
       });
@@ -205,6 +208,7 @@ class _DailyGameState extends GameState<DailyGame> with WidgetsBindingObserver {
                         _GuessLine(
                           key: ValueKey('guess-$i'),
                           length: game.target.length,
+                          reveal: i == revealing,
                           input: guess,
                           marks: gradeLetters(game.target, guess),
                           size: rowSize,
@@ -342,12 +346,13 @@ class _GuessLine extends StatelessWidget {
     required this.size,
     this.marks,
     this.unused = false,
+    this.reveal = false,
   });
   final int length;
   final String input;
   final List<LetterMark>? marks;
   final double size;
-  final bool unused;
+  final bool unused, reveal;
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -362,75 +367,98 @@ class _GuessLine extends StatelessWidget {
               Builder(
                 builder: (context) {
                   final letter = i < input.length ? input[i] : '';
-                  final mark = marks?[i];
-                  final bright = mark != null && mark != LetterMark.absent;
-                  final current = !unused && mark == null && i == input.length;
-                  return SizedBox(
-                    width: side,
-                    height: side,
-                    child: Padding(
-                      padding: const EdgeInsets.all(2),
-                      child: AnimatedContainer(
-                        alignment: Alignment.center,
-                        duration: const Duration(milliseconds: 140),
-                        decoration: BoxDecoration(
-                          color: mark != null
-                              ? _tone(c, mark)
-                              : unused
-                              ? c.surface
-                              : c.surfaceContainerLowest,
-                          borderRadius: BorderRadius.circular(side * .21),
-                          border: mark == null
-                              ? Border.all(
-                                  color: current
-                                      ? c.primary
-                                      : unused
-                                      ? c.outlineVariant
-                                      : c.outline,
-                                  width: current ? 2 : 1,
-                                )
-                              : null,
-                        ),
-                        child: Stack(
+                  Widget cell(LetterMark? mark) {
+                    final bright = mark != null && mark != LetterMark.absent;
+                    final current = !unused && mark == null && i == input.length;
+                    return SizedBox(
+                      width: side,
+                      height: side,
+                      child: Padding(
+                        padding: const EdgeInsets.all(2),
+                        child: Container(
                           alignment: Alignment.center,
-                          children: [
-                            Center(
-                              child: FittedBox(
-                                child: Text(
-                                  letter,
-                                  semanticsLabel: mark == null ? letter : '$letter, ${_hint(mark)}',
-                                  style: theme.textTheme.titleLarge!.copyWith(
-                                    fontSize: side * .52,
-                                    color: !bright
-                                        ? c.onSurface
-                                        : mark == LetterMark.misplaced
-                                        ? c.onSecondary
-                                        : c.onTertiary,
+                          decoration: BoxDecoration(
+                            color: mark != null
+                                ? _tone(c, mark)
+                                : unused
+                                ? c.surface
+                                : c.surfaceContainerLowest,
+                            borderRadius: BorderRadius.circular(side * .21),
+                            border: mark == null
+                                ? Border.all(
+                                    color: current
+                                        ? c.primary
+                                        : unused
+                                        ? c.outlineVariant
+                                        : c.outline,
+                                    width: current ? 2 : 1,
+                                  )
+                                : null,
+                          ),
+                          child: Stack(
+                            alignment: Alignment.center,
+                            children: [
+                              Center(
+                                child: FittedBox(
+                                  child: Text(
+                                    letter,
+                                    semanticsLabel: mark == null
+                                        ? letter
+                                        : '$letter, ${_hint(mark)}',
+                                    style: theme.textTheme.titleLarge!.copyWith(
+                                      fontSize: side * .52,
+                                      color: !bright
+                                          ? c.onSurface
+                                          : mark == LetterMark.misplaced
+                                          ? c.onSecondary
+                                          : c.onTertiary,
+                                    ),
                                   ),
                                 ),
                               ),
-                            ),
-                            if (mark != null)
-                              Positioned(
-                                bottom: 0,
-                                right: 1,
-                                child: Icon(
-                                  switch (mark) {
-                                    LetterMark.exact => Icons.check_rounded,
-                                    LetterMark.misplaced => Icons.swap_horiz_rounded,
-                                    LetterMark.absent => Icons.close_rounded,
-                                  },
-                                  size: side * .31,
-                                  color: switch (mark) {
-                                    LetterMark.exact => c.onTertiary,
-                                    LetterMark.misplaced => c.onSecondary,
-                                    LetterMark.absent => c.onSurface,
-                                  },
+                              if (mark != null)
+                                Positioned(
+                                  bottom: 0,
+                                  right: 1,
+                                  child: Icon(
+                                    switch (mark) {
+                                      LetterMark.exact => Icons.check_rounded,
+                                      LetterMark.misplaced => Icons.swap_horiz_rounded,
+                                      LetterMark.absent => Icons.close_rounded,
+                                    },
+                                    size: side * .31,
+                                    color: switch (mark) {
+                                      LetterMark.exact => c.onTertiary,
+                                      LetterMark.misplaced => c.onSecondary,
+                                      LetterMark.absent => c.onSurface,
+                                    },
+                                  ),
                                 ),
-                              ),
-                          ],
+                            ],
+                          ),
                         ),
                       ),
+                    );
+                  }
+
+                  final face = cell(marks?[i]);
+                  if (!reveal || !Motion.enabled(context)) return face;
+                  final delay = i * .68 / max(1, length - 1);
+                  final back = cell(null);
+                  return RepaintBoundary(
+                    child: MotionEvent(
+                      duration: Motion.slow * 2,
+                      builder: (t, child) {
+                        final f = Interval(delay, delay + .32, curve: Motion.smooth).transform(t);
+                        return Transform(
+                          alignment: Alignment.center,
+                          transform: Matrix4.identity()
+                            ..setEntry(3, 2, .002)
+                            ..rotateX(pi * (f < .5 ? f : f - 1)),
+                          child: f < .5 ? back : child,
+                        );
+                      },
+                      child: face,
                     ),
                   );
                 },

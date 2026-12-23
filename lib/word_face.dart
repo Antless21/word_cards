@@ -25,11 +25,10 @@ class _WordFace extends StatelessWidget {
     };
     final tone = feedback ?? c.outlineVariant;
     final shake = result != null && !result!.accepted && !result!.dontKnow;
-    final motion = !MediaQuery.disableAnimationsOf(context);
     final foreground = fromEnglish ? word.en.first : word.ru.first;
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: 0, end: result == null ? 0 : 1),
-      duration: Duration(milliseconds: motion ? 360 : 0),
+      duration: Motion.time(context, Motion.slow),
       builder: (context, t, child) => Transform.translate(
         offset: Offset(shake ? sin(6 * pi * t) * (1 - t) * 12 : 0, 0),
         child: Transform.scale(
@@ -44,7 +43,7 @@ class _WordFace extends StatelessWidget {
         ),
         clipBehavior: Clip.antiAlias,
         child: AnimatedContainer(
-          duration: Duration(milliseconds: motion ? 240 : 0),
+          duration: Motion.time(context),
           decoration: BoxDecoration(
             color: switch (result?.match.kind) {
               AnswerKind.exact => context.palette.successSurface,

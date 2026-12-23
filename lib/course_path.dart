@@ -1,3 +1,8 @@
+import 'dart:math' as math;
+
+import 'isometric_tile.dart';
+import 'path_art.dart';
+
 import 'package:material_ui/material_ui.dart';
 
 import 'course.dart';
@@ -13,6 +18,8 @@ import 'lesson_screen.dart';
 import 'repository.dart' as vocabulary;
 import 'theme.dart';
 import 'training.dart' show Word;
+
+part 'path_map.dart';
 
 class CourseScreen extends StatefulWidget {
   const CourseScreen({super.key, this.repository, this.active = true});
@@ -34,6 +41,8 @@ class _CourseScreenState extends State<CourseScreen> {
   bool failed = false;
   bool loading = true;
   bool opening = false;
+  int? finishedIndex;
+  int completion = 0;
 
   @override
   void initState() {
@@ -97,6 +106,7 @@ class _CourseScreenState extends State<CourseScreen> {
   Future<void> open(int index) async {
     if (opening || !available(index)) return;
     opening = true;
+    LearningProgress? saved;
     try {
       await Navigator.push(
         context,
@@ -106,13 +116,26 @@ class _CourseScreenState extends State<CourseScreen> {
             initial: index,
             store: store,
             onSaved: (value) {
-              if (mounted) setState(() => progress = value);
+              saved = value;
             },
           ),
         ),
       );
     } finally {
       opening = false;
+      final latest = saved;
+      if (mounted && latest != null) {
+        setState(() {
+          final last = sequence.lastIndexWhere(
+            (l) => !progress.unlocked(l.id) && latest.unlocked(l.id),
+          );
+          progress = latest;
+          if (last >= 0) {
+            finishedIndex = last;
+            completion++;
+          }
+        });
+      }
     }
   }
 
@@ -150,7 +173,7 @@ class _CourseScreenState extends State<CourseScreen> {
               child: Row(
                 children: [
                   Icon(Icons.bolt_rounded, color: context.palette.gold, size: 22),
-                  Text('${progress.totalXp} XP', style: Theme.of(context).textTheme.labelLarge),
+                  XpText(progress.totalXp, style: Theme.of(context).textTheme.labelLarge),
                 ],
               ),
             ),
@@ -170,36 +193,23 @@ class _CourseScreenState extends State<CourseScreen> {
                     child: const Text('Не удалось загрузить путь. Повторить'),
                   ),
                 )
-              : ListView(
-                  key: PageStorageKey('course-$grammar'),
-                  padding: const EdgeInsets.symmetric(horizontal: Spacing.md, vertical: Spacing.lg),
-                  children: [
-                    for (final (u, unit) in units.indexed) ...[
-                      _UnitBanner(unit: unit, index: u, course: course, progress: progress),
-                      Spacing.small,
-                      for (final (i, lesson) in unit.lessons.indexed)
-                        _node(lesson, i, unit.lessons.length),
-                      Spacing.large,
-                    ],
-                  ],
+              : _PathMap(
+                  key: ValueKey(grammar),
+                  units: units,
+                  course: course,
+                  progress: progress,
+                  active: widget.active,
+                  available: available,
+                  open: open,
+                  indices: indices,
+                  current: sequence.indexWhere(
+                    (l) => !progress.unlocked(l.id) && available(indices[l.id]!),
+                  ),
+                  completed: finishedIndex,
+                  completion: completion,
                 ),
         ),
       ),
-    );
-  }
-
-  Widget _node(Lesson lesson, int i, int count) {
-    final index = indices[lesson.id]!;
-    final stars = progress.stars[lesson.id] ?? -1;
-    final enabled = available(index);
-    return _LessonNode(
-      lesson: lesson,
-      number: i + 1,
-      stars: stars,
-      enabled: enabled,
-      above: i > 0,
-      below: i + 1 < count,
-      onTap: enabled ? () => open(index) : null,
     );
   }
 }
@@ -301,247 +311,43 @@ class _UnitBanner extends StatelessWidget {
     final c = theme.colorScheme;
     final done = unit.lessons.where((e) => !e.exam && progress.unlocked(e.id)).length;
     final total = unit.lessons.where((e) => !e.exam).length;
-    return Container(
-      padding: const EdgeInsets.all(Spacing.lg),
-      decoration: BoxDecoration(
-        borderRadius: Spacing.corners,
-        color: context.palette.surface,
-        border: Border.all(color: context.palette.border),
-      ),
-      child: Row(
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Раздел ${index + 1}  ·  ${course.title}',
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  MediaQuery.textScalerOf(context).scale(14) > 17
+                      ? 'Раздел ${index + 1}'
+                      : 'Раздел ${index + 1}  ·  ${course.title}',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: theme.textTheme.labelMedium!.copyWith(color: c.primary, height: 1.5),
                 ),
-                Spacing.small,
-                Text(unit.title, style: theme.textTheme.titleLarge?.copyWith(height: 1.35)),
-                Spacing.medium,
-                Text('Уроки  $done/$total', style: theme.textTheme.bodySmall),
-                Spacing.small,
-                LinearProgressIndicator(
-                  value: total == 0 ? 0 : done / total,
-                  color: c.primary,
-                  backgroundColor: c.surfaceContainerHigh,
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(width: Spacing.md),
-          ExcludeSemantics(
-            child: Transform.rotate(
-              angle: -.1,
-              child: Icon(
-                unit.id == 'food_drinks' ? Icons.local_cafe_rounded : Icons.auto_stories_rounded,
-                size: 64,
-                color: c.primary,
               ),
-            ),
+              const SizedBox(width: 8),
+              Text('Уроки  $done/$total', style: theme.textTheme.bodySmall),
+            ],
+          ),
+          Spacing.small,
+          Text(
+            unit.title,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: theme.textTheme.titleLarge?.copyWith(height: 1.25),
+          ),
+          Spacing.small,
+          SmoothProgress(
+            value: total == 0 ? 0 : done / total,
+            color: c.primary,
+            backgroundColor: c.surfaceContainerHigh,
           ),
         ],
       ),
     );
   }
-}
-
-class _LessonNode extends StatelessWidget {
-  const _LessonNode({
-    required this.lesson,
-    required this.number,
-    required this.stars,
-    required this.enabled,
-    required this.above,
-    required this.below,
-    required this.onTap,
-  });
-  final Lesson lesson;
-  final int number, stars;
-  final bool enabled, above, below;
-  final VoidCallback? onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final c = theme.colorScheme;
-    final left = number.isOdd;
-    final done = stars >= 0;
-    final active = enabled && !done;
-    final accent = done
-        ? context.palette.success
-        : lesson.exam
-        ? context.palette.accent
-        : c.primary;
-    final face = enabled ? accent : context.palette.disabled;
-    final status = done
-        ? 'Пройден, звёзд: $stars'
-        : active
-        ? 'Доступен'
-        : 'Закрыт';
-    return Semantics(
-      label: 'Урок $number. ${lesson.title}. $status',
-      button: true,
-      enabled: enabled,
-      onTap: onTap,
-      excludeSemantics: true,
-      child: CustomPaint(
-        painter: _Connector(
-          left: left,
-          before: !above
-              ? null
-              : enabled
-              ? context.palette.success
-              : c.outlineVariant,
-          after: !below
-              ? null
-              : done
-              ? context.palette.success
-              : c.outlineVariant,
-        ),
-        child: InkWell(
-          key: ValueKey('lesson-${lesson.id}'),
-          borderRadius: Spacing.round,
-          onTap: onTap,
-          child: Container(
-            constraints: const BoxConstraints(minHeight: 164),
-            padding: const EdgeInsets.symmetric(vertical: Spacing.lg),
-            child: Row(
-              textDirection: left ? TextDirection.ltr : TextDirection.rtl,
-              children: [
-                Expanded(
-                  child: Center(
-                    child: Container(
-                      width: lesson.exam ? 116 : 96,
-                      height: lesson.exam ? 116 : 96,
-                      padding: const EdgeInsets.all(7),
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: c.surface,
-                        border: Border.all(
-                          width: 3,
-                          color: active ? accent.withValues(alpha: .45) : c.surface,
-                        ),
-                      ),
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(color: face, shape: BoxShape.circle),
-                        child: Icon(
-                          lesson.exam
-                              ? Icons.emoji_events_rounded
-                              : lesson.grammar
-                              ? Icons.menu_book_rounded
-                              : done
-                              ? Icons.check_rounded
-                              : active
-                              ? Icons.play_arrow_rounded
-                              : Icons.lock_rounded,
-                          size: active ? 44 : 34,
-                          color: !enabled
-                              ? context.palette.onDisabled
-                              : done
-                              ? context.palette.onSuccess
-                              : lesson.exam
-                              ? context.palette.onAccent
-                              : c.onPrimary,
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-                Expanded(
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: Spacing.sm),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      crossAxisAlignment: left ? CrossAxisAlignment.start : CrossAxisAlignment.end,
-                      children: [
-                        Text(
-                          lesson.exam
-                              ? 'Контрольная'
-                              : lesson.grammar
-                              ? 'Грамматика · ${lesson.level}${enabled ? "" : " · Закрыт"}'
-                              : 'Урок $number',
-                          style: theme.textTheme.bodySmall,
-                        ),
-                        Text(
-                          lesson.title,
-                          textAlign: left ? TextAlign.start : TextAlign.end,
-                          style: theme.textTheme.titleMedium!.copyWith(
-                            color: enabled ? c.onSurface : c.onSurfaceVariant,
-                          ),
-                        ),
-                        Spacing.small,
-                        if (stars == 0)
-                          Text('Зачтено · Повторить', style: theme.textTheme.labelLarge)
-                        else if (done)
-                          Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              for (int n = 0; n < 3; n++)
-                                Icon(
-                                  Icons.star_rounded,
-                                  size: 24,
-                                  color: n < stars ? context.palette.gold : c.outlineVariant,
-                                ),
-                            ],
-                          )
-                        else
-                          Text(
-                            active ? 'Начать →' : 'Закрыт',
-                            style: theme.textTheme.labelLarge!.copyWith(
-                              color: active ? accent : c.onSurfaceVariant,
-                            ),
-                          ),
-                      ],
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-// Each row paints half the curve to the adjacent circle. Anchors follow the actual row size.
-class _Connector extends CustomPainter {
-  const _Connector({required this.left, this.before, this.after});
-  final bool left;
-  final Color? before, after;
-  @override
-  void paint(Canvas canvas, Size size) {
-    final x = size.width * (left ? .25 : .75);
-    final h = size.height / 2;
-    void line(double direction, Color color) {
-      final path = Path()
-        ..moveTo(x, h)
-        ..cubicTo(
-          x,
-          h + direction * h * .86,
-          x,
-          h + direction * h,
-          size.width / 2,
-          h + direction * h,
-        );
-      canvas.drawPath(
-        path,
-        Paint()
-          ..color = color
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 7
-          ..strokeCap = StrokeCap.round,
-      );
-    }
-
-    if (before != null) line(-1, before!);
-    if (after != null) line(1, after!);
-  }
-
-  @override
-  bool shouldRepaint(_Connector old) =>
-      left != old.left || before != old.before || after != old.after;
 }

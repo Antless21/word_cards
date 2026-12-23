@@ -148,10 +148,19 @@ class _HomeState extends State<_Home> with WidgetsBindingObserver {
                       ),
                       child: Row(
                         children: [
-                          Icon(
-                            Icons.local_fire_department_rounded,
-                            color: context.palette.gold,
-                            size: 22,
+                          MotionEvent(
+                            key: ValueKey(streak),
+                            play: streak > 0,
+                            duration: Motion.slow,
+                            builder: (t, child) => Opacity(
+                              opacity: .78 + .22 * cos(t * pi * 4),
+                              child: Transform.scale(scale: 1 + .16 * sin(t * pi), child: child),
+                            ),
+                            child: Icon(
+                              Icons.local_fire_department_rounded,
+                              color: context.palette.gold,
+                              size: 22,
+                            ),
                           ),
                           const SizedBox(width: Spacing.sm),
                           Text(

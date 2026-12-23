@@ -66,7 +66,13 @@ class _LessonScreenState extends State<LessonScreen> {
     final exercise = lesson.current;
     if (exercise == null) return;
     final word = exerciseWord(exercise);
-    if (word != null) WordStore.record(word);
+    priorStatus = null;
+    final shown = step;
+    if (word != null) {
+      WordStore.record(word).then((p) {
+        if (mounted && shown == step) priorStatus = p.status;
+      });
+    }
     if (exercise is MatchPairs) {
       for (final e in exercise.pairs.entries) {
         final target = repository.matching(e.key, [e.value]);
@@ -86,6 +92,7 @@ class _LessonScreenState extends State<LessonScreen> {
     });
   }
 
+  ProgressStatus? priorStatus;
   ProgressStatus? status;
   Object? answer;
   bool confirming = false;
@@ -259,7 +266,7 @@ class _LessonScreenState extends State<LessonScreen> {
             child: PageWidth(
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: Spacing.lg),
-                child: LinearProgressIndicator(
+                child: SmoothProgress(
                   value: lesson.progress,
                   color: c.primary,
                   semanticsLabel: 'Прогресс урока',
@@ -305,7 +312,13 @@ class _LessonScreenState extends State<LessonScreen> {
                     },
                     child: const Text('Не знаю'),
                   ),
-                if (status != null) Chip(label: Text(status!.label)),
+                if (status != null)
+                  Chip(
+                    label: FlashStatus(
+                      status!.label,
+                      changed: priorStatus != null && priorStatus != status,
+                    ),
+                  ),
                 if (exercise is! MatchPairs || lesson.result != null)
                   _LessonPanel(
                     lesson: widget.lesson,
@@ -350,7 +363,7 @@ class _LessonPanel extends StatelessWidget {
         ? expected.entries.map((e) => '${e.key} — ${e.value}').join('   ·   ')
         : expected.toString();
     return AnimatedContainer(
-      duration: const Duration(milliseconds: 180),
+      duration: Motion.time(context, Motion.fast),
       decoration: BoxDecoration(
         borderRadius: const BorderRadius.vertical(top: Radius.circular(Spacing.lg)),
         color: feedback == null

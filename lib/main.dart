@@ -68,7 +68,14 @@ class WordCardsApp extends StatelessWidget {
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       themeMode: settings.theme,
-      builder: kIsWeb ? PageWidth.appBuilder : null,
+      builder: (context, child) {
+        final page = kIsWeb ? PageWidth.appBuilder(context, child) : child!;
+        final media = MediaQuery.of(context);
+        return MediaQuery(
+          data: media.copyWith(disableAnimations: media.disableAnimations || !settings.animations),
+          child: page,
+        );
+      },
       home: FutureBuilder<void>(
         future: startup ?? (repository.isLoaded ? null : repository.load()),
         builder: (context, snapshot) {
@@ -773,9 +780,7 @@ class _TopicGridState extends State<TopicGrid> with AutomaticKeepAliveClientMixi
                                 ),
                               ),
                               Spacing.small,
-                              LinearProgressIndicator(
-                                value: cards.isEmpty ? 0 : learned / cards.length,
-                              ),
+                              SmoothProgress(value: cards.isEmpty ? 0 : learned / cards.length),
                             ],
                           ),
                         ),
@@ -1063,10 +1068,17 @@ class _WordCardsState extends State<WordCards> {
     }
   }
 
+  ProgressStatus? priorStatus;
   WordProgress? feedback;
   void pronounceQuestion() {
     feedback = null;
-    if (!round.finished) WordStore.record(round.word);
+    priorStatus = null;
+    final card = serial;
+    if (!round.finished) {
+      WordStore.record(round.word).then((p) {
+        if (mounted && serial == card) priorStatus = p.status;
+      });
+    }
     if (!round.finished && round.fromEnglish) tts.autoSpeak(round.word.en.first);
   }
 
@@ -1227,7 +1239,7 @@ class _WordCardsState extends State<WordCards> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         AnimatedSwitcher(
-          duration: Duration(milliseconds: MediaQuery.disableAnimationsOf(context) ? 0 : 280),
+          duration: Motion.time(context),
           switchInCurve: Curves.easeOutCubic,
           switchOutCurve: Curves.easeInCubic,
           transitionBuilder: _slide,
@@ -1293,6 +1305,8 @@ class _WordCardsState extends State<WordCards> {
             result: result,
             stats: round.currentStats,
             progress: feedback,
+            statusChanged:
+                priorStatus != null && feedback != null && priorStatus != feedback?.status,
             onAdd:
                 word.personalId != null ||
                     personal ||
@@ -1395,7 +1409,7 @@ class _WordCardsState extends State<WordCards> {
                     child: PageWidth(
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
-                        child: LinearProgressIndicator(
+                        child: SmoothProgress(
                           semanticsLabel: 'Прогресс раунда',
                           value: round.finished
                               ? 1
@@ -1475,12 +1489,14 @@ class AnswerReview extends StatelessWidget {
     required this.result,
     required this.stats,
     this.progress,
+    this.statusChanged = false,
     required this.onAdd,
   });
 
   final AnswerResult result;
   final WordStats stats;
   final WordProgress? progress;
+  final bool statusChanged;
 
   final VoidCallback? onAdd;
 
@@ -1560,7 +1576,7 @@ class AnswerReview extends StatelessWidget {
             children: [
               Row(
                 children: [
-                  Icon(icon, size: 22, color: color),
+                  PopIn(Icon(icon, size: 22, color: color), play: result.accepted),
                   const SizedBox(width: Spacing.sm),
                   Expanded(
                     child: Text(label, style: text.titleMedium?.copyWith(color: color)),
@@ -1583,7 +1599,10 @@ class AnswerReview extends StatelessWidget {
                 crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
                   Chip(
-                    label: Text((progress?.status ?? ProgressStatus.learning).label),
+                    label: FlashStatus(
+                      (progress?.status ?? ProgressStatus.learning).label,
+                      changed: statusChanged,
+                    ),
                     labelStyle: text.labelMedium?.copyWith(color: colors.onSecondaryContainer),
                     backgroundColor: colors.secondaryContainer,
                     side: BorderSide.none,

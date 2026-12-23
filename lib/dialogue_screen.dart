@@ -92,10 +92,14 @@ class _DialogueScreenState extends State<DialogueScreen> {
     }
     setState(() => visible++);
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (scroll.hasClients) {
+      if (mounted && scroll.hasClients) {
+        if (!Motion.enabled(context)) {
+          scroll.jumpTo(scroll.position.maxScrollExtent);
+          return;
+        }
         scroll.animateTo(
           scroll.position.maxScrollExtent,
-          duration: const Duration(milliseconds: 240),
+          duration: Motion.normal,
           curve: Curves.easeOut,
         );
       }
@@ -128,7 +132,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    LinearProgressIndicator(value: visible / d.lines.length),
+                    SmoothProgress(value: visible / d.lines.length),
                     Spacing.small,
                     Text(
                       'Удерживай реплику для перевода. Нажми на выделенное слово, чтобы сохранить его в словарь.',

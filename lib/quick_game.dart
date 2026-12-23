@@ -33,6 +33,8 @@ class _QuickGameState extends _TimedState<QuickGame> {
 
   @override
   void reset() {
+    lost = boosted = null;
+    lastSecond = 0;
     unavailable = widget.audio && !tts.available;
     if (unavailable || words.learned.length < (widget.audio ? 4 : 1)) return;
     round = QuickRound(words.learned, words.basic, audio: widget.audio);
@@ -51,21 +53,30 @@ class _QuickGameState extends _TimedState<QuickGame> {
     super.stopClock();
   }
 
+  int lastSecond = 0;
   @override
   void tick() {
     if (round.finished(elapsed)) {
       stopClock();
       ended = true;
+    } else if (lastSecond == elapsed.inSeconds) {
+      return;
     }
+    lastSecond = elapsed.inSeconds;
     super.tick();
   }
 
+  int? lost, boosted;
   void select(String choice) {
+    final lives = round.lives, previous = round.multiplier;
     if (!round.answer(choice, elapsed)) {
       if (round.finished(elapsed)) tick();
       return;
     }
-    setState(() {});
+    setState(() {
+      lost = round.lives < lives ? round.lives : null;
+      boosted = round.multiplier > previous ? round.multiplier : null;
+    });
     if (widget.audio) tts.stop();
     final right = choice == round.solution;
     WordStore.record(round.prompt, right);
@@ -117,7 +128,7 @@ class _QuickGameState extends _TimedState<QuickGame> {
     }
     final theme = Theme.of(context);
     final c = theme.colorScheme;
-    final remaining = max(0, (round.duration - elapsed).inMilliseconds);
+    final remaining = max(0, round.duration.inSeconds - elapsed.inSeconds) * 1000;
     final timeColor = remaining <= 15000 ? c.error : context.palette.success;
     final answer = round.solution;
     return ListView(
@@ -125,11 +136,23 @@ class _QuickGameState extends _TimedState<QuickGame> {
       children: [
         Row(
           children: [
-            Icon(Icons.timer_outlined, color: timeColor, size: 22),
-            const SizedBox(width: 4),
-            Text(
-              _time(remaining + 999),
-              style: theme.textTheme.titleMedium!.copyWith(color: timeColor),
+            RepaintBoundary(
+              child: PopIn(
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.timer_outlined, color: timeColor, size: 22),
+                    const SizedBox(width: 4),
+                    Text(
+                      _time(remaining + 999),
+                      style: theme.textTheme.titleMedium!.copyWith(color: timeColor),
+                    ),
+                  ],
+                ),
+                key: ValueKey((remaining + 999) ~/ 1000),
+                amount: .09,
+                play: remaining <= 10000,
+              ),
             ),
             Expanded(
               child: FittedBox(
@@ -139,9 +162,14 @@ class _QuickGameState extends _TimedState<QuickGame> {
                     Icon(Icons.bolt_rounded, color: context.palette.accent),
                     Text('${round.score}', style: theme.textTheme.titleLarge),
                     const SizedBox(width: 6),
-                    Text(
-                      '×${round.multiplier}',
-                      style: theme.textTheme.titleMedium!.copyWith(color: context.palette.accent),
+                    PopIn(
+                      Text(
+                        '×${round.multiplier}',
+                        style: theme.textTheme.titleMedium!.copyWith(color: context.palette.accent),
+                      ),
+                      key: ValueKey(boosted),
+                      play: boosted != null,
+                      amount: .32,
                     ),
                   ],
                 ),
@@ -153,10 +181,10 @@ class _QuickGameState extends _TimedState<QuickGame> {
                 child: Row(
                   children: [
                     for (int i = 0; i < 3; i++)
-                      Icon(
-                        Icons.favorite_rounded,
-                        size: 22,
-                        color: i < round.lives ? c.error : c.surfaceContainerHighest,
+                      _Life(
+                        key: ValueKey((i, i == lost)),
+                        full: i < round.lives,
+                        breaking: i == lost,
                       ),
                   ],
                 ),
@@ -164,7 +192,7 @@ class _QuickGameState extends _TimedState<QuickGame> {
           ],
         ),
         Spacing.medium,
-        LinearProgressIndicator(value: remaining / round.duration.inMilliseconds, color: timeColor),
+        SmoothProgress(value: remaining / round.duration.inMilliseconds, color: timeColor),
         Spacing.large,
         Card(
           child: Container(
@@ -271,4 +299,55 @@ class _QuickGameState extends _TimedState<QuickGame> {
       ],
     );
   }
+}
+
+class _Life extends StatelessWidget {
+  const _Life({super.key, required this.full, required this.breaking});
+  final bool full, breaking;
+  @override
+  Widget build(BuildContext context) {
+    final c = Theme.of(context).colorScheme;
+    return RepaintBoundary(
+      child: MotionEvent(
+        play: breaking,
+        duration: Motion.slow,
+        builder: (t, child) => Stack(
+          clipBehavior: Clip.none,
+          children: [
+            child,
+            for (final side in [-1, 1])
+              Positioned(
+                left: side * t * 7,
+                top: 15 * t * t - 4 * t,
+                child: Opacity(
+                  opacity: 1 - t,
+                  child: Transform.rotate(
+                    angle: side * t * .6,
+                    child: ClipRect(
+                      clipper: _Half(side),
+                      child: Icon(Icons.favorite_rounded, size: 22, color: c.error),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+        child: Icon(
+          Icons.favorite_rounded,
+          size: 22,
+          color: full ? c.error : c.surfaceContainerHighest,
+        ),
+      ),
+    );
+  }
+}
+
+class _Half extends CustomClipper<Rect> {
+  const _Half(this.side);
+  final int side;
+  @override
+  Rect getClip(Size size) =>
+      Rect.fromLTWH(side < 0 ? 0 : size.width / 2, 0, size.width / 2, size.height);
+  @override
+  bool shouldReclip(_Half old) => old.side != side;
 }

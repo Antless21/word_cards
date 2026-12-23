@@ -168,6 +168,27 @@ void main() {
     expect(find.byIcon(Icons.auto_awesome_rounded), findsNWidgets(12));
   });
 
+  testWidgets('При уменьшенном движении буквы получают результат без переворота', (t) async {
+    await saveWord('tea', 'чай');
+    t.binding.platformDispatcher.accessibilityFeaturesTestValue = const FakeAccessibilityFeatures(
+      disableAnimations: true,
+    );
+    addTearDown(t.binding.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await show(t, GamesScreen(dictionaryBuilder: (_) => const DictionaryPage()));
+    await tap(t, 'Угадай слово');
+    for (final key in ['C', 'A', 'T']) {
+      await t.tap(find.byKey(ValueKey('key-$key')));
+      await t.pump();
+    }
+    await t.tap(find.text('Проверить'));
+    await t.pump();
+    await t.pump();
+    final line = find.byKey(const ValueKey('guess-0'));
+    expect(line, findsOneWidget);
+    expect(find.descendant(of: line, matching: find.byType(Transform)), findsNothing);
+    await t.pumpAndSettle();
+  });
+
   testWidgets('Ввод с экрана, удаление, восстановление, физическая клавиатура и Enter', (t) async {
     await saveWord('tea', 'чай');
     await show(
@@ -182,12 +203,24 @@ void main() {
       await t.tap(find.byKey(ValueKey('key-$key')));
       await t.pump();
     }
-    await tap(t, 'Проверить');
+    await t.tap(find.text('Проверить'));
+    await t.pump();
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 110));
+    final turns = find.descendant(
+      of: find.byKey(const ValueKey('guess-0')),
+      matching: find.byType(Transform),
+    );
+    expect(turns, findsNWidgets(3));
+    expect(t.widget<Transform>(turns.first).transform.entry(1, 1), lessThan(.95));
+    expect(t.widget<Transform>(turns.last).transform.entry(1, 1), 1);
+    await t.pumpAndSettle();
     expect(find.text('Попытка 2/6'), findsOneWidget);
     await t.pageBack();
     await t.pumpAndSettle();
     await tap(t, 'Угадай слово');
     expect(find.text('Попытка 2/6'), findsOneWidget);
+    expect(turns, findsNothing);
     for (final key in [
       LogicalKeyboardKey.keyT,
       LogicalKeyboardKey.keyE,

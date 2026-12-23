@@ -39,6 +39,7 @@ class SettingsService extends ChangeNotifier {
   int get minutes => _values['minutes'] ?? 1080;
   bool get fromEnglish => _values['fromEnglish'] != false;
   bool get sound => _values['sound'] != false;
+  bool get animations => _values['animations'] != false;
   bool get vibration => _values['vibration'] != false;
   bool get slow => _values['slow'] == true;
   String get accent => _values['accent'] == 'en-US' ? 'en-US' : 'en-GB';
@@ -67,6 +68,7 @@ class SettingsService extends ChangeNotifier {
     bool? fromEnglish,
     int? count,
     bool? sound,
+    bool? animations,
     bool? vibration,
     bool? autoSpeak,
     bool? slow,
@@ -85,6 +87,7 @@ class SettingsService extends ChangeNotifier {
       'fromEnglish': ?fromEnglish,
       'count': ?count,
       'sound': ?sound,
+      'animations': ?animations,
       'vibration': ?vibration,
       'autoSpeak': ?autoSpeak,
       'slow': ?slow,

@@ -131,7 +131,7 @@ class _OnboardingState extends State<Onboarding> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   if (exam == null) ...[
-                    LinearProgressIndicator(value: (page + 1) / 4),
+                    SmoothProgress(value: (page + 1) / 4),
                     Spacing.large,
                     if (page == 0) ...[
                       title('Привет! Давай знакомиться'),

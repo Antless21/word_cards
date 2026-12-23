@@ -120,7 +120,15 @@ class UserBackup {
       }
     }
     final _Map config = d[SettingsService.key] ?? {};
-    for (final k in ['sound', 'vibration', 'reminders', 'autoSpeak', 'slow', 'fromEnglish']) {
+    for (final k in [
+      'sound',
+      'animations',
+      'vibration',
+      'reminders',
+      'autoSpeak',
+      'slow',
+      'fromEnglish',
+    ]) {
       require(!config.containsKey(k) || config[k] is bool);
     }
     require(config['goal'] == null || config['goal'] is String);

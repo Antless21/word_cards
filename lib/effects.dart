@@ -30,10 +30,10 @@ class Celebration extends StatelessWidget {
   final bool active;
   @override
   Widget build(BuildContext context) {
-    if (MediaQuery.disableAnimationsOf(context)) return child;
+    if (!Motion.enabled(context)) return child;
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: 0, end: active ? 1 : 0),
-      duration: const Duration(milliseconds: 1500),
+      duration: Motion.celebrate,
       child: child,
       builder: (context, t, content) => CustomPaint(
         foregroundPainter: active ? _Confetti(t, context.palette) : null,

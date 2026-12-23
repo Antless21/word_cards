@@ -180,7 +180,14 @@ void main() {
     await settings.update(goal: 'Путешествия');
     await mount(
       t,
-      CourseScreen(repository: CourseRepository(reader: (_) async => jsonEncode(course))),
+      Builder(
+        builder: (context) => MediaQuery(
+          data: MediaQuery.of(context).copyWith(disableAnimations: true),
+          child: CourseScreen(
+            repository: CourseRepository(reader: (_) async => jsonEncode(course)),
+          ),
+        ),
+      ),
     );
     expect(find.text('В аэропорту'), findsOneWidget);
     await tap(t, 'Грамматика');

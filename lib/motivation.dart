@@ -53,13 +53,30 @@ class _Host extends State<MotivationHost> with WidgetsBindingObserver {
           duration: const Duration(milliseconds: 1700),
           content: TweenAnimationBuilder<double>(
             tween: Tween(begin: .85, end: 1),
-            duration: const Duration(milliseconds: 320),
+            duration: Motion.time(context, Motion.slow),
             builder: (context, t, child) => Transform.scale(scale: t, child: child),
             child: Row(
               children: [
-                Icon(
-                  Icons.emoji_events_rounded,
-                  color: Theme.of(context).colorScheme.inversePrimary,
+                MotionEvent(
+                  duration: Motion.slow,
+                  builder: (t, c) => Stack(
+                    clipBehavior: Clip.none,
+                    children: [
+                      c,
+                      Positioned(
+                        right: -8,
+                        top: -6,
+                        child: Transform.scale(
+                          scale: 4 * t * (1 - t),
+                          child: const Icon(Icons.auto_awesome, size: 16),
+                        ),
+                      ),
+                    ],
+                  ),
+                  child: Icon(
+                    Icons.emoji_events_rounded,
+                    color: Theme.of(context).colorScheme.inversePrimary,
+                  ),
                 ),
                 const SizedBox(width: 8),
                 Expanded(child: Text(message)),
@@ -171,13 +188,13 @@ class QuestCard extends StatelessWidget {
                           child: TweenAnimationBuilder<double>(
                             key: ValueKey(q.id),
                             tween: Tween(begin: 0, end: (q.progress / q.target).clamp(0, 1)),
-                            duration: const Duration(milliseconds: 450),
+                            duration: Motion.time(context, Motion.slow),
                             builder: (_, v, _) => LinearProgressIndicator(value: v),
                           ),
                         ),
                         const SizedBox(width: 8),
                         AnimatedSwitcher(
-                          duration: const Duration(milliseconds: 270),
+                          duration: Motion.time(context, Motion.normal),
                           child: Text(
                             q.done
                                 ? 'Получено'
@@ -249,7 +266,7 @@ class AchievementsScreen extends StatelessWidget {
                         Text(a.description),
                         if (!quests.earned.contains(a.id)) ...[
                           Spacing.small,
-                          LinearProgressIndicator(value: quests.progressFor(a) / a.target),
+                          SmoothProgress(value: quests.progressFor(a) / a.target),
                           Spacing.small,
                           Text(
                             '${quests.progressFor(a)} из ${a.target}',

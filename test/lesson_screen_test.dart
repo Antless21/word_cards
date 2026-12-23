@@ -80,7 +80,12 @@ void main() {
     await t.pumpWidget(
       MaterialApp(
         theme: AppTheme.light,
-        home: CourseScreen(repository: repo),
+        home: Builder(
+          builder: (context) => MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: true),
+            child: CourseScreen(repository: repo),
+          ),
+        ),
       ),
     );
     await t.pumpAndSettle();

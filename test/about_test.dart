@@ -80,6 +80,8 @@ void main() {
     );
     await t.pumpAndSettle();
     await t.scrollUntilVisible(find.text('О приложении'), 230);
+    await t.ensureVisible(find.text('О приложении'));
+    await t.pumpAndSettle();
     await t.tap(find.text('О приложении'));
     await t.pump();
     await t.runAsync(() async => aboutRepository.info);

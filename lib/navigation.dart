@@ -63,30 +63,51 @@ class _MainMenuState extends State<MainMenu> {
             color: selected ? colors.primary : colors.onSurfaceVariant,
           );
         }),
-        destinations: const [
+        animationDuration: Motion.time(context),
+        destinations: [
           NavigationDestination(
             icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home_rounded),
+            selectedIcon: PopIn(
+              const Icon(Icons.home_rounded),
+              play: index == 0,
+              key: ValueKey(index == 0),
+            ),
             label: 'Главная',
           ),
           NavigationDestination(
             icon: Icon(Icons.route_outlined),
-            selectedIcon: Icon(Icons.route_rounded),
+            selectedIcon: PopIn(
+              const Icon(Icons.route_rounded),
+              play: index == 1,
+              key: ValueKey(index == 1),
+            ),
             label: 'Путь',
           ),
           NavigationDestination(
             icon: Icon(Icons.sports_esports_outlined),
-            selectedIcon: Icon(Icons.sports_esports_rounded),
+            selectedIcon: PopIn(
+              const Icon(Icons.sports_esports_rounded),
+              play: index == 2,
+              key: ValueKey(index == 2),
+            ),
             label: 'Игры',
           ),
           NavigationDestination(
             icon: Icon(Icons.book_outlined),
-            selectedIcon: Icon(Icons.book_rounded),
+            selectedIcon: PopIn(
+              const Icon(Icons.book_rounded),
+              play: index == 3,
+              key: ValueKey(index == 3),
+            ),
             label: 'Словарь',
           ),
           NavigationDestination(
             icon: Icon(Icons.person_outline_rounded),
-            selectedIcon: Icon(Icons.person_rounded),
+            selectedIcon: PopIn(
+              const Icon(Icons.person_rounded),
+              play: index == 4,
+              key: ValueKey(index == 4),
+            ),
             label: 'Профиль',
           ),
         ],

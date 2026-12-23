@@ -9,6 +9,8 @@ import 'package:word_cards/course.dart';
 import 'package:word_cards/course_path.dart';
 import 'package:word_cards/course_repository.dart';
 import 'package:word_cards/learning_progress.dart';
+import 'package:word_cards/isometric_tile.dart';
+import 'package:word_cards/settings_service.dart';
 import 'package:word_cards/lesson_intro.dart';
 import 'package:word_cards/lesson_result.dart';
 import 'package:word_cards/repository.dart' as vocabulary;
@@ -34,7 +36,7 @@ void main() {
   }
 
   // Make a two-unit fixture for the boundary and end-of-course transitions.
-  Future<void> path(WidgetTester t, {bool split = false}) async {
+  Future<void> path(WidgetTester t, {bool split = false, bool motion = false}) async {
     t.view.physicalSize = const Size(340, 740);
     t.view.devicePixelRatio = 1;
     addTearDown(t.view.resetPhysicalSize);
@@ -66,11 +68,83 @@ void main() {
     await t.pumpWidget(
       MaterialApp(
         theme: AppTheme.dark,
-        home: CourseScreen(repository: repo),
+        home: Builder(
+          builder: (context) => MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: !motion),
+            child: CourseScreen(repository: repo),
+          ),
+        ),
       ),
     );
-    await t.pumpAndSettle();
+    if (!motion) {
+      await t.pumpAndSettle();
+      return;
+    }
+    await t.pump();
+    await t.pump();
+    await t.pump(const Duration(seconds: 1));
+    await t.pump();
   }
+
+  testWidgets('Путь останавливает свечение за экраном и возвращается к текущему уроку', (t) async {
+    await path(t, motion: true);
+    final list = t.widget<ListView>(find.byKey(const ValueKey('path-scroll'))).controller!;
+    expect(t.binding.transientCallbackCount, 1);
+    list.jumpTo(list.position.maxScrollExtent);
+    await t.pumpAndSettle();
+    expect(t.binding.transientCallbackCount, 0);
+    await t.tap(find.text('К текущему уроку'));
+    await t.pump();
+    await t.pump(Motion.slow);
+    await t.pump(Motion.slow);
+    expect(list.offset, 0);
+    expect(find.text('Начать'), findsOneWidget);
+    expect(find.text('К текущему уроку'), findsNothing);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('Системное и сохранённое отключение движения не оставляют активных кадров', (
+    t,
+  ) async {
+    await path(t);
+    expect(t.binding.hasScheduledFrame, isFalse);
+    await t.pumpWidget(const SizedBox());
+    await settings.update(animations: false);
+    addTearDown(() => settings.update(animations: true));
+    await settings.load();
+    expect(settings.animations, isFalse);
+    await path(t, motion: true);
+    expect(find.text('Начать'), findsOneWidget);
+    expect(t.binding.transientCallbackCount, 0);
+    expect(t.binding.hasScheduledFrame, isFalse);
+  });
+
+  testWidgets('Открытие следующего раздела воспроизводится один раз после урока', (t) async {
+    await path(t, split: true, motion: true);
+    await t.tap(find.text('В кафе'));
+    await t.pump();
+    await t.pump(Motion.slow);
+    for (final label in ['К заданиям', 'вода', 'Проверить', 'Дальше']) {
+      await tap(t, label);
+    }
+    await t.tap(find.byTooltip('Вернуться на путь'));
+    await t.pump();
+    await t.pump();
+    await t.pump(Motion.normal);
+    IsometricTile current() => t
+        .widgetList<IsometricTile>(find.byType(IsometricTile))
+        .singleWhere((v) => v.state == TileState.current);
+    expect(current().id, 'u1_l2');
+    expect(current().celebration!.value, lessThan(1));
+    await t.pump(Motion.celebrate);
+    await t.pump(Motion.slow);
+    expect(find.byIcon(Icons.star_rounded), findsNWidgets(3));
+    await t.pumpWidget(const SizedBox());
+    await path(t, split: true, motion: true);
+    expect(current().celebration, isNull);
+    expect((await ProgressStore().load()).totalXp, 30);
+    await t.pumpWidget(const SizedBox());
+  });
 
   testWidgets('Путь по центру широкого окна, заголовок и XP с отступами', (t) async {
     t.view.physicalSize = const Size(1440, 900);
@@ -81,7 +155,14 @@ void main() {
       MaterialApp(
         builder: PageWidth.appBuilder,
         theme: AppTheme.dark,
-        home: CourseScreen(repository: CourseRepository(reader: (_) async => jsonEncode(source))),
+        home: Builder(
+          builder: (context) => MediaQuery(
+            data: MediaQuery.of(context).copyWith(disableAnimations: true),
+            child: CourseScreen(
+              repository: CourseRepository(reader: (_) async => jsonEncode(source)),
+            ),
+          ),
+        ),
       ),
     );
     await t.pumpAndSettle();
@@ -104,10 +185,27 @@ void main() {
     });
     addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
     await path(t);
-    expect(find.byIcon(Icons.lock_rounded), findsNWidgets(2));
     expect(
-      t.getCenter(find.byIcon(Icons.play_arrow_rounded)).dx,
-      lessThan(t.getCenter(find.byIcon(Icons.lock_rounded).first).dx),
+      find.descendant(
+        of: find.byKey(const ValueKey('path-unit-food_drinks')),
+        matching: find.byIcon(Icons.lock_rounded),
+      ),
+      findsNWidgets(2),
+    );
+    expect(
+      t.getCenter(find.byIcon(Icons.local_cafe_rounded)).dx,
+      lessThan(
+        t
+            .getCenter(
+              find
+                  .descendant(
+                    of: find.byKey(const ValueKey('path-unit-food_drinks')),
+                    matching: find.byIcon(Icons.lock_rounded),
+                  )
+                  .first,
+            )
+            .dx,
+      ),
     );
     await tap(t, 'За столом');
     expect(find.byType(LessonIntroScreen), findsNothing);
@@ -169,7 +267,13 @@ void main() {
     await path(t);
     expect(find.text('80 XP'), findsOneWidget);
     expect(find.text('Уроки  2/3'), findsOneWidget);
-    expect(find.byIcon(Icons.lock_rounded), findsNothing);
+    expect(
+      find.descendant(
+        of: find.byKey(const ValueKey('path-unit-food_drinks')),
+        matching: find.byIcon(Icons.lock_rounded),
+      ),
+      findsNothing,
+    );
     expect((await ProgressStore().load()).stars, {'u1_l1': 3, 'u1_l2': 3});
   });
 

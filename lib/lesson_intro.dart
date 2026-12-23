@@ -43,7 +43,11 @@ class _LessonIntroScreenState extends State<LessonIntroScreen> {
   }
 
   void go(int i) {
-    pages.animateToPage(i, duration: const Duration(milliseconds: 260), curve: Curves.easeOutCubic);
+    if (!Motion.enabled(context)) {
+      pages.jumpToPage(i);
+      return;
+    }
+    pages.animateToPage(i, duration: Motion.normal, curve: Motion.ease);
   }
 
   @override
@@ -168,7 +172,7 @@ class _LessonIntroScreenState extends State<LessonIntroScreen> {
                           children: [
                             for (int i = 0; i < words.length; i++)
                               AnimatedContainer(
-                                duration: const Duration(milliseconds: 180),
+                                duration: Motion.time(context, Motion.fast),
                                 margin: const EdgeInsets.symmetric(horizontal: 4),
                                 height: 8,
                                 width: i == index ? 24 : 8,

@@ -75,15 +75,24 @@ class _ProfileScreenState extends State<ProfileScreen> with WidgetsBindingObserv
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(icon, size: 26, color: context.palette.gold),
+              PopIn(
+                Icon(icon, size: 26, color: context.palette.gold),
+                key: ValueKey(value),
+                play: icon == Icons.local_fire_department_rounded,
+              ),
               const SizedBox(width: Spacing.sm),
               Flexible(
                 child: FittedBox(
                   fit: BoxFit.scaleDown,
-                  child: Text(
-                    value,
-                    style: text.headlineSmall?.copyWith(color: context.palette.textPrimary),
-                  ),
+                  child: icon == Icons.bolt_rounded
+                      ? XpText(
+                          stats.xp,
+                          style: text.headlineSmall?.copyWith(color: context.palette.textPrimary),
+                        )
+                      : Text(
+                          value,
+                          style: text.headlineSmall?.copyWith(color: context.palette.textPrimary),
+                        ),
                 ),
               ),
             ],

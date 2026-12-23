@@ -119,8 +119,10 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                               padding: Spacing.inset,
                               child: Column(
                                 children: [
-                                  Text(
-                                    '+${value.earned} XP',
+                                  XpText(
+                                    value.earned,
+                                    start: 0,
+                                    prefix: '+',
                                     style: theme.textTheme.headlineLarge!.copyWith(
                                       color: context.palette.textPrimary,
                                     ),
@@ -152,8 +154,10 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                                           ),
                                         ],
                                       ),
-                                      Text(
-                                        'Всего ${value.progress.totalXp} XP',
+                                      XpText(
+                                        value.progress.totalXp,
+                                        start: value.progress.totalXp - value.earned,
+                                        prefix: 'Всего ',
                                         style: theme.textTheme.labelLarge,
                                       ),
                                     ],
@@ -197,7 +201,7 @@ class _Stars extends StatelessWidget {
       label: 'Звёзд: $count из 3',
       child: TweenAnimationBuilder<double>(
         tween: Tween(begin: 0, end: 1),
-        duration: Duration(milliseconds: MediaQuery.disableAnimationsOf(context) ? 0 : 1050),
+        duration: Motion.time(context, Motion.slow * 3),
         builder: (context, t, _) => FittedBox(
           fit: BoxFit.scaleDown,
           child: Row(

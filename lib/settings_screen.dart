@@ -132,6 +132,11 @@ class _SettingsScreenState extends State<SettingsScreen> with _BackupActions<Set
                           (v) => settings.update(vibration: v),
                         ),
                         toggle(
+                          'Анимации',
+                          settings.animations,
+                          (v) => settings.update(animations: v),
+                        ),
+                        toggle(
                           'Автопроизношение слов',
                           settings.autoSpeak,
                           (v) => settings.update(autoSpeak: v),

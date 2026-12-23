@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_colors.dart';
+import 'motion.dart';
+export 'motion.dart';
 export 'app_colors.dart';
 
 abstract final class Spacing {
@@ -24,6 +26,11 @@ abstract final class AppTheme {
     final scheme = colors.scheme(brightness);
     final base = ThemeData(
       useMaterial3: true,
+      pageTransitionsTheme: PageTransitionsTheme(
+        builders: {
+          for (final platform in TargetPlatform.values) platform: const MotionTransitions(),
+        },
+      ),
       colorScheme: scheme,
       fontFamily: 'Inter',
       extensions: [colors],

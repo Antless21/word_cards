@@ -177,7 +177,7 @@ class _PhrasesState extends State<_Phrases> {
               ),
               if (studying > 0) Text('В изучении · $studying'),
               Spacing.small,
-              LinearProgressIndicator(value: learned / deck.length),
+              SmoothProgress(value: learned / deck.length),
             ],
           ),
           trailing: const Icon(Icons.chevron_right_rounded),

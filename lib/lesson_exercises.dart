@@ -263,7 +263,7 @@ class _Option extends StatelessWidget {
       selected: selected,
       enabled: onTap != null,
       child: AnimatedContainer(
-        duration: const Duration(milliseconds: 120),
+        duration: Motion.time(context, Motion.fast),
         constraints: const BoxConstraints(minHeight: 56),
         decoration: BoxDecoration(
           borderRadius: Spacing.buttonCorners,

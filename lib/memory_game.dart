@@ -74,7 +74,7 @@ class _MemoryGameState extends _TimedState<MemoryGame> {
           ],
         ),
         Spacing.medium,
-        LinearProgressIndicator(value: game.matched.length / 6),
+        SmoothProgress(value: game.matched.length / 6),
         Spacing.large,
         LayoutBuilder(
           builder: (context, box) {
@@ -92,14 +92,16 @@ class _MemoryGameState extends _TimedState<MemoryGame> {
                   SizedBox(
                     width: width,
                     height: height,
-                    child: _MemoryCard(
-                      key: ValueKey('memory-$i'),
-                      index: i,
-                      visible: game.visible(i),
-                      text: game.cards[i].text,
-                      found: game.found(i),
-                      wrong: game.visible(i) && !game.found(i) && game.mismatch,
-                      onTap: game.visible(i) || game.mismatch ? null : () => flip(i),
+                    child: RepaintBoundary(
+                      child: _MemoryCard(
+                        key: ValueKey('memory-$i'),
+                        index: i,
+                        visible: game.visible(i),
+                        text: game.cards[i].text,
+                        found: game.found(i),
+                        wrong: game.visible(i) && !game.found(i) && game.mismatch,
+                        onTap: game.visible(i) || game.mismatch ? null : () => flip(i),
+                      ),
                     ),
                   ),
               ],
@@ -154,7 +156,7 @@ class _MemoryCard extends StatelessWidget {
           behavior: HitTestBehavior.opaque,
           child: TweenAnimationBuilder<double>(
             tween: Tween(end: visible ? 1 : 0),
-            duration: Duration(milliseconds: MediaQuery.disableAnimationsOf(context) ? 0 : 240),
+            duration: Motion.time(context),
             builder: (context, t, _) {
               final face = t >= .5;
               final color = !face
