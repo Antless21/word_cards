@@ -93,8 +93,6 @@ def validate(folder, csv_path, morph=None):
                     reason = suspect(sense["pos"], ru, morph)
                     if reason:
                         warnings.append(f"{where} {row['en']} ({sense['pos']}) «{ru}» — {reason}")
-            if len(values) > 5:
-                errors.append(f"{where}: больше пяти переводов с учётом всех значений")
     csv_path.parent.mkdir(parents=True, exist_ok=True)
     with csv_path.open("w", encoding="utf-8-sig", newline="") as out:
         writer = csv.writer(out)

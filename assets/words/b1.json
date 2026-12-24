@@ -8,6 +8,12 @@
         "ru": [
           "плоскость"
         ],
+        "hint": "В геометрии, о двумерной поверхности",
+        "enSynonyms": [],
+        "example": {
+          "en": "Draw a line on this plane.",
+          "ru": "Начерти линию на этой плоскости."
+        },
         "primary": true
       }
     ],
@@ -45,6 +51,18 @@
         "ru": [
           "рак"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Cancer is a terrible disease.",
+          "ru": "Рак — ужасная болезнь.",
+          "source": {
+            "enId": "5956013",
+            "enAuthor": "mailohilohi",
+            "ruId": "13948408",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -87,6 +105,18 @@
         "ru": [
           "теория"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The theory is not accepted.",
+          "ru": "Теория не признана.",
+          "source": {
+            "enId": "43492",
+            "enAuthor": "mamat",
+            "ruId": "13229430",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -129,6 +159,18 @@
         "ru": [
           "похороны"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I attended my friend's funeral.",
+          "ru": "Я был на похоронах друга.",
+          "source": {
+            "enId": "11240304",
+            "enAuthor": "Ergulis",
+            "ruId": "11240412",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -174,6 +216,18 @@
         "ru": [
           "мэр"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The mayor won the election.",
+          "ru": "Мэр выиграл выборы.",
+          "source": {
+            "enId": "4064039",
+            "enAuthor": "Caecilius",
+            "ruId": "5120118",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -219,6 +273,18 @@
         "ru": [
           "кризис"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The country is in crisis.",
+          "ru": "Страна в кризисе.",
+          "source": {
+            "enId": "5499391",
+            "enAuthor": "mailohilohi",
+            "ruId": "5520369",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -264,6 +330,18 @@
         "ru": [
           "терпение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "His patience is worn out.",
+          "ru": "Его терпение лопнуло.",
+          "source": {
+            "enId": "287283",
+            "enAuthor": "CK",
+            "ruId": "499800",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -306,6 +384,20 @@
         "ru": [
           "вселенная"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "cosmos"
+        ],
+        "example": {
+          "en": "The Universe is a mystery.",
+          "ru": "Вселенная – тайна.",
+          "source": {
+            "enId": "8553537",
+            "enAuthor": "Adelpa",
+            "ruId": "10352302",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -351,6 +443,18 @@
         "ru": [
           "литература"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Literature is a nation's future.",
+          "ru": "Литература — будущее нации.",
+          "source": {
+            "enId": "7580715",
+            "enAuthor": "porfiriy",
+            "ruId": "7580860",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -391,8 +495,21 @@
       {
         "pos": "noun",
         "ru": [
-          "поэт"
+          "поэт",
+          "поэтесса"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is a born poet.",
+          "ru": "Он прирожденный поэт.",
+          "source": {
+            "enId": "300663",
+            "enAuthor": "CM",
+            "ruId": "3607463",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -435,6 +552,18 @@
         "ru": [
           "классический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm listening to classical music.",
+          "ru": "Я слушаю классическую музыку.",
+          "source": {
+            "enId": "7780047",
+            "enAuthor": "PokeGamers",
+            "ruId": "7780055",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -478,8 +607,21 @@
       {
         "pos": "noun",
         "ru": [
-          "реальность"
+          "реальность",
+          "действительность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Let's get back to reality.",
+          "ru": "Вернемся к реальности.",
+          "source": {
+            "enId": "12147510",
+            "enAuthor": "Adelpa",
+            "ruId": "12151533",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -526,6 +668,18 @@
         "ru": [
           "демократия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Germany is a parliamentary democracy.",
+          "ru": "Германия - парламентская демократия.",
+          "source": {
+            "enId": "562321",
+            "enAuthor": "shekitten",
+            "ruId": "1436109",
+            "ruAuthor": "Avelesy"
+          }
+        },
         "primary": true
       }
     ],
@@ -568,6 +722,18 @@
         "ru": [
           "недоразумение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is all a misunderstanding.",
+          "ru": "Это всё недоразумение.",
+          "source": {
+            "enId": "2892186",
+            "enAuthor": "CK",
+            "ruId": "3020346",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -610,6 +776,18 @@
         "ru": [
           "горизонт"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Peace is on the horizon.",
+          "ru": "На горизонте замаячил мир.",
+          "source": {
+            "enId": "8785948",
+            "enAuthor": "CK",
+            "ruId": "11011509",
+            "ruAuthor": "carlosalberto"
+          }
+        },
         "primary": true
       }
     ],
@@ -655,6 +833,18 @@
         "ru": [
           "философия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What's the purpose of philosophy?",
+          "ru": "В чём цель философии?",
+          "source": {
+            "enId": "14106304",
+            "enAuthor": "frpzzd",
+            "ruId": "12371130",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -700,6 +890,18 @@
         "ru": [
           "политика"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He distanced himself from politics.",
+          "ru": "Он отошёл от политики.",
+          "source": {
+            "enId": "300346",
+            "enAuthor": "CM",
+            "ruId": "12050971",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -745,6 +947,18 @@
         "ru": [
           "выборы"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The mayor won the election.",
+          "ru": "Мэр выиграл выборы.",
+          "source": {
+            "enId": "4064039",
+            "enAuthor": "Caecilius",
+            "ruId": "5120118",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -787,6 +1001,18 @@
         "ru": [
           "компромисс"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "There will be no compromise.",
+          "ru": "Компромисса не будет.",
+          "source": {
+            "enId": "4665724",
+            "enAuthor": "CK",
+            "ruId": "13379787",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -832,6 +1058,18 @@
         "ru": [
           "репутация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My reputation has been destroyed.",
+          "ru": "Моей репутации конец.",
+          "source": {
+            "enId": "3831721",
+            "enAuthor": "CK",
+            "ruId": "10768418",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -877,6 +1115,18 @@
         "ru": [
           "шпинат"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you eat your spinach?",
+          "ru": "Ты съел шпинат?",
+          "source": {
+            "enId": "1830633",
+            "enAuthor": "CK",
+            "ruId": "12819715",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -922,6 +1172,18 @@
         "ru": [
           "решение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The decision has been made.",
+          "ru": "Решение принято.",
+          "source": {
+            "enId": "2764476",
+            "enAuthor": "CK",
+            "ruId": "3605336",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -964,6 +1226,18 @@
         "ru": [
           "джентльмен"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is a perfect gentleman.",
+          "ru": "Он истинный джентльмен.",
+          "source": {
+            "enId": "304625",
+            "enAuthor": "CM",
+            "ruId": "4323670",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1006,6 +1280,18 @@
         "ru": [
           "лотерея"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you play the lottery?",
+          "ru": "Вы играете в лотерею?",
+          "source": {
+            "enId": "12590255",
+            "enAuthor": "ShiningGem10",
+            "ruId": "12749719",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1051,6 +1337,18 @@
         "ru": [
           "глухой"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Are you deaf or what?",
+          "ru": "Ты что, глухой?",
+          "source": {
+            "enId": "3384309",
+            "enAuthor": "petersmr",
+            "ruId": "3524846",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1091,8 +1389,21 @@
       {
         "pos": "verb",
         "ru": [
-          "доказать"
+          "доказать",
+          "доказывать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What's that going to prove?",
+          "ru": "Что это докажет?",
+          "source": {
+            "enId": "2892700",
+            "enAuthor": "CK",
+            "ruId": "2900067",
+            "ruAuthor": "Wezzel"
+          }
+        },
         "primary": true
       }
     ],
@@ -1139,6 +1450,18 @@
         "ru": [
           "атмосфера"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The moon has no atmosphere.",
+          "ru": "У Луны нет атмосферы.",
+          "source": {
+            "enId": "1537676",
+            "enAuthor": "Zaghawa",
+            "ruId": "2320565",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1184,6 +1507,18 @@
         "ru": [
           "доступ"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you have Internet access?",
+          "ru": "У вас есть доступ к интернету?",
+          "source": {
+            "enId": "10852519",
+            "enAuthor": "andibing",
+            "ruId": "10923053",
+            "ruAuthor": "Inego"
+          }
+        },
         "primary": true
       }
     ],
@@ -1229,6 +1564,18 @@
         "ru": [
           "хирург"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My father is a surgeon.",
+          "ru": "Мой отец - хирург.",
+          "source": {
+            "enId": "9007400",
+            "enAuthor": "CK",
+            "ruId": "9014169",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1271,6 +1618,18 @@
         "ru": [
           "процесс"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The process can't be reversed.",
+          "ru": "Процесс необратим.",
+          "source": {
+            "enId": "10081409",
+            "enAuthor": "CK",
+            "ruId": "11288914",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1313,6 +1672,18 @@
         "ru": [
           "позволить"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Can we afford all this?",
+          "ru": "Мы можем себе всё это позволить?",
+          "source": {
+            "enId": "3328464",
+            "enAuthor": "CK",
+            "ruId": "3519116",
+            "ruAuthor": "alik_farber"
+          }
+        },
         "primary": true
       }
     ],
@@ -1355,6 +1726,18 @@
         "ru": [
           "экономический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The economic situation grew worse.",
+          "ru": "Экономическая ситуация ухудшалась.",
+          "source": {
+            "enId": "807193",
+            "enAuthor": "Source_VOA",
+            "ruId": "2400603",
+            "ruAuthor": "L7ar18"
+          }
+        },
         "primary": true
       }
     ],
@@ -1400,6 +1783,18 @@
         "ru": [
           "финансовый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Are you having financial problems?",
+          "ru": "У вас финансовые проблемы?",
+          "source": {
+            "enId": "2663201",
+            "enAuthor": "CK",
+            "ruId": "3789058",
+            "ruAuthor": "paul_lingvo"
+          }
+        },
         "primary": true
       }
     ],
@@ -1445,6 +1840,18 @@
         "ru": [
           "священник"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is your father a priest?",
+          "ru": "Ваш отец священник?",
+          "source": {
+            "enId": "11271620",
+            "enAuthor": "chaule3",
+            "ruId": "11271622",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1487,6 +1894,20 @@
         "ru": [
           "юмор"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "humour"
+        ],
+        "example": {
+          "en": "I don't understand their humor.",
+          "ru": "Я не понимаю их юмор.",
+          "source": {
+            "enId": "2361526",
+            "enAuthor": "CK",
+            "ruId": "2627420",
+            "ruAuthor": "Olya"
+          }
+        },
         "primary": true
       }
     ],
@@ -1530,8 +1951,23 @@
       {
         "pos": "verb",
         "ru": [
-          "защитить"
+          "защитить",
+          "беречь",
+          "защищать",
+          "оберегать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We're going to protect you.",
+          "ru": "Мы тебя защитим.",
+          "source": {
+            "enId": "3310755",
+            "enAuthor": "CK",
+            "ruId": "4589704",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -1575,8 +2011,21 @@
       {
         "pos": "noun",
         "ru": [
-          "бедность"
+          "бедность",
+          "нищета"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I grew up in poverty.",
+          "ru": "Я вырос в бедности.",
+          "source": {
+            "enId": "2721696",
+            "enAuthor": "Amastan",
+            "ruId": "13940902",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1620,8 +2069,24 @@
       {
         "pos": "noun",
         "ru": [
-          "приз"
+          "приз",
+          "награда",
+          "премия"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "award"
+        ],
+        "example": {
+          "en": "I didn't win the prize.",
+          "ru": "Я не выиграл приз.",
+          "source": {
+            "enId": "6271878",
+            "enAuthor": "CK",
+            "ruId": "6377838",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1664,6 +2129,18 @@
         "ru": [
           "поверхность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This table's surface is smooth.",
+          "ru": "Поверхность этого стола гладкая.",
+          "source": {
+            "enId": "1079144",
+            "enAuthor": "keira_n",
+            "ruId": "3671431",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -1704,8 +2181,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "независимый"
+          "независимый",
+          "самостоятельный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I want to be independent.",
+          "ru": "Я хочу быть независимым.",
+          "source": {
+            "enId": "5961591",
+            "enAuthor": "mailohilohi",
+            "ruId": "5964650",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1751,6 +2241,18 @@
         "ru": [
           "доход"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He has a good income.",
+          "ru": "У него хороший доход.",
+          "source": {
+            "enId": "13960218",
+            "enAuthor": "IdiomHunter",
+            "ruId": "13960769",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1793,6 +2295,18 @@
         "ru": [
           "логика"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I don't get your logic.",
+          "ru": "Не понял логики.",
+          "source": {
+            "enId": "13526091",
+            "enAuthor": "Ooneykcall",
+            "ruId": "13526089",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -1836,8 +2350,21 @@
       {
         "pos": "noun",
         "ru": [
-          "гнев"
+          "гнев",
+          "злость"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He was seething with anger.",
+          "ru": "Он кипел от гнева.",
+          "source": {
+            "enId": "642071",
+            "enAuthor": "CS",
+            "ruId": "642421",
+            "ruAuthor": "Disconnect"
+          }
+        },
         "primary": true
       }
     ],
@@ -1883,6 +2410,18 @@
         "ru": [
           "грязь"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He fell into the mud.",
+          "ru": "Он упал в грязь.",
+          "source": {
+            "enId": "13825770",
+            "enAuthor": "tieguy",
+            "ruId": "12594665",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1926,8 +2465,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "слепой"
+          "слепой",
+          "незрячий"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you think I'm blind?",
+          "ru": "Думаешь, я слепая?",
+          "source": {
+            "enId": "6585131",
+            "enAuthor": "Hybrid",
+            "ruId": "5862637",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -1974,6 +2526,18 @@
         "ru": [
           "честность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "His honesty is beyond doubt.",
+          "ru": "Его честность бесспорна.",
+          "source": {
+            "enId": "283937",
+            "enAuthor": "CK",
+            "ruId": "3938095",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -2014,8 +2578,21 @@
       {
         "pos": "adverb",
         "ru": [
-          "лично"
+          "лично",
+          "персонально"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you know them personally?",
+          "ru": "Ты знал их лично?",
+          "source": {
+            "enId": "3913869",
+            "enAuthor": "CH",
+            "ruId": "6683901",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2058,6 +2635,18 @@
         "ru": [
           "бездомный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Give food to the homeless.",
+          "ru": "Дайте еды бездомным.",
+          "source": {
+            "enId": "3362174",
+            "enAuthor": "_undertoad",
+            "ruId": "3502338",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -2104,6 +2693,20 @@
         "ru": [
           "упрямый"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "obstinate"
+        ],
+        "example": {
+          "en": "I don't like stubborn people.",
+          "ru": "Не люблю упрямых.",
+          "source": {
+            "enId": "5026252",
+            "enAuthor": "AlanF_US",
+            "ruId": "5039425",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2147,8 +2750,21 @@
       {
         "pos": "noun",
         "ru": [
-          "эксперимент"
+          "эксперимент",
+          "опыт"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The experiment was a failure.",
+          "ru": "Эксперимент провалился.",
+          "source": {
+            "enId": "2722401",
+            "enAuthor": "Hybrid",
+            "ruId": "806041",
+            "ruAuthor": "afyodor"
+          }
+        },
         "primary": true
       }
     ],
@@ -2189,8 +2805,21 @@
       {
         "pos": "noun",
         "ru": [
-          "сочувствие"
+          "сочувствие",
+          "сострадание"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm not looking for sympathy.",
+          "ru": "Я не ищу сочувствия.",
+          "source": {
+            "enId": "6867817",
+            "enAuthor": "CK",
+            "ruId": "8343660",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -2236,6 +2865,18 @@
         "ru": [
           "справедливость"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Justice will take its course.",
+          "ru": "Справедливость восторжествует.",
+          "source": {
+            "enId": "4132269",
+            "enAuthor": "chelita2",
+            "ruId": "2464896",
+            "ruAuthor": "Wezzel"
+          }
+        },
         "primary": true
       }
     ],
@@ -2276,8 +2917,21 @@
       {
         "pos": "noun",
         "ru": [
-          "миссия"
+          "миссия",
+          "задание"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The mission was a failure.",
+          "ru": "Миссия провалилась.",
+          "source": {
+            "enId": "13807317",
+            "enAuthor": "tieguy",
+            "ruId": "7857810",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -2320,6 +2974,18 @@
         "ru": [
           "роскошь"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a luxury.",
+          "ru": "Это роскошь.",
+          "source": {
+            "enId": "5173892",
+            "enAuthor": "CK",
+            "ruId": "5175060",
+            "ruAuthor": "astru"
+          }
+        },
         "primary": true
       }
     ],
@@ -2362,6 +3028,18 @@
         "ru": [
           "присутствие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I can sense someone's presence.",
+          "ru": "Я чувствую чьё-то присутствие.",
+          "source": {
+            "enId": "7768888",
+            "enAuthor": "AlanF_US",
+            "ruId": "5310286",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2407,6 +3085,18 @@
         "ru": [
           "исторический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is an historical moment.",
+          "ru": "Это исторический момент.",
+          "source": {
+            "enId": "2790504",
+            "enAuthor": "Hybrid",
+            "ruId": "2791672",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -2452,6 +3142,18 @@
         "ru": [
           "трагедия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a horrible tragedy.",
+          "ru": "Это ужасная трагедия.",
+          "source": {
+            "enId": "4494095",
+            "enAuthor": "CK",
+            "ruId": "4792846",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2495,8 +3197,21 @@
       {
         "pos": "noun",
         "ru": [
-          "брак"
+          "брак",
+          "супружество"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We have a strong marriage.",
+          "ru": "У нас крепкий брак.",
+          "source": {
+            "enId": "11699823",
+            "enAuthor": "CK",
+            "ruId": "11701979",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -2542,6 +3257,18 @@
         "ru": [
           "факс"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What's this hotel's fax number?",
+          "ru": "Какой у этой гостиницы номер факса?",
+          "source": {
+            "enId": "3307007",
+            "enAuthor": "robbieheslop",
+            "ruId": "3662576",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -2587,6 +3314,18 @@
         "ru": [
           "беспомощный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I feel helpless right now.",
+          "ru": "Сейчас я чувствую себя беспомощным.",
+          "source": {
+            "enId": "5218421",
+            "enAuthor": "CK",
+            "ruId": "8952434",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -2632,6 +3371,18 @@
         "ru": [
           "пот"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Wipe the sweat from your brow.",
+          "ru": "Вытри пот со лба.",
+          "source": {
+            "enId": "21248",
+            "enAuthor": "fishda",
+            "ruId": "1554183",
+            "ruAuthor": "Biga"
+          }
+        },
         "primary": true
       }
     ],
@@ -2672,8 +3423,21 @@
       {
         "pos": "noun",
         "ru": [
-          "расследование"
+          "расследование",
+          "следствие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "An investigation is going on.",
+          "ru": "Ведётся расследование.",
+          "source": {
+            "enId": "4918999",
+            "enAuthor": "CK",
+            "ruId": "4560964",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2716,6 +3480,18 @@
         "ru": [
           "страховка"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What does your insurance cover?",
+          "ru": "Что покрывает страховка?",
+          "source": {
+            "enId": "4846667",
+            "enAuthor": "CK",
+            "ruId": "4902480",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2756,8 +3532,21 @@
       {
         "pos": "noun",
         "ru": [
-          "предупреждение"
+          "предупреждение",
+          "предостережение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I think it's a warning.",
+          "ru": "Думаю, это предупреждение.",
+          "source": {
+            "enId": "3178624",
+            "enAuthor": "CK",
+            "ruId": "4090370",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -2800,6 +3589,18 @@
         "ru": [
           "избавиться"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Get rid of the evidence.",
+          "ru": "Избавься от улик.",
+          "source": {
+            "enId": "8619397",
+            "enAuthor": "Amastan",
+            "ruId": "8619407",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -2846,6 +3647,18 @@
         "ru": [
           "комплимент"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He paid me a compliment.",
+          "ru": "Он мне сделал комплимент.",
+          "source": {
+            "enId": "297481",
+            "enAuthor": "CM",
+            "ruId": "929967",
+            "ruAuthor": "FeuDRenais"
+          }
+        },
         "primary": true
       }
     ],
@@ -2888,6 +3701,18 @@
         "ru": [
           "сбежать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "How did you all escape?",
+          "ru": "Как вы все сбежали?",
+          "source": {
+            "enId": "2870208",
+            "enAuthor": "CK",
+            "ruId": "12588937",
+            "ruAuthor": "LanguagesLover"
+          }
+        },
         "primary": true
       }
     ],
@@ -2933,6 +3758,20 @@
         "ru": [
           "наказание"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "penalty"
+        ],
+        "example": {
+          "en": "She deserved the punishment.",
+          "ru": "Она заслужила наказание.",
+          "source": {
+            "enId": "12925186",
+            "enAuthor": "Amghar",
+            "ruId": "12925247",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -2976,8 +3815,21 @@
       {
         "pos": "noun",
         "ru": [
-          "собственность"
+          "собственность",
+          "имущество"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This house is his property.",
+          "ru": "Этот дом - его собственность.",
+          "source": {
+            "enId": "9042841",
+            "enAuthor": "Ergulis",
+            "ruId": "13493936",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3020,6 +3872,18 @@
         "ru": [
           "выздоровление"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He's on the road to recovery.",
+          "ru": "Он на пути к выздоровлению.",
+          "source": {
+            "enId": "10012992",
+            "enAuthor": "sundown",
+            "ruId": "13700005",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3063,8 +3927,21 @@
       {
         "pos": "noun",
         "ru": [
-          "стресс"
+          "стресс",
+          "напряжение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's a reaction to stress.",
+          "ru": "Это реакция на стресс.",
+          "source": {
+            "enId": "13740270",
+            "enAuthor": "frpzzd",
+            "ruId": "13740264",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3110,6 +3987,18 @@
         "ru": [
           "организация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She's a member of this organization.",
+          "ru": "Она член этой организации.",
+          "source": {
+            "enId": "5756969",
+            "enAuthor": "Serhiy",
+            "ruId": "1008831",
+            "ruAuthor": "saiko"
+          }
+        },
         "primary": true
       }
     ],
@@ -3155,6 +4044,18 @@
         "ru": [
           "республика"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Germany is a parliamentary republic.",
+          "ru": "Германия — парламентская республика.",
+          "source": {
+            "enId": "394469",
+            "enAuthor": "shekitten",
+            "ruId": "394451",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -3200,6 +4101,18 @@
         "ru": [
           "философ"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm a philosopher at heart.",
+          "ru": "В душе я философ.",
+          "source": {
+            "enId": "8466697",
+            "enAuthor": "Ivanovb",
+            "ruId": "8466690",
+            "ruAuthor": "Ivanovb"
+          }
+        },
         "primary": true
       }
     ],
@@ -3245,6 +4158,18 @@
         "ru": [
           "демократический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Taiwan is the democratic China.",
+          "ru": "Тайвань — это демократический Китай.",
+          "source": {
+            "enId": "4488823",
+            "enAuthor": "ieflicca",
+            "ruId": "4488828",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -3290,6 +4215,18 @@
         "ru": [
           "жертва"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She is not the victim.",
+          "ru": "Она не жертва.",
+          "source": {
+            "enId": "1159733",
+            "enAuthor": "tinytina",
+            "ruId": "3988319",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -3335,6 +4272,18 @@
         "ru": [
           "доказательство"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "There's no proof of that.",
+          "ru": "Этому нет доказательств.",
+          "source": {
+            "enId": "2313188",
+            "enAuthor": "MrShoval",
+            "ruId": "1738721",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3380,6 +4329,18 @@
         "ru": [
           "безработица"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The unemployment level is high.",
+          "ru": "Уровень безработицы высок.",
+          "source": {
+            "enId": "6942373",
+            "enAuthor": "AlanF_US",
+            "ruId": "4636531",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -3423,8 +4384,21 @@
       {
         "pos": "adverb",
         "ru": [
-          "благополучно"
+          "благополучно",
+          "безопасно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you arrive home safely?",
+          "ru": "Ты благополучно добрался до дома?",
+          "source": {
+            "enId": "3257327",
+            "enAuthor": "janms",
+            "ruId": "8311538",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3467,6 +4441,18 @@
         "ru": [
           "хор"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I have choir practice tonight.",
+          "ru": "У меня вечером репетиция хора.",
+          "source": {
+            "enId": "13061670",
+            "enAuthor": "araneo",
+            "ruId": "13061677",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3513,6 +4499,18 @@
         "ru": [
           "гражданство"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you have dual citizenship?",
+          "ru": "У Вас двойное гражданство?",
+          "source": {
+            "enId": "12035283",
+            "enAuthor": "ddnktr",
+            "ruId": "12042805",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3553,8 +4551,24 @@
       {
         "pos": "adverb",
         "ru": [
-          "редко"
+          "редко",
+          "изредка",
+          "нечасто"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "seldom"
+        ],
+        "example": {
+          "en": "I rarely make a mistake.",
+          "ru": "Я редко ошибаюсь.",
+          "source": {
+            "enId": "5916499",
+            "enAuthor": "CK",
+            "ruId": "5167157",
+            "ruAuthor": "alik_farber"
+          }
+        },
         "primary": true
       }
     ],
@@ -3597,6 +4611,18 @@
         "ru": [
           "устоять"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I couldn't resist the temptation.",
+          "ru": "Я не мог устоять перед соблазном.",
+          "source": {
+            "enId": "3820336",
+            "enAuthor": "CK",
+            "ruId": "3976515",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -3639,6 +4665,18 @@
         "ru": [
           "поэзия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This movie is about poetry.",
+          "ru": "Это фильм о поэзии.",
+          "source": {
+            "enId": "13885724",
+            "enAuthor": "tieguy",
+            "ruId": "14113485",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3685,6 +4723,18 @@
         "ru": [
           "император"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Long live the Emperor!",
+          "ru": "Виват, Император!",
+          "source": {
+            "enId": "569233",
+            "enAuthor": "Scott",
+            "ruId": "636121",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -3730,6 +4780,18 @@
         "ru": [
           "жестокий"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is a cruel person.",
+          "ru": "Он жестокий человек.",
+          "source": {
+            "enId": "919059",
+            "enAuthor": "Shiawase",
+            "ruId": "2308551",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3775,6 +4837,18 @@
         "ru": [
           "потенциал"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She is full of potential.",
+          "ru": "У неё большой потенциал.",
+          "source": {
+            "enId": "2628155",
+            "enAuthor": "Hybrid",
+            "ruId": "4258702",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -3817,6 +4891,18 @@
         "ru": [
           "открытие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a surprising discovery.",
+          "ru": "Это неожиданное открытие.",
+          "source": {
+            "enId": "55760",
+            "enAuthor": "CK",
+            "ruId": "1591950",
+            "ruAuthor": "Biga"
+          }
+        },
         "primary": true
       }
     ],
@@ -3859,6 +4945,18 @@
         "ru": [
           "запятая"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "A comma isn't necessary here.",
+          "ru": "Здесь запятая не нужна.",
+          "source": {
+            "enId": "13051473",
+            "enAuthor": "araneo",
+            "ruId": "3692797",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -3901,6 +4999,18 @@
         "ru": [
           "ценный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "That was a valuable experience.",
+          "ru": "Это был ценный опыт.",
+          "source": {
+            "enId": "67078",
+            "enAuthor": "CK",
+            "ruId": "2600845",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -3943,6 +5053,20 @@
         "ru": [
           "человечество"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "mankind"
+        ],
+        "example": {
+          "en": "There is hope for humanity.",
+          "ru": "У человечества есть надежда.",
+          "source": {
+            "enId": "6611722",
+            "enAuthor": "mailohilohi",
+            "ruId": "7332813",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -3988,6 +5112,20 @@
         "ru": [
           "серьёзный"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "grave"
+        ],
+        "example": {
+          "en": "This is a serious matter.",
+          "ru": "Это дело серьёзное.",
+          "source": {
+            "enId": "3022331",
+            "enAuthor": "sharptoothed",
+            "ruId": "3022332",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -4033,6 +5171,18 @@
         "ru": [
           "отражение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's a reflection of our society.",
+          "ru": "Это отражение нашего общества.",
+          "source": {
+            "enId": "4638753",
+            "enAuthor": "Hybrid",
+            "ruId": "5339791",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -4075,6 +5225,18 @@
         "ru": [
           "презентация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "How did the presentation go?",
+          "ru": "Как презентация?",
+          "source": {
+            "enId": "8589023",
+            "enAuthor": "CK",
+            "ruId": "8590545",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4120,6 +5282,18 @@
         "ru": [
           "дюжина"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I bought a dozen eggs.",
+          "ru": "Я купил дюжину яиц.",
+          "source": {
+            "enId": "10136126",
+            "enAuthor": "DJ_Saidez",
+            "ruId": "1017117",
+            "ruAuthor": "Aleksej"
+          }
+        },
         "primary": true
       }
     ],
@@ -4165,6 +5339,18 @@
         "ru": [
           "чудо"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's a miracle you survived.",
+          "ru": "Чудо, что ты выжил.",
+          "source": {
+            "enId": "3721780",
+            "enAuthor": "CM",
+            "ruId": "7325585",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -4205,8 +5391,21 @@
       {
         "pos": "verb",
         "ru": [
-          "предупредить"
+          "предупредить",
+          "предупреждать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We have to warn them.",
+          "ru": "Надо их предупредить.",
+          "source": {
+            "enId": "1806259",
+            "enAuthor": "Spamster",
+            "ruId": "10578026",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4247,8 +5446,21 @@
       {
         "pos": "noun",
         "ru": [
-          "любопытство"
+          "любопытство",
+          "любознательность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I was led by curiosity.",
+          "ru": "Мною двигало любопытство.",
+          "source": {
+            "enId": "5747579",
+            "enAuthor": "CM",
+            "ruId": "7995369",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4291,6 +5503,18 @@
         "ru": [
           "центральный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Which way is Central Park?",
+          "ru": "Как пройти к Центральному парку?",
+          "source": {
+            "enId": "51267",
+            "enAuthor": "CK",
+            "ruId": "9368132",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4337,7 +5561,40 @@
         "ru": [
           "железо"
         ],
+        "hint": "Металл, из которого делают сталь",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is this made of iron?",
+          "ru": "Это из железа?",
+          "source": {
+            "enId": "13062442",
+            "enAuthor": "rul",
+            "ruId": "6608383",
+            "ruAuthor": "nina99nv"
+          }
+        },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "гладить",
+          "утюжить"
+        ],
+        "hint": "Убирать складки на одежде",
+        "enSynonyms": [
+          "press"
+        ],
+        "example": null
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "железный"
+        ],
+        "hint": "О предмете из определённого металла",
+        "enSynonyms": [],
+        "example": null
       }
     ],
     "topics": [
@@ -4382,6 +5639,18 @@
         "ru": [
           "официально"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My summer is officially over.",
+          "ru": "Моё лето официально закончилось.",
+          "source": {
+            "enId": "11115286",
+            "enAuthor": "sundown",
+            "ruId": "3435509",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -4424,6 +5693,18 @@
         "ru": [
           "временный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a temporary problem.",
+          "ru": "Это временная проблема.",
+          "source": {
+            "enId": "12222418",
+            "enAuthor": "CK",
+            "ruId": "12222419",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4468,8 +5749,21 @@
       {
         "pos": "noun",
         "ru": [
-          "энтузиазм"
+          "энтузиазм",
+          "воодушевление"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What enthusiasm they work with!",
+          "ru": "С каким энтузиазмом они работают!",
+          "source": {
+            "enId": "2318183",
+            "enAuthor": "Gulliver",
+            "ruId": "2757839",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4516,6 +5810,18 @@
         "ru": [
           "отсутствие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I soon noticed his absence.",
+          "ru": "Вскоре я заметил его отсутствие.",
+          "source": {
+            "enId": "260047",
+            "enAuthor": "CM",
+            "ruId": "5089228",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -4556,8 +5862,21 @@
       {
         "pos": "noun",
         "ru": [
-          "союз"
+          "союз",
+          "объединение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Long live the Soviet Union!",
+          "ru": "Да здравствует Советский Союз!",
+          "source": {
+            "enId": "435498",
+            "enAuthor": "Clavain",
+            "ruId": "3343852",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4600,6 +5919,18 @@
         "ru": [
           "одобрение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I am waiting for approval.",
+          "ru": "Я жду одобрения.",
+          "source": {
+            "enId": "4935986",
+            "enAuthor": "konkorde",
+            "ruId": "7003137",
+            "ruAuthor": "fjay69"
+          }
+        },
         "primary": true
       }
     ],
@@ -4645,6 +5976,20 @@
         "ru": [
           "победа"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "triumph"
+        ],
+        "example": {
+          "en": "This is an important victory.",
+          "ru": "Это важная победа.",
+          "source": {
+            "enId": "5096618",
+            "enAuthor": "CK",
+            "ruId": "5103958",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4687,6 +6032,18 @@
         "ru": [
           "гитарист"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You're a very good guitarist.",
+          "ru": "Ты очень хороший гитарист.",
+          "source": {
+            "enId": "954826",
+            "enAuthor": "CK",
+            "ruId": "4649163",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -4729,6 +6086,18 @@
         "ru": [
           "лысый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is your father bald?",
+          "ru": "Ваш отец лысый?",
+          "source": {
+            "enId": "8979311",
+            "enAuthor": "CK",
+            "ruId": "12293075",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4772,6 +6141,18 @@
         "ru": [
           "разочарование"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The picnic was a disappointment.",
+          "ru": "Пикник обернулся разочарованием.",
+          "source": {
+            "enId": "34808",
+            "enAuthor": "CK",
+            "ruId": "423160",
+            "ruAuthor": "Hellerick"
+          }
+        },
         "primary": true
       }
     ],
@@ -4817,6 +6198,18 @@
         "ru": [
           "типичный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a typical blog.",
+          "ru": "Это типичный блог.",
+          "source": {
+            "enId": "3733998",
+            "enAuthor": "CK",
+            "ruId": "5058800",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -4859,6 +6252,18 @@
         "ru": [
           "телеграмма"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you get my telegram?",
+          "ru": "Ты получил мою телеграмму?",
+          "source": {
+            "enId": "12319903",
+            "enAuthor": "CK",
+            "ruId": "13938363",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -4904,6 +6309,18 @@
         "ru": [
           "политик"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's hard being a politician.",
+          "ru": "Тяжело быть политиком.",
+          "source": {
+            "enId": "5096254",
+            "enAuthor": "CK",
+            "ruId": "5100413",
+            "ruAuthor": "alik_farber"
+          }
+        },
         "primary": true
       }
     ],
@@ -4949,6 +6366,18 @@
         "ru": [
           "стрела"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The arrow hit the target.",
+          "ru": "Стрела попала в цель.",
+          "source": {
+            "enId": "324144",
+            "enAuthor": "CK",
+            "ruId": "2482057",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -4991,6 +6420,18 @@
         "ru": [
           "критический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The situation is extremely critical.",
+          "ru": "Ситуация просто критическая.",
+          "source": {
+            "enId": "3555401",
+            "enAuthor": "vvv123",
+            "ruId": "4004858",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -5037,6 +6478,18 @@
         "ru": [
           "конституция"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Algeria has a constitution.",
+          "ru": "У Алжира есть конституция.",
+          "source": {
+            "enId": "8222701",
+            "enAuthor": "Amastan",
+            "ruId": "11997517",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5082,6 +6535,20 @@
         "ru": [
           "положиться"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "depend"
+        ],
+        "example": {
+          "en": "You can rely on her.",
+          "ru": "На неё можно положиться.",
+          "source": {
+            "enId": "10078",
+            "enAuthor": "CK",
+            "ruId": "3261031",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5122,8 +6589,21 @@
       {
         "pos": "noun",
         "ru": [
-          "ответственность"
+          "ответственность",
+          "обязанность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It is a big responsibility.",
+          "ru": "Это большая ответственность.",
+          "source": {
+            "enId": "2738290",
+            "enAuthor": "afyodor",
+            "ruId": "2674752",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -5166,6 +6646,18 @@
         "ru": [
           "орган"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The organ started to play.",
+          "ru": "Заиграл орган.",
+          "source": {
+            "enId": "3729601",
+            "enAuthor": "CM",
+            "ruId": "5332729",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5209,8 +6701,22 @@
       {
         "pos": "verb",
         "ru": [
-          "отрицать"
+          "отрицать",
+          "опровергать",
+          "опровергнуть"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Don't try to deny it.",
+          "ru": "Не пытайся это отрицать.",
+          "source": {
+            "enId": "2275344",
+            "enAuthor": "CK",
+            "ruId": "2749442",
+            "ruAuthor": "afyodor"
+          }
+        },
         "primary": true
       }
     ],
@@ -5253,6 +6759,18 @@
         "ru": [
           "богиня"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "No one approaches the goddess.",
+          "ru": "Никто не подходит к богине.",
+          "source": {
+            "enId": "8218898",
+            "enAuthor": "carlosalberto",
+            "ruId": "10702319",
+            "ruAuthor": "carlosalberto"
+          }
+        },
         "primary": true
       }
     ],
@@ -5296,8 +6814,24 @@
       {
         "pos": "noun",
         "ru": [
-          "ущерб"
+          "ущерб",
+          "вред",
+          "повреждение"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "harm"
+        ],
+        "example": {
+          "en": "The damage is already done.",
+          "ru": "Ущерб уже нанесён.",
+          "source": {
+            "enId": "2901156",
+            "enAuthor": "Hybrid",
+            "ruId": "4296759",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5340,6 +6874,18 @@
         "ru": [
           "восход"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you see the sunrise?",
+          "ru": "Ты видел восход солнца?",
+          "source": {
+            "enId": "11028532",
+            "enAuthor": "megamanenm",
+            "ruId": "11810730",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5380,27 +6926,42 @@
       {
         "pos": "adjective",
         "ru": [
-          "круглый"
+          "круглый",
+          "округлый"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "circular"
+        ],
+        "example": null,
         "primary": true
       },
       {
         "pos": "noun",
         "ru": [
           "раунд"
-        ]
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": null
       },
       {
         "pos": "noun",
         "ru": [
           "круг"
-        ]
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": null
       },
       {
         "pos": "preposition",
         "ru": [
           "вокруг"
-        ]
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": null
       }
     ],
     "topics": [
@@ -5445,6 +7006,18 @@
         "ru": [
           "происхождение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you know the origin?",
+          "ru": "Вы знаете происхождение?",
+          "source": {
+            "enId": "11480767",
+            "enAuthor": "carlosalberto",
+            "ruId": "11480799",
+            "ruAuthor": "carlosalberto"
+          }
+        },
         "primary": true
       }
     ],
@@ -5487,6 +7060,18 @@
         "ru": [
           "бекон"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We had bacon and eggs.",
+          "ru": "Мы ели яичницу с беконом.",
+          "source": {
+            "enId": "1983843",
+            "enAuthor": "Spamster",
+            "ruId": "5743387",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -5535,6 +7120,18 @@
         "ru": [
           "чемпион"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's the champion who wins.",
+          "ru": "Побеждает чемпион.",
+          "source": {
+            "enId": "12232207",
+            "enAuthor": "Miktsoanit",
+            "ruId": "14118877",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5578,8 +7175,21 @@
       {
         "pos": "preposition",
         "ru": [
-          "включая"
+          "включая",
+          "в том числе"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Everyone makes mistakes, including you.",
+          "ru": "Все делают ошибки, включая вас.",
+          "source": {
+            "enId": "13053859",
+            "enAuthor": "Nuel",
+            "ruId": "13053870",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5622,6 +7232,18 @@
         "ru": [
           "курок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I didn't pull the trigger.",
+          "ru": "Я не спустил курок.",
+          "source": {
+            "enId": "2283601",
+            "enAuthor": "CK",
+            "ruId": "3455747",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -5664,6 +7286,20 @@
         "ru": [
           "равновесие"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "equilibrium"
+        ],
+        "example": {
+          "en": "He almost lost his balance.",
+          "ru": "Он чуть не потерял равновесие.",
+          "source": {
+            "enId": "7384570",
+            "enAuthor": "CH",
+            "ruId": "7940506",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5704,8 +7340,21 @@
       {
         "pos": "noun",
         "ru": [
-          "защита"
+          "защита",
+          "охрана"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is for your protection.",
+          "ru": "Это для твоей защиты.",
+          "source": {
+            "enId": "1690570",
+            "enAuthor": "Spamster",
+            "ruId": "11629945",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5752,6 +7401,18 @@
         "ru": [
           "минимальный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What are the minimum requirements?",
+          "ru": "Каковы минимальные требования?",
+          "source": {
+            "enId": "8056731",
+            "enAuthor": "jameslin011",
+            "ruId": "8056749",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -5796,8 +7457,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "гнилой"
+          "гнилой",
+          "тухлый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a rotten apple.",
+          "ru": "Это гнилое яблоко.",
+          "source": {
+            "enId": "10321084",
+            "enAuthor": "CK",
+            "ruId": "13681027",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5842,8 +7516,23 @@
       {
         "pos": "adverb",
         "ru": [
-          "немедленно"
+          "немедленно",
+          "тотчас"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "at once"
+        ],
+        "example": {
+          "en": "We have to decide immediately.",
+          "ru": "Решать надо немедленно.",
+          "source": {
+            "enId": "13840015",
+            "enAuthor": "rul",
+            "ruId": "13840033",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5886,6 +7575,18 @@
         "ru": [
           "монах"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He lives like a monk.",
+          "ru": "Он живёт как монах.",
+          "source": {
+            "enId": "2473434",
+            "enAuthor": "Hybrid",
+            "ruId": "4718729",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5928,6 +7629,20 @@
         "ru": [
           "альтернатива"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "option"
+        ],
+        "example": {
+          "en": "There is only one alternative.",
+          "ru": "Есть только одна альтернатива.",
+          "source": {
+            "enId": "10610339",
+            "enAuthor": "sangelo",
+            "ruId": "10613977",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -5970,6 +7685,18 @@
         "ru": [
           "подход"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a new approach.",
+          "ru": "Это новый подход.",
+          "source": {
+            "enId": "3264696",
+            "enAuthor": "CK",
+            "ruId": "3275114",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -6012,6 +7739,18 @@
         "ru": [
           "элемент"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Sodium is an ubiquitous element.",
+          "ru": "Натрий — вездесущий элемент.",
+          "source": {
+            "enId": "11160553",
+            "enAuthor": "SunnyMoon",
+            "ruId": "3255026",
+            "ruAuthor": "Aleksej"
+          }
+        },
         "primary": true
       }
     ],
@@ -6054,6 +7793,20 @@
         "ru": [
           "операция"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "surgery"
+        ],
+        "example": {
+          "en": "How did the operation go?",
+          "ru": "Как прошла операция?",
+          "source": {
+            "enId": "10906843",
+            "enAuthor": "CK",
+            "ruId": "4922420",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6094,8 +7847,22 @@
       {
         "pos": "noun",
         "ru": [
-          "регион"
+          "регион",
+          "область",
+          "район"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The region has many rivers.",
+          "ru": "В регионе много рек.",
+          "source": {
+            "enId": "8937700",
+            "enAuthor": "carlosalberto",
+            "ruId": "8937722",
+            "ruAuthor": "carlosalberto"
+          }
+        },
         "primary": true
       }
     ],
@@ -6142,6 +7909,18 @@
         "ru": [
           "атомный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Here is an atomic power plant.",
+          "ru": "Вот атомная электростанция.",
+          "source": {
+            "enId": "61764",
+            "enAuthor": "CK",
+            "ruId": "2052485",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6185,8 +7964,21 @@
       {
         "pos": "noun",
         "ru": [
-          "конфликт"
+          "конфликт",
+          "столкновение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I tried to avoid conflict.",
+          "ru": "Я пытался избежать конфликта.",
+          "source": {
+            "enId": "259180",
+            "enAuthor": "CM",
+            "ruId": "12460228",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6230,8 +8022,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "талантливый"
+          "талантливый",
+          "одарённый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He's a very talented man.",
+          "ru": "Он очень талантлив.",
+          "source": {
+            "enId": "427735",
+            "enAuthor": "witbrock",
+            "ruId": "1542429",
+            "ruAuthor": "Biga"
+          }
+        },
         "primary": true
       }
     ],
@@ -6277,6 +8082,18 @@
         "ru": [
           "тротуар"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The sidewalk is very slippery.",
+          "ru": "Тротуар очень скользкий.",
+          "source": {
+            "enId": "8961562",
+            "enAuthor": "CK",
+            "ruId": "8967713",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6322,6 +8139,18 @@
         "ru": [
           "формула"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I don't find the formula.",
+          "ru": "Я не нахожу формулу.",
+          "source": {
+            "enId": "4317435",
+            "enAuthor": "Eldad",
+            "ruId": "1952105",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -6367,6 +8196,18 @@
         "ru": [
           "жидкость"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Water is a colourless liquid.",
+          "ru": "Вода - бесцветная жидкость.",
+          "source": {
+            "enId": "12995389",
+            "enAuthor": "araneo",
+            "ruId": "12996055",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6409,6 +8250,18 @@
         "ru": [
           "няня"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I need a babysitter.",
+          "ru": "Мне нужна няня.",
+          "source": {
+            "enId": "8827206",
+            "enAuthor": "CK",
+            "ruId": "8087956",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -6451,6 +8304,18 @@
         "ru": [
           "цивилизация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "They destroyed the native civilization.",
+          "ru": "Они уничтожили местную цивилизацию.",
+          "source": {
+            "enId": "306464",
+            "enAuthor": "shekitten",
+            "ruId": "11768738",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6497,6 +8362,18 @@
         "ru": [
           "сочинение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Her composition was free from mistakes.",
+          "ru": "В её сочинении не было ошибок.",
+          "source": {
+            "enId": "309309",
+            "enAuthor": "CK",
+            "ruId": "5354162",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -6540,8 +8417,23 @@
       {
         "pos": "noun",
         "ru": [
-          "катастрофа"
+          "катастрофа",
+          "бедствие"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "catastrophe"
+        ],
+        "example": {
+          "en": "It was a total disaster.",
+          "ru": "Это была полная катастрофа.",
+          "source": {
+            "enId": "2207464",
+            "enAuthor": "Hybrid",
+            "ruId": "4155681",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6585,8 +8477,21 @@
       {
         "pos": "verb",
         "ru": [
-          "переписать"
+          "переписать",
+          "переписывать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You'd better rewrite the article.",
+          "ru": "Лучше перепиши статью.",
+          "source": {
+            "enId": "5019485",
+            "enAuthor": "nickyeow",
+            "ruId": "5019657",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6631,8 +8536,25 @@
       {
         "pos": "noun",
         "ru": [
-          "смелость"
+          "смелость",
+          "мужество",
+          "отвага",
+          "храбрость"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "bravery"
+        ],
+        "example": {
+          "en": "I don't have your courage.",
+          "ru": "У меня нет твоей смелости.",
+          "source": {
+            "enId": "2276061",
+            "enAuthor": "CK",
+            "ruId": "4889119",
+            "ruAuthor": "tikan0"
+          }
+        },
         "primary": true
       }
     ],
@@ -6678,6 +8600,20 @@
         "ru": [
           "вслух"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "out loud"
+        ],
+        "example": {
+          "en": "I was just thinking aloud.",
+          "ru": "Я просто думал вслух.",
+          "source": {
+            "enId": "3949377",
+            "enAuthor": "Hybrid",
+            "ruId": "8663607",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6720,6 +8656,18 @@
         "ru": [
           "инструктор"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She's a yoga instructor.",
+          "ru": "Она инструктор по йоге.",
+          "source": {
+            "enId": "1654064",
+            "enAuthor": "Spamster",
+            "ruId": "2237564",
+            "ruAuthor": "corvard"
+          }
+        },
         "primary": true
       }
     ],
@@ -6760,8 +8708,21 @@
       {
         "pos": "verb",
         "ru": [
-          "убедить"
+          "убедить",
+          "убеждать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "How did you convince them?",
+          "ru": "Как ты их убедил?",
+          "source": {
+            "enId": "1495813",
+            "enAuthor": "CK",
+            "ruId": "12004295",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -6807,6 +8768,18 @@
         "ru": [
           "уголь"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We've run out of coal.",
+          "ru": "У нас кончился уголь.",
+          "source": {
+            "enId": "4397500",
+            "enAuthor": "CK",
+            "ruId": "4787258",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -6849,6 +8822,18 @@
         "ru": [
           "рай"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Canada is not a paradise.",
+          "ru": "Канада не рай.",
+          "source": {
+            "enId": "2439794",
+            "enAuthor": "Hybrid",
+            "ruId": "3476278",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -6889,8 +8874,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "положительный"
+          "положительный",
+          "позитивный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It was a positive experience.",
+          "ru": "Это был положительный опыт.",
+          "source": {
+            "enId": "5096246",
+            "enAuthor": "CK",
+            "ruId": "5987462",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -6934,8 +8932,21 @@
       {
         "pos": "noun",
         "ru": [
-          "хаос"
+          "хаос",
+          "беспорядок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm not fond of chaos.",
+          "ru": "Я не люблю хаос.",
+          "source": {
+            "enId": "7953132",
+            "enAuthor": "shekitten",
+            "ruId": "6489492",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -6978,6 +8989,18 @@
         "ru": [
           "лжец"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I am not a liar.",
+          "ru": "Я не лжец.",
+          "source": {
+            "enId": "2738725",
+            "enAuthor": "Hybrid",
+            "ruId": "2570607",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -7020,6 +9043,18 @@
         "ru": [
           "продавец"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I work as a salesman.",
+          "ru": "Я работаю продавцом.",
+          "source": {
+            "enId": "1663416",
+            "enAuthor": "CK",
+            "ruId": "730833",
+            "ruAuthor": "JeNNeR"
+          }
+        },
         "primary": true
       }
     ],
@@ -7063,8 +9098,22 @@
       {
         "pos": "adverb",
         "ru": [
-          "напрямую"
+          "напрямую",
+          "непосредственно",
+          "прямо"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This directly concerns them.",
+          "ru": "Это напрямую их касается.",
+          "source": {
+            "enId": "3918748",
+            "enAuthor": "CH",
+            "ruId": "4744633",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7107,6 +9156,18 @@
         "ru": [
           "развитие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I think that's a positive development.",
+          "ru": "Думаю, что это положительное развитие.",
+          "source": {
+            "enId": "8426920",
+            "enAuthor": "CK",
+            "ruId": "8427277",
+            "ruAuthor": "Smoky"
+          }
+        },
         "primary": true
       }
     ],
@@ -7149,6 +9210,18 @@
         "ru": [
           "агрессивный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We're going to be aggressive.",
+          "ru": "Мы будем агрессивны.",
+          "source": {
+            "enId": "4919008",
+            "enAuthor": "CK",
+            "ruId": "10628588",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7192,8 +9265,22 @@
       {
         "pos": "adjective",
         "ru": [
-          "глобальный"
+          "глобальный",
+          "всемирный",
+          "мировой"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Let's talk about global warming.",
+          "ru": "Поговорим о глобальном потеплении.",
+          "source": {
+            "enId": "5850171",
+            "enAuthor": "CK",
+            "ruId": "6131154",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7238,8 +9325,21 @@
       {
         "pos": "verb",
         "ru": [
-          "страдать"
+          "страдать",
+          "мучаться"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I don't want to suffer.",
+          "ru": "Я не хочу страдать.",
+          "source": {
+            "enId": "2915023",
+            "enAuthor": "AlanF_US",
+            "ruId": "6167422",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7283,8 +9383,21 @@
       {
         "pos": "verb",
         "ru": [
-          "подтвердить"
+          "подтвердить",
+          "подтверждать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Confirm that you are human.",
+          "ru": "Подтвердите, что вы человек.",
+          "source": {
+            "enId": "14115290",
+            "enAuthor": "Ergulis",
+            "ruId": "14115293",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7328,8 +9441,21 @@
       {
         "pos": "noun",
         "ru": [
-          "инцидент"
+          "инцидент",
+          "происшествие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It was a small incident.",
+          "ru": "Это был небольшой инцидент.",
+          "source": {
+            "enId": "806853",
+            "enAuthor": "Source_VOA",
+            "ruId": "7576787",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -7373,8 +9499,21 @@
       {
         "pos": "noun",
         "ru": [
-          "прозвище"
+          "прозвище",
+          "кличка"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He gave her a nickname.",
+          "ru": "Он дал ей прозвище.",
+          "source": {
+            "enId": "10338410",
+            "enAuthor": "AlanF_US",
+            "ruId": "10194097",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7420,6 +9559,18 @@
         "ru": [
           "слабость"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Take advantage of her weakness.",
+          "ru": "Пользуйся её слабостью.",
+          "source": {
+            "enId": "12005527",
+            "enAuthor": "Winter",
+            "ruId": "12007695",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7465,6 +9616,18 @@
         "ru": [
           "рекорд"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He has broken the record.",
+          "ru": "Он побил рекорд.",
+          "source": {
+            "enId": "288108",
+            "enAuthor": "CK",
+            "ruId": "2017161",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -7507,6 +9670,18 @@
         "ru": [
           "дизайнер"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is a graphic designer.",
+          "ru": "Он графический дизайнер.",
+          "source": {
+            "enId": "13247938",
+            "enAuthor": "Lumi",
+            "ruId": "13872093",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -7552,6 +9727,18 @@
         "ru": [
           "голод"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Hunger is the best sauce.",
+          "ru": "Голод не тётка.",
+          "source": {
+            "enId": "18157",
+            "enAuthor": "papabear",
+            "ruId": "404154",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -7600,6 +9787,18 @@
         "ru": [
           "активный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Owls are active at night.",
+          "ru": "Совы активны ночью.",
+          "source": {
+            "enId": "2038371",
+            "enAuthor": "Spamster",
+            "ruId": "2210171",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7645,6 +9844,18 @@
         "ru": [
           "издание"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's a very rare edition.",
+          "ru": "Это очень редкое издание.",
+          "source": {
+            "enId": "11217717",
+            "enAuthor": "ddnktr",
+            "ruId": "8951478",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7687,6 +9898,18 @@
         "ru": [
           "уверенность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She found his confidence alluring.",
+          "ru": "Его уверенность привлекала её.",
+          "source": {
+            "enId": "12776695",
+            "enAuthor": "Igider",
+            "ruId": "13484143",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -7732,6 +9955,18 @@
         "ru": [
           "явно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is obviously a mistake.",
+          "ru": "Это явно ошибка.",
+          "source": {
+            "enId": "11603276",
+            "enAuthor": "CK",
+            "ruId": "8910030",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7772,8 +10007,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "предыдущий"
+          "предыдущий",
+          "прошлый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "No previous experience is required.",
+          "ru": "Предыдущий опыт не требуется.",
+          "source": {
+            "enId": "5398448",
+            "enAuthor": "CK",
+            "ruId": "11678680",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7819,6 +10067,18 @@
         "ru": [
           "инфекция"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You have a gum infection.",
+          "ru": "У вас инфекция дёсен.",
+          "source": {
+            "enId": "263623",
+            "enAuthor": "CK",
+            "ruId": "423077",
+            "ruAuthor": "Hellerick"
+          }
+        },
         "primary": true
       }
     ],
@@ -7864,6 +10124,18 @@
         "ru": [
           "мул"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Have you ever ridden a mule?",
+          "ru": "Ты когда-нибудь ездил верхом на муле?",
+          "source": {
+            "enId": "1887003",
+            "enAuthor": "Spamster",
+            "ruId": "3325563",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -7907,8 +10179,21 @@
       {
         "pos": "noun",
         "ru": [
-          "бардак"
+          "бардак",
+          "беспорядок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The house is a mess.",
+          "ru": "В доме бардак.",
+          "source": {
+            "enId": "3415258",
+            "enAuthor": "CK",
+            "ruId": "4771601",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7949,8 +10234,21 @@
       {
         "pos": "verb",
         "ru": [
-          "перевести"
+          "перевести",
+          "переводить"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is there anything to translate?",
+          "ru": "Есть что перевести?",
+          "source": {
+            "enId": "13426935",
+            "enAuthor": "rul",
+            "ruId": "13426942",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -7994,8 +10292,21 @@
       {
         "pos": "noun",
         "ru": [
-          "памятник"
+          "памятник",
+          "монумент"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The monument is being restored.",
+          "ru": "Памятник на реставрации.",
+          "source": {
+            "enId": "10770494",
+            "enAuthor": "AlanF_US",
+            "ruId": "7330970",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8041,6 +10352,18 @@
         "ru": [
           "повышение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you get the promotion?",
+          "ru": "Ты получил повышение?",
+          "source": {
+            "enId": "8110921",
+            "enAuthor": "CK",
+            "ruId": "8469618",
+            "ruAuthor": "AntonKhorev"
+          }
+        },
         "primary": true
       }
     ],
@@ -8081,8 +10404,21 @@
       {
         "pos": "adverb",
         "ru": [
-          "абсолютно"
+          "абсолютно",
+          "совершенно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "That's an absolutely ridiculous idea.",
+          "ru": "Абсолютно нелепая идея.",
+          "source": {
+            "enId": "5137587",
+            "enAuthor": "CK",
+            "ruId": "5139931",
+            "ruAuthor": "Karok"
+          }
+        },
         "primary": true
       }
     ],
@@ -8123,8 +10459,21 @@
       {
         "pos": "noun",
         "ru": [
-          "долг"
+          "долг",
+          "задолженность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I have tons of debt.",
+          "ru": "У меня куча долгов.",
+          "source": {
+            "enId": "6058232",
+            "enAuthor": "mailohilohi",
+            "ruId": "10948717",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8170,6 +10519,20 @@
         "ru": [
           "невероятно"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "unbelievably"
+        ],
+        "example": {
+          "en": "This summer is incredibly hot.",
+          "ru": "Это лето невероятно жаркое.",
+          "source": {
+            "enId": "1687569",
+            "enAuthor": "Spamster",
+            "ruId": "2321934",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8212,6 +10575,18 @@
         "ru": [
           "существование"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Your existence is futile.",
+          "ru": "Твоё существование бесполезно.",
+          "source": {
+            "enId": "10729669",
+            "enAuthor": "Ooneykcall",
+            "ruId": "10729670",
+            "ruAuthor": "Ooneykcall"
+          }
+        },
         "primary": true
       }
     ],
@@ -8257,6 +10632,18 @@
         "ru": [
           "товар"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "These are high quality goods.",
+          "ru": "Это высококачественные товары.",
+          "source": {
+            "enId": "5226827",
+            "enAuthor": "jaxhere",
+            "ruId": "11716999",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8302,6 +10689,18 @@
         "ru": [
           "голый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "These are the bare facts.",
+          "ru": "Вот голые факты.",
+          "source": {
+            "enId": "10113381",
+            "enAuthor": "sundown",
+            "ruId": "9112468",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8347,6 +10746,18 @@
         "ru": [
           "впечатление"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "That is a first impression.",
+          "ru": "Это первое впечатление.",
+          "source": {
+            "enId": "13139165",
+            "enAuthor": "terrywallwork",
+            "ruId": "13139175",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8387,8 +10798,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "впечатляющий"
+          "впечатляющий",
+          "внушительный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Your resume is very impressive.",
+          "ru": "У Вас очень впечатляющее резюме.",
+          "source": {
+            "enId": "3831393",
+            "enAuthor": "CK",
+            "ruId": "6478222",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8433,8 +10857,24 @@
       {
         "pos": "verb",
         "ru": [
-          "напугать"
+          "напугать",
+          "испугать",
+          "пугать"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "frighten"
+        ],
+        "example": {
+          "en": "He wanted to scare her.",
+          "ru": "Он хотел её напугать.",
+          "source": {
+            "enId": "8521306",
+            "enAuthor": "CH",
+            "ruId": "8740676",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8477,6 +10917,18 @@
         "ru": [
           "грабитель"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The police arrested the burglar.",
+          "ru": "Полиция арестовала грабителя.",
+          "source": {
+            "enId": "238266",
+            "enAuthor": "CK",
+            "ruId": "1416099",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -8522,6 +10974,18 @@
         "ru": [
           "определение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The dictionary definition is different.",
+          "ru": "В словаре другое определение.",
+          "source": {
+            "enId": "7870437",
+            "enAuthor": "AlanF_US",
+            "ruId": "11461919",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8562,8 +11026,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "промышленный"
+          "промышленный",
+          "индустриальный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It is an industrial city.",
+          "ru": "Это промышленный город.",
+          "source": {
+            "enId": "10228147",
+            "enAuthor": "sundown",
+            "ruId": "10253440",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -8606,6 +11083,18 @@
         "ru": [
           "неожиданный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is an unexpected surprise.",
+          "ru": "Какой неожиданный сюрприз.",
+          "source": {
+            "enId": "2835677",
+            "enAuthor": "CK",
+            "ruId": "3520989",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8651,6 +11140,18 @@
         "ru": [
           "судья"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Even the judge started crying.",
+          "ru": "Даже судья заплакал.",
+          "source": {
+            "enId": "10803170",
+            "enAuthor": "Amastan",
+            "ruId": "14099581",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -8696,6 +11197,18 @@
         "ru": [
           "бритва"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Did you use my razor?",
+          "ru": "Ты брал мою бритву?",
+          "source": {
+            "enId": "12296297",
+            "enAuthor": "CK",
+            "ruId": "13476405",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8740,8 +11253,24 @@
       {
         "pos": "adverb",
         "ru": [
-          "едва"
+          "едва",
+          "еле"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "hardly",
+          "scarcely"
+        ],
+        "example": {
+          "en": "I can barely see it.",
+          "ru": "Я её едва вижу.",
+          "source": {
+            "enId": "1829535",
+            "enAuthor": "Spamster",
+            "ruId": "8292111",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8782,8 +11311,22 @@
       {
         "pos": "adverb",
         "ru": [
-          "определённо"
+          "определённо",
+          "наверняка",
+          "несомненно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I definitely don't know them.",
+          "ru": "Я определённо их не знаю.",
+          "source": {
+            "enId": "2920832",
+            "enAuthor": "CK",
+            "ruId": "5072540",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -8826,6 +11369,18 @@
         "ru": [
           "мотивация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I lost all my motivation.",
+          "ru": "Я потерял всякую мотивацию.",
+          "source": {
+            "enId": "11559680",
+            "enAuthor": "weirdie",
+            "ruId": "8055237",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8869,8 +11424,22 @@
       {
         "pos": "noun",
         "ru": [
-          "соглашение"
+          "соглашение",
+          "договор",
+          "договорённость"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "They came to an agreement.",
+          "ru": "Они пришли к соглашению.",
+          "source": {
+            "enId": "2259539",
+            "enAuthor": "_undertoad",
+            "ruId": "5590962",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -8916,6 +11485,18 @@
         "ru": [
           "зажигалка"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Have you got a lighter?",
+          "ru": "У вас есть зажигалка?",
+          "source": {
+            "enId": "29828",
+            "enAuthor": "shanghainese",
+            "ruId": "401353",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -8958,6 +11539,21 @@
         "ru": [
           "точный"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "accurate",
+          "precise"
+        ],
+        "example": {
+          "en": "I know the exact date.",
+          "ru": "Я знаю точную дату.",
+          "source": {
+            "enId": "8837472",
+            "enAuthor": "CK",
+            "ruId": "8837863",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9004,6 +11600,18 @@
         "ru": [
           "религиозный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Are you a religious person?",
+          "ru": "Ты религиозный человек?",
+          "source": {
+            "enId": "4010325",
+            "enAuthor": "Hybrid",
+            "ruId": "5083133",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -9049,6 +11657,18 @@
         "ru": [
           "бесчисленный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I've done that countless times.",
+          "ru": "Я делал это бесчисленное количество раз.",
+          "source": {
+            "enId": "6258488",
+            "enAuthor": "CK",
+            "ruId": "7862690",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9095,6 +11715,20 @@
         "ru": [
           "разумный"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "sensible"
+        ],
+        "example": {
+          "en": "That's a fairly reasonable price.",
+          "ru": "Это вполне разумная цена.",
+          "source": {
+            "enId": "3324713",
+            "enAuthor": "CK",
+            "ruId": "5880003",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -9139,8 +11773,21 @@
       {
         "pos": "noun",
         "ru": [
-          "риск"
+          "риск",
+          "опасность"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "There's a large risk involved.",
+          "ru": "Риск велик.",
+          "source": {
+            "enId": "452752",
+            "enAuthor": "CM",
+            "ruId": "442281",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -9183,6 +11830,18 @@
         "ru": [
           "пословица"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This proverb is worth remembering.",
+          "ru": "Эту пословицу стоит запомнить.",
+          "source": {
+            "enId": "59386",
+            "enAuthor": "CK",
+            "ruId": "808356",
+            "ruAuthor": "afyodor"
+          }
+        },
         "primary": true
       }
     ],
@@ -9226,8 +11885,23 @@
       {
         "pos": "verb",
         "ru": [
-          "драться"
+          "драться",
+          "биться",
+          "бороться",
+          "сражаться"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We didn't have a fight.",
+          "ru": "Мы не дрались.",
+          "source": {
+            "enId": "2281749",
+            "enAuthor": "CK",
+            "ruId": "2589036",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -9271,8 +11945,21 @@
       {
         "pos": "verb",
         "ru": [
-          "выразить"
+          "выразить",
+          "выражать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I can't express my feelings.",
+          "ru": "Я не могу выразить мои чувства.",
+          "source": {
+            "enId": "2160605",
+            "enAuthor": "AlanF_US",
+            "ruId": "2653934",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -9313,8 +12000,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "виноватый"
+          "виноватый",
+          "виновный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm not guilty of anything.",
+          "ru": "Я ни в чём не виноват.",
+          "source": {
+            "enId": "3462172",
+            "enAuthor": "hantol01",
+            "ruId": "636029",
+            "ruAuthor": "shanghainese"
+          }
+        },
         "primary": true
       }
     ],
@@ -9360,6 +12060,18 @@
         "ru": [
           "уважение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's respect that I want.",
+          "ru": "Я уважения хочу.",
+          "source": {
+            "enId": "13463274",
+            "enAuthor": "rul",
+            "ruId": "13463110",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9405,6 +12117,18 @@
         "ru": [
           "печень"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Your liver is doing fine.",
+          "ru": "Ваша печень в порядке.",
+          "source": {
+            "enId": "5599160",
+            "enAuthor": "mailohilohi",
+            "ruId": "5599247",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9447,6 +12171,20 @@
         "ru": [
           "надёжный"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "dependable"
+        ],
+        "example": {
+          "en": "She is a reliable person.",
+          "ru": "Она надёжный человек.",
+          "source": {
+            "enId": "315108",
+            "enAuthor": "CK",
+            "ruId": "3261021",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9489,6 +12227,18 @@
         "ru": [
           "валюта"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "That's the local currency.",
+          "ru": "Это местная валюта.",
+          "source": {
+            "enId": "12440134",
+            "enAuthor": "ddnktr",
+            "ruId": "11122359",
+            "ruAuthor": "ZegPhig"
+          }
+        },
         "primary": true
       }
     ],
@@ -9529,8 +12279,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "крошечный"
+          "крошечный",
+          "крохотный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This insect is so tiny.",
+          "ru": "Это насекомое такое крошечное.",
+          "source": {
+            "enId": "12000604",
+            "enAuthor": "zogwarg",
+            "ruId": "12001015",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9575,8 +12338,23 @@
       {
         "pos": "noun",
         "ru": [
-          "лечение"
+          "лечение",
+          "терапия"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "therapy"
+        ],
+        "example": {
+          "en": "The treatment is going successfully.",
+          "ru": "Лечение идёт успешно.",
+          "source": {
+            "enId": "895666",
+            "enAuthor": "pauldhunt",
+            "ruId": "885599",
+            "ruAuthor": "corvard"
+          }
+        },
         "primary": true
       }
     ],
@@ -9622,6 +12400,18 @@
         "ru": [
           "атлантический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Where is the Atlantic Ocean?",
+          "ru": "Где находится Атлантический океан?",
+          "source": {
+            "enId": "13079820",
+            "enAuthor": "zogwarg",
+            "ruId": "9993026",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9662,8 +12452,21 @@
       {
         "pos": "verb",
         "ru": [
-          "поздравить"
+          "поздравить",
+          "поздравлять"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I want to congratulate you.",
+          "ru": "Я хочу вас поздравить.",
+          "source": {
+            "enId": "7758365",
+            "enAuthor": "karloelkebekio",
+            "ruId": "5025245",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9706,6 +12509,20 @@
         "ru": [
           "невероятный"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "unbelievable"
+        ],
+        "example": {
+          "en": "You have an incredible body.",
+          "ru": "У тебя невероятное тело.",
+          "source": {
+            "enId": "13374853",
+            "enAuthor": "Ooneykcall",
+            "ruId": "13374659",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9749,8 +12566,21 @@
       {
         "pos": "noun",
         "ru": [
-          "срок"
+          "срок",
+          "крайний срок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I didn't make the deadline.",
+          "ru": "Я не уложился в срок.",
+          "source": {
+            "enId": "7114678",
+            "enAuthor": "CK",
+            "ruId": "12887943",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -9793,6 +12623,18 @@
         "ru": [
           "бык"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is that a bull?",
+          "ru": "Это бык?",
+          "source": {
+            "enId": "10314905",
+            "enAuthor": "timur_seber",
+            "ruId": "4692413",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -9835,6 +12677,18 @@
         "ru": [
           "дискриминация"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He's opposed to racial discrimination.",
+          "ru": "Он против расовой дискриминации.",
+          "source": {
+            "enId": "600855",
+            "enAuthor": "baisong",
+            "ruId": "2465041",
+            "ruAuthor": "Lenin_1917"
+          }
+        },
         "primary": true
       }
     ],
@@ -9881,6 +12735,18 @@
         "ru": [
           "аплодисменты"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The crowd erupted into applause.",
+          "ru": "Толпа разразилась аплодисментами.",
+          "source": {
+            "enId": "5080268",
+            "enAuthor": "Hybrid",
+            "ruId": "5169926",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -9926,6 +12792,18 @@
         "ru": [
           "волнение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "What's all the excitement about?",
+          "ru": "Почему такое волнение?",
+          "source": {
+            "enId": "2571519",
+            "enAuthor": "sharptoothed",
+            "ruId": "2571520",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -9969,8 +12847,21 @@
       {
         "pos": "noun",
         "ru": [
-          "статус"
+          "статус",
+          "положение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Let's maintain the status quo.",
+          "ru": "Давайте сохраним статус-кво.",
+          "source": {
+            "enId": "13247805",
+            "enAuthor": "Lumi",
+            "ruId": "13249323",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -10013,6 +12904,18 @@
         "ru": [
           "щедрый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You're a very generous person.",
+          "ru": "Вы очень щедрый человек.",
+          "source": {
+            "enId": "6259739",
+            "enAuthor": "CK",
+            "ruId": "8144651",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10056,6 +12959,18 @@
         "ru": [
           "сноуборд"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you have a snowboard?",
+          "ru": "У вас есть сноуборд?",
+          "source": {
+            "enId": "6718076",
+            "enAuthor": "CK",
+            "ruId": "8101694",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10098,6 +13013,18 @@
         "ru": [
           "необыкновенный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is an extraordinary person.",
+          "ru": "Он необыкновенный человек.",
+          "source": {
+            "enId": "7798707",
+            "enAuthor": "AlanF_US",
+            "ruId": "3781719",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10140,19 +13067,37 @@
         "ru": [
           "напряжённый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You look like you're tense.",
+          "ru": "Вы какой-то напряжённый.",
+          "source": {
+            "enId": "6353457",
+            "enAuthor": "CK",
+            "ruId": "6478745",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       },
       {
         "pos": "noun",
         "ru": [
           "грамматическое время"
-        ]
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": null
       },
       {
         "pos": "verb",
         "ru": [
           "напрячь"
-        ]
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": null
       }
     ],
     "topics": [
@@ -10198,6 +13143,18 @@
         "ru": [
           "скот"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Their cattle are all fat.",
+          "ru": "Весь их скот жирный.",
+          "source": {
+            "enId": "24058",
+            "enAuthor": "CK",
+            "ruId": "3623244",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -10238,8 +13195,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "невезучий"
+          "невезучий",
+          "неудачливый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm such an unlucky guy.",
+          "ru": "Я такой невезучий парень.",
+          "source": {
+            "enId": "5825674",
+            "enAuthor": "CK",
+            "ruId": "5826097",
+            "ruAuthor": "Fin"
+          }
+        },
         "primary": true
       }
     ],
@@ -10282,6 +13252,18 @@
         "ru": [
           "провод"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a wire.",
+          "ru": "Это провод.",
+          "source": {
+            "enId": "12796382",
+            "enAuthor": "Lumi_alt",
+            "ruId": "12796366",
+            "ruAuthor": "LanguagesLover"
+          }
+        },
         "primary": true
       }
     ],
@@ -10324,6 +13306,18 @@
         "ru": [
           "горький"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The truth is too bitter.",
+          "ru": "Правда слишком горька.",
+          "source": {
+            "enId": "12326503",
+            "enAuthor": "Miktsoanit",
+            "ruId": "11480656",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10369,6 +13363,18 @@
         "ru": [
           "хижина"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The hut was set on fire.",
+          "ru": "Хижину подожгли.",
+          "source": {
+            "enId": "46541",
+            "enAuthor": "orcrist",
+            "ruId": "5168066",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10414,6 +13420,20 @@
         "ru": [
           "внутренний"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "inner"
+        ],
+        "example": {
+          "en": "An internal error has occurred.",
+          "ru": "Произошла внутренняя ошибка.",
+          "source": {
+            "enId": "6142556",
+            "enAuthor": "rayshih715",
+            "ruId": "11810309",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -10460,6 +13480,18 @@
         "ru": [
           "орбита"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It didn't enter Earth orbit.",
+          "ru": "Он не вошёл в земную орбиту.",
+          "source": {
+            "enId": "12712876",
+            "enAuthor": "rul",
+            "ruId": "14010238",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -10503,8 +13535,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "честный"
+          "честный",
+          "правдивый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm being honest with you.",
+          "ru": "Я с тобой честен.",
+          "source": {
+            "enId": "2544809",
+            "enAuthor": "CK",
+            "ruId": "4518071",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10550,6 +13595,18 @@
         "ru": [
           "губернатор"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The governor pardoned the criminal.",
+          "ru": "Губернатор помиловал преступника.",
+          "source": {
+            "enId": "2796808",
+            "enAuthor": "sharptoothed",
+            "ruId": "2796809",
+            "ruAuthor": "sharptoothed"
+          }
+        },
         "primary": true
       }
     ],
@@ -10592,6 +13649,18 @@
         "ru": [
           "дыхание"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Let me catch my breath.",
+          "ru": "Дай перевести дыхание.",
+          "source": {
+            "enId": "3734130",
+            "enAuthor": "CK",
+            "ruId": "4979357",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -10634,6 +13703,18 @@
         "ru": [
           "постоянно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The world is constantly changing.",
+          "ru": "Мир постоянно меняется.",
+          "source": {
+            "enId": "5726202",
+            "enAuthor": "CM",
+            "ruId": "11319546",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10674,8 +13755,22 @@
       {
         "pos": "verb",
         "ru": [
-          "усыновить"
+          "усыновить",
+          "удочерить",
+          "усыновлять"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "They wanted to adopt you.",
+          "ru": "Они хотели вас усыновить.",
+          "source": {
+            "enId": "12239436",
+            "enAuthor": "Miktsoanit",
+            "ruId": "13254116",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10716,8 +13811,21 @@
       {
         "pos": "noun",
         "ru": [
-          "торнадо"
+          "торнадо",
+          "смерч"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The tornado destroyed the town.",
+          "ru": "Торнадо разрушило город.",
+          "source": {
+            "enId": "5953514",
+            "enAuthor": "mailohilohi",
+            "ruId": "5954700",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -10760,6 +13868,18 @@
         "ru": [
           "депрессия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She's in a depression.",
+          "ru": "Она в депрессии.",
+          "source": {
+            "enId": "680668",
+            "enAuthor": "Source_VOA",
+            "ruId": "1342331",
+            "ruAuthor": "saiko"
+          }
+        },
         "primary": true
       }
     ],
@@ -10805,6 +13925,18 @@
         "ru": [
           "шёлк"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Her hair is like silk.",
+          "ru": "Её волосы как шёлк.",
+          "source": {
+            "enId": "13040673",
+            "enAuthor": "araneo",
+            "ruId": "6059566",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -10850,6 +13982,18 @@
         "ru": [
           "отношение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Their relationship is falling apart.",
+          "ru": "Их отношения портятся.",
+          "source": {
+            "enId": "7194633",
+            "enAuthor": "AlanF_US",
+            "ruId": "4967741",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -10895,6 +14039,18 @@
         "ru": [
           "северный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I saw the northern lights.",
+          "ru": "Я видел северное сияние.",
+          "source": {
+            "enId": "12836680",
+            "enAuthor": "Lumi_alt",
+            "ruId": "12836674",
+            "ruAuthor": "LanguagesLover"
+          }
+        },
         "primary": true
       }
     ],
@@ -10939,8 +14095,21 @@
       {
         "pos": "noun",
         "ru": [
-          "равенство"
+          "равенство",
+          "равноправие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "There is no equality in nature.",
+          "ru": "В природе нет равенства.",
+          "source": {
+            "enId": "9049470",
+            "enAuthor": "soliloquist",
+            "ruId": "13457407",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -10986,6 +14155,18 @@
         "ru": [
           "диаметр"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The diameter is about three centimeters.",
+          "ru": "Диаметр - сантиметра три.",
+          "source": {
+            "enId": "12212175",
+            "enAuthor": "CK",
+            "ruId": "12612988",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11028,6 +14209,18 @@
         "ru": [
           "диджей"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He is a DJ.",
+          "ru": "Он диджей.",
+          "source": {
+            "enId": "288669",
+            "enAuthor": "CK",
+            "ruId": "1425764",
+            "ruAuthor": "Snark"
+          }
+        },
         "primary": true
       }
     ],
@@ -11070,6 +14263,18 @@
         "ru": [
           "смех"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Laughter has no foreign accent.",
+          "ru": "У смеха нет акцента.",
+          "source": {
+            "enId": "6814264",
+            "enAuthor": "Adelpa",
+            "ruId": "14149951",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11115,6 +14320,18 @@
         "ru": [
           "профессия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He's a doctor by profession.",
+          "ru": "Он врач по профессии.",
+          "source": {
+            "enId": "11129690",
+            "enAuthor": "CK",
+            "ruId": "1117342",
+            "ruAuthor": "saiko"
+          }
+        },
         "primary": true
       }
     ],
@@ -11158,8 +14375,22 @@
       {
         "pos": "preposition",
         "ru": [
-          "несмотря на"
+          "несмотря на",
+          "вопреки",
+          "невзирая на"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You came despite my ban.",
+          "ru": "Ты пришёл, несмотря на мой запрет.",
+          "source": {
+            "enId": "4097981",
+            "enAuthor": "lohnesinpr",
+            "ruId": "5236296",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -11200,8 +14431,21 @@
       {
         "pos": "noun",
         "ru": [
-          "мастерская"
+          "мастерская",
+          "цех"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He returned from the workshop.",
+          "ru": "Он вернулся из мастерской.",
+          "source": {
+            "enId": "426467",
+            "enAuthor": "CK",
+            "ruId": "426465",
+            "ruAuthor": "al_ex_an_der"
+          }
+        },
         "primary": true
       }
     ],
@@ -11245,8 +14489,23 @@
       {
         "pos": "noun",
         "ru": [
-          "строительство"
+          "строительство",
+          "стройка"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "building"
+        ],
+        "example": {
+          "en": "How is the construction going?",
+          "ru": "Как идёт строительство?",
+          "source": {
+            "enId": "2951897",
+            "enAuthor": "CK",
+            "ruId": "7867053",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11289,6 +14548,18 @@
         "ru": [
           "острый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He has a sharp mind.",
+          "ru": "У него острый ум.",
+          "source": {
+            "enId": "3876882",
+            "enAuthor": "AlanF_US",
+            "ruId": "3877652",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -11331,6 +14602,18 @@
         "ru": [
           "девиз"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you have a motto?",
+          "ru": "У тебя есть девиз?",
+          "source": {
+            "enId": "1798804",
+            "enAuthor": "CM",
+            "ruId": "3544298",
+            "ruAuthor": "kukla"
+          }
+        },
         "primary": true
       }
     ],
@@ -11373,6 +14656,20 @@
         "ru": [
           "посылка"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "package"
+        ],
+        "example": {
+          "en": "I didn't receive the parcel.",
+          "ru": "Я не получил посылку.",
+          "source": {
+            "enId": "13871112",
+            "enAuthor": "zogwarg",
+            "ruId": "5650503",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11418,6 +14715,18 @@
         "ru": [
           "меньшинство"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Are we in the minority?",
+          "ru": "Мы в меньшинстве?",
+          "source": {
+            "enId": "5747812",
+            "enAuthor": "CM",
+            "ruId": "8219906",
+            "ruAuthor": "soweli_Elepanto"
+          }
+        },
         "primary": true
       }
     ],
@@ -11463,6 +14772,18 @@
         "ru": [
           "душа"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "There's not a soul about.",
+          "ru": "Вокруг ни души.",
+          "source": {
+            "enId": "11477773",
+            "enAuthor": "sundown",
+            "ruId": "13559680",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -11509,6 +14830,18 @@
         "ru": [
           "скелет"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The bones form a skeleton.",
+          "ru": "Кости формируют скелет.",
+          "source": {
+            "enId": "5354665",
+            "enAuthor": "joshodude_1308",
+            "ruId": "5354688",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11551,6 +14884,18 @@
         "ru": [
           "насос"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The pump didn't work properly.",
+          "ru": "Насос толком не работал.",
+          "source": {
+            "enId": "2073712",
+            "enAuthor": "CK",
+            "ruId": "4685457",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -11593,6 +14938,18 @@
         "ru": [
           "спрос"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The price reflects the demand.",
+          "ru": "Цена отражает спрос.",
+          "source": {
+            "enId": "24420",
+            "enAuthor": "CK",
+            "ruId": "3765081",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11638,6 +14995,18 @@
         "ru": [
           "культурный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Respect cultural differences and diversity.",
+          "ru": "Уважайте культурные различия и многообразие.",
+          "source": {
+            "enId": "11889758",
+            "enAuthor": "Amastan",
+            "ruId": "13286198",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11682,8 +15051,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "священный"
+          "священный",
+          "святой"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a sacred place.",
+          "ru": "Это священное место.",
+          "source": {
+            "enId": "8955072",
+            "enAuthor": "Hybrid",
+            "ruId": "8955074",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11729,6 +15111,18 @@
         "ru": [
           "гвоздь"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "A nail punctured the tyre.",
+          "ru": "Шину пробил гвоздь.",
+          "source": {
+            "enId": "10718885",
+            "enAuthor": "sundown",
+            "ruId": "11311302",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11769,8 +15163,22 @@
       {
         "pos": "adverb",
         "ru": [
-          "тайно"
+          "тайно",
+          "втайне",
+          "тайком"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She secretly likes him.",
+          "ru": "Она тайно любит его.",
+          "source": {
+            "enId": "6083017",
+            "enAuthor": "Hybrid",
+            "ruId": "6084502",
+            "ruAuthor": "carlosalberto"
+          }
+        },
         "primary": true
       }
     ],
@@ -11813,6 +15221,18 @@
         "ru": [
           "энциклопедия"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Wikipedia is a free encyclopedia.",
+          "ru": "Википедия - свободная энциклопедия.",
+          "source": {
+            "enId": "13056773",
+            "enAuthor": "rul",
+            "ruId": "13055221",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11855,6 +15275,18 @@
         "ru": [
           "историк"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I am a historian.",
+          "ru": "Я историк.",
+          "source": {
+            "enId": "12251158",
+            "enAuthor": "opalandwoof",
+            "ruId": "12298923",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11897,6 +15329,18 @@
         "ru": [
           "ужасно"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I'm terribly afraid of them.",
+          "ru": "Я их ужасно боюсь.",
+          "source": {
+            "enId": "10998765",
+            "enAuthor": "CK",
+            "ruId": "10998766",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11939,6 +15383,18 @@
         "ru": [
           "суеверие"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It's a new kind of superstition.",
+          "ru": "Это новый вид суеверия.",
+          "source": {
+            "enId": "13816598",
+            "enAuthor": "tieguy",
+            "ruId": "6165514",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -11982,8 +15438,21 @@
       {
         "pos": "verb",
         "ru": [
-          "нырять"
+          "нырять",
+          "нырнуть"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He knows how to dive.",
+          "ru": "Он умеет нырять.",
+          "source": {
+            "enId": "1751590",
+            "enAuthor": "Amastan",
+            "ruId": "2828378",
+            "ruAuthor": "Lenin_1917"
+          }
+        },
         "primary": true
       }
     ],
@@ -12027,8 +15496,21 @@
       {
         "pos": "noun",
         "ru": [
-          "вывод"
+          "вывод",
+          "заключение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The conclusion is crystal clear.",
+          "ru": "Вывод прост.",
+          "source": {
+            "enId": "913943",
+            "enAuthor": "sacredceltic",
+            "ruId": "1008546",
+            "ruAuthor": "makarov"
+          }
+        },
         "primary": true
       }
     ],
@@ -12071,6 +15553,18 @@
         "ru": [
           "лаборатория"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He works in the laboratory.",
+          "ru": "Он работает в лаборатории.",
+          "source": {
+            "enId": "290963",
+            "enAuthor": "CK",
+            "ruId": "2284057",
+            "ruAuthor": "corvard"
+          }
+        },
         "primary": true
       }
     ],
@@ -12117,6 +15611,18 @@
         "ru": [
           "креветка"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you still like shrimp?",
+          "ru": "Тебе всё ещё нравятся креветки?",
+          "source": {
+            "enId": "7114612",
+            "enAuthor": "CK",
+            "ruId": "8721655",
+            "ruAuthor": "KamilOcean"
+          }
+        },
         "primary": true
       }
     ],
@@ -12160,8 +15666,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "уникальный"
+          "уникальный",
+          "неповторимый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a unique situation.",
+          "ru": "Это уникальная ситуация.",
+          "source": {
+            "enId": "3069639",
+            "enAuthor": "Hybrid",
+            "ruId": "3069779",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -12208,6 +15727,20 @@
         "ru": [
           "охрана"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "protection"
+        ],
+        "example": {
+          "en": "Did anybody call for security?",
+          "ru": "Кто-нибудь вызвал охрану?",
+          "source": {
+            "enId": "2995494",
+            "enAuthor": "CK",
+            "ruId": "11947765",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12254,6 +15787,18 @@
         "ru": [
           "абстрактный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you like abstract art?",
+          "ru": "Вам нравится абстрактное искусство?",
+          "source": {
+            "enId": "10856536",
+            "enAuthor": "Amastan",
+            "ruId": "12462974",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12300,6 +15845,18 @@
         "ru": [
           "цифровой"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I prefer digital clocks to analog ones.",
+          "ru": "Я предпочитаю цифровые часы стрелочным.",
+          "source": {
+            "enId": "12131904",
+            "enAuthor": "ddnktr",
+            "ruId": "6323595",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -12347,6 +15904,18 @@
         "ru": [
           "тропический"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Algeria doesn't have tropical forests.",
+          "ru": "В Алжире нет тропических лесов.",
+          "source": {
+            "enId": "9992700",
+            "enAuthor": "Amastan",
+            "ruId": "13184926",
+            "ruAuthor": "atitarev"
+          }
+        },
         "primary": true
       }
     ],
@@ -12391,8 +15960,23 @@
       {
         "pos": "verb",
         "ru": [
-          "порекомендовать"
+          "порекомендовать",
+          "посоветовать",
+          "рекомендовать",
+          "советовать"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Which one do you recommend?",
+          "ru": "Какой вы порекомендуете?",
+          "source": {
+            "enId": "12945968",
+            "enAuthor": "CK",
+            "ruId": "12963488",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12437,8 +16021,21 @@
       {
         "pos": "verb",
         "ru": [
-          "удалить"
+          "удалить",
+          "удалять"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "You can delete that now.",
+          "ru": "Можешь теперь это удалить.",
+          "source": {
+            "enId": "5425623",
+            "enAuthor": "CK",
+            "ruId": "5425672",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12481,6 +16078,18 @@
         "ru": [
           "зрение"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My eyesight is not good.",
+          "ru": "У меня слабое зрение.",
+          "source": {
+            "enId": "4010297",
+            "enAuthor": "Hybrid",
+            "ruId": "2992759",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12523,6 +16132,18 @@
         "ru": [
           "обуза"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I don't want to be a burden.",
+          "ru": "Я не хочу быть обузой.",
+          "source": {
+            "enId": "5737337",
+            "enAuthor": "CM",
+            "ruId": "12218407",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12568,6 +16189,18 @@
         "ru": [
           "громкий"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The sound is really loud.",
+          "ru": "Звук очень громкий.",
+          "source": {
+            "enId": "5812708",
+            "enAuthor": "AlbadeG",
+            "ruId": "9960627",
+            "ruAuthor": "Ivanovb"
+          }
+        },
         "primary": true
       }
     ],
@@ -12610,6 +16243,18 @@
         "ru": [
           "миф"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I think that's a myth.",
+          "ru": "Думаю, это миф.",
+          "source": {
+            "enId": "12070396",
+            "enAuthor": "CK",
+            "ruId": "12073454",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -12652,6 +16297,18 @@
         "ru": [
           "духовный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Tom was a spiritual adviser.",
+          "ru": "Том был духовным наставником.",
+          "source": {
+            "enId": "5738204",
+            "enAuthor": "CM",
+            "ruId": "8647995",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -12698,6 +16355,18 @@
         "ru": [
           "генерал"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "How old is the general?",
+          "ru": "Сколько лет генералу?",
+          "source": {
+            "enId": "11836515",
+            "enAuthor": "ddnktr",
+            "ruId": "11844265",
+            "ruAuthor": "marafon"
+          }
+        },
         "primary": true
       }
     ],
@@ -12743,6 +16412,18 @@
         "ru": [
           "пекарня"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I went to the bakery.",
+          "ru": "Я пошёл в пекарню.",
+          "source": {
+            "enId": "4513255",
+            "enAuthor": "XenoKat",
+            "ruId": "5484066",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -12789,6 +16470,18 @@
         "ru": [
           "практичный"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I am a practical man.",
+          "ru": "Я человек практичный.",
+          "source": {
+            "enId": "7483275",
+            "enAuthor": "Hybrid",
+            "ruId": "7485523",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],
@@ -12834,6 +16527,18 @@
         "ru": [
           "хозяйство"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Many countries depend on agriculture.",
+          "ru": "Многие страны зависят от сельского хозяйства.",
+          "source": {
+            "enId": "680129",
+            "enAuthor": "Source_VOA",
+            "ruId": "4563757",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -12882,6 +16587,18 @@
         "ru": [
           "телёнок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The cow lost its calf.",
+          "ru": "Корова потеряла своего телёнка.",
+          "source": {
+            "enId": "3385760",
+            "enAuthor": "AlanF_US",
+            "ruId": "4556244",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -12927,6 +16644,18 @@
         "ru": [
           "порошок"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Powder is soluble in water.",
+          "ru": "Порошок растворяется в воде.",
+          "source": {
+            "enId": "574244",
+            "enAuthor": "FeuDRenais2",
+            "ruId": "573843",
+            "ruAuthor": "V_Zmoova"
+          }
+        },
         "primary": true
       }
     ],
@@ -12967,8 +16696,21 @@
       {
         "pos": "noun",
         "ru": [
-          "отъезд"
+          "отъезд",
+          "отправление"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "He got ready for departure.",
+          "ru": "Он приготовился к отъезду.",
+          "source": {
+            "enId": "299401",
+            "enAuthor": "CK",
+            "ruId": "4655191",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -13014,6 +16756,18 @@
         "ru": [
           "техника"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "His technique was the best.",
+          "ru": "Его техника была лучшей.",
+          "source": {
+            "enId": "443820",
+            "enAuthor": "FeuDRenais",
+            "ruId": "5141304",
+            "ruAuthor": "odexed"
+          }
+        },
         "primary": true
       }
     ],
@@ -13057,8 +16811,21 @@
       {
         "pos": "adjective",
         "ru": [
-          "спелый"
+          "спелый",
+          "зрелый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you like ripe apricots?",
+          "ru": "Вам нравятся спелые абрикосы?",
+          "source": {
+            "enId": "2793056",
+            "enAuthor": "ddnktr",
+            "ruId": "3337899",
+            "ruAuthor": "Selena777"
+          }
+        },
         "primary": true
       }
     ],
@@ -13102,8 +16869,23 @@
       {
         "pos": "verb",
         "ru": [
-          "преодолеть"
+          "преодолеть",
+          "преодолевать"
         ],
+        "hint": "",
+        "enSynonyms": [
+          "get over"
+        ],
+        "example": {
+          "en": "Can the crisis be overcome?",
+          "ru": "Можно ли преодолеть кризис?",
+          "source": {
+            "enId": "5236440",
+            "enAuthor": "AlanF_US",
+            "ruId": "3891310",
+            "ruAuthor": "Balamax"
+          }
+        },
         "primary": true
       }
     ],
@@ -13146,6 +16928,18 @@
         "ru": [
           "массовый"
         ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "A new phenomenon arose: mass tourism.",
+          "ru": "Возникло новое явление: массовый туризм.",
+          "source": {
+            "enId": "9922068",
+            "enAuthor": "sundown",
+            "ruId": "13696290",
+            "ruAuthor": "Wezel"
+          }
+        },
         "primary": true
       }
     ],

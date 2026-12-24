@@ -44,8 +44,20 @@ def senses_of(record, *, legacy=True):
             if normal(value) in seen:
                 raise ValueError(f"повтор перевода «{value}»")
             seen.add(normal(value))
-    if len(seen) > 5:
-        raise ValueError("больше пяти переводов")
+        if len(sense["ru"]) > 5:
+            raise ValueError(f"значение {index}: больше пяти переводов")
+        synonyms = sense.get("enSynonyms", [])
+        if (not isinstance(synonyms, list) or len(synonyms) > 4 or
+                not all(filled(v) for v in synonyms) or
+                len(set(map(normal, synonyms))) != len(synonyms) or
+                normal(record.get("en", "")) in map(normal, synonyms)):
+            raise ValueError(f"значение {index}: неверный список синонимов")
+        if not isinstance(sense.get("hint", ""), str):
+            raise ValueError(f"значение {index}: неверное пояснение")
+        example = sense.get("example")
+        if example is not None and (not isinstance(example, dict) or
+                                    not all(filled(example.get(k)) for k in ("en", "ru"))):
+            raise ValueError(f"значение {index}: неполный пример")
     if sum(s.get("primary", False) for s in senses) != 1:
         raise ValueError("нужно ровно одно значение primary: true")
     return sorted(senses, key=lambda s: not s.get("primary", False))

@@ -1079,7 +1079,9 @@ class _WordCardsState extends State<WordCards> {
         if (mounted && serial == card) priorStatus = p.status;
       });
     }
-    if (!round.finished && round.fromEnglish) tts.autoSpeak(round.word.en.first);
+    if (!round.finished && round.fromEnglish) {
+      tts.autoSpeak(round.word.en.first);
+    }
   }
 
   void startRound() {
@@ -1099,7 +1101,7 @@ class _WordCardsState extends State<WordCards> {
     if (status != StatsStatus.ready) return;
     if (!round.submit(input.text, dontKnow: dontKnow)) {
       if (round.state == CardState.question) {
-        if (round.needsRussian) setState(input.clear);
+        if (round.retryMessage != null) setState(input.clear);
         focus.requestFocus();
       }
       return;
@@ -1150,7 +1152,9 @@ class _WordCardsState extends State<WordCards> {
           DictionaryEntry(
             id,
             word.en.join('; '),
-            repository.translations.russian(word).take(5).join('; '),
+            distinctTranslations([...round.target.ru, ...repository.translations.russian(word)])
+                .take(5)
+                .join('; '),
             word.note ?? '',
             updatedAt: DateTime.now().toUtc().toIso8601String(),
           ),
@@ -1248,7 +1252,7 @@ class _WordCardsState extends State<WordCards> {
             word: word,
             fromEnglish: round.fromEnglish,
             result: result,
-
+            target: round.target,
             compact: compact,
           ),
         ),
@@ -1284,13 +1288,16 @@ class _WordCardsState extends State<WordCards> {
           scrollPadding: const EdgeInsets.only(bottom: 88),
           readOnly: revealed,
           onChanged: (_) {
-            if (round.needsRussian) setState(() => round.needsRussian = false);
+            if (round.retryMessage != null) {
+              setState(() => round.needsRussian = round.retryMeaning = false);
+            }
           },
           enableSuggestions: false,
           autocorrect: false,
           decoration: InputDecoration(
             labelText: 'Твой перевод',
-            helperText: round.needsRussian ? 'Нужен русский перевод' : null,
+            helperText: round.retryMessage,
+            helperMaxLines: 4,
             helperStyle: theme.textTheme.bodyMedium?.copyWith(color: context.palette.warning),
             hintText: result?.dontKnow == true ? 'Без ответа' : null,
             floatingLabelBehavior: revealed
@@ -1584,11 +1591,16 @@ class AnswerReview extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: Spacing.sm),
-              if (result.prompt.fromEnglish) meanings([translations.first], true),
-              if (!result.prompt.fromEnglish || word.en.length > 1)
-                meanings(word.en, !result.prompt.fromEnglish),
-              if (translations.length > 1)
-                Text('Также: ${translations.skip(1).join(', ')}', style: text.bodyLarge),
+              if (word.hasArticle) ...[
+                if (!result.prompt.fromEnglish) meanings([word.en.first], true),
+                _SenseReview(key: ObjectKey(result), result: result),
+              ] else ...[
+                if (result.prompt.fromEnglish) meanings([translations.first], true),
+                if (!result.prompt.fromEnglish || word.en.length > 1)
+                  meanings(word.en, !result.prompt.fromEnglish),
+                if (translations.length > 1)
+                  Text('Также: ${translations.skip(1).join(', ')}', style: text.bodyLarge),
+              ],
               if (word.note case final note? when note.isNotEmpty) ...[
                 Spacing.small,
                 Text(note, style: text.bodySmall),
@@ -1636,7 +1648,7 @@ class AnswerReview extends StatelessWidget {
             'fromEnglish': result.prompt.fromEnglish,
           }),
         ),
-        if (word.examples.isNotEmpty) ...[
+        if (!word.hasArticle && word.examples.isNotEmpty) ...[
           const SizedBox(height: Spacing.sm),
           Text('Примеры', style: text.titleMedium),
           for (final example in word.examples.take(3)) ...[

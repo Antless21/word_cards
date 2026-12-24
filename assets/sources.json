@@ -8,6 +8,33 @@
     }
   },
   {
+    "title": "WikDict · Переводы",
+    "text": "Karl Bartel и участники Викисловаря. Данные получены через DBnary, английско-русская база SQLite 2_2026-11. Переводы отобраны, очищены от ударений и повторов, сгруппированы по значению и части речи. Адаптированная подборка распространяется по CC BY-SA 4.0.",
+    "links": {
+      "WikDict": "https://www.wikdict.com/page/download",
+      "DBnary": "https://kaiko.getalp.org/",
+      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "title": "Английский Викисловарь · Переводы",
+    "text": "Авторы статей английского Викисловаря. Данные Kaikki.org извлечены с помощью Wiktextract (Tatu Ylonen и соавторы). Русские варианты сверены с WikDict, отобраны и распределены по значениям. Для отдельных значений уточнена транскрипция. Адаптированные данные доступны по CC BY-SA 4.0. Список авторов каждой статьи доступен в её истории правок.",
+    "links": {
+      "Викисловарь": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+      "Kaikki.org": "https://kaikki.org/dictionary/English/index.html",
+      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "title": "Open English WordNet · Синонимы",
+    "text": "Open English Wordnet Community, версия 2026 на основе Princeton WordNet. Из групп синонимов отобраны варианты для отдельных значений и частей речи. Лицензия CC BY 4.0.",
+    "links": {
+      "Open English WordNet": "https://en-word.net/",
+      "Версии базы": "https://github.com/globalwordnet/english-wordnet/releases",
+      "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
     "title": "Tatoeba · Примеры и переводы",
     "text": "Примеры взяты из текстового корпуса Tatoeba по лицензии CC BY 2.0 FR. В подборке связаны английские и русские предложения. В заданиях отдельные слова скрываются. Авторы и ссылки на оригиналы указаны под каждым заимствованным примером. Аудиозаписи Tatoeba не используются.\n\nЧастотность рассчитана по 15 785 356 словам в английских предложениях Tatoeba. Совпадающие по написанию слова учитываются вместе.",
     "links": {

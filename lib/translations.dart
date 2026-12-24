@@ -1,10 +1,43 @@
 part of 'training.dart';
 
 class Sense {
-  const Sense({required this.pos, required this.ru, this.primary = false});
+  const Sense({
+    required this.pos,
+    required this.ru,
+    this.primary = false,
+    this.hint = '',
+    this.enSynonyms = const [],
+    this.example,
+    this.ipa,
+    this.ipaUS,
+  });
   final String pos;
   final List<String> ru;
   final bool primary;
+  final String hint;
+  final List<String> enSynonyms;
+  final Example? example;
+  final String? ipa, ipaUS;
+
+  String get label =>
+      const {
+        'noun': 'сущ.',
+        'verb': 'глагол',
+        'adverb': 'нареч.',
+        'adjective': 'прил.',
+        'number': 'числит.',
+        'numeral': 'числит.',
+        'preposition': 'предлог',
+        'pronoun': 'мест.',
+        'phrase': 'фраза',
+        'conjunction': 'союз',
+        'determiner': 'определитель',
+        'interjection': 'междом.',
+        'auxiliary': 'вспом. глагол',
+        'modal': 'модальный глагол',
+        'article': 'артикль',
+      }[pos] ??
+      '';
 
   factory Sense.fromJson(Map<String, dynamic> data) {
     final values = data['ru'];
@@ -14,12 +47,26 @@ class Sense {
     }
     return Sense(
       pos: data['pos'] ?? '',
+      hint: data['hint'] ?? '',
+      enSynonyms: List<String>.unmodifiable(data['enSynonyms'] ?? const []),
+      example: data['example'] == null ? null : Example.fromJson(data['example']),
+      ipa: data['transcription'],
+      ipaUS: data['transcriptionUS'],
       ru: List.unmodifiable(ru),
       primary: data['primary'] ?? false,
     );
   }
 
-  Map<String, dynamic> toJson() => {'pos': pos, 'ru': ru, if (primary) 'primary': true};
+  Map<String, dynamic> toJson() => {
+    'pos': pos,
+    'ru': ru,
+    if (primary) 'primary': true,
+    if (hint.isNotEmpty) 'hint': hint,
+    if (enSynonyms.isNotEmpty) 'enSynonyms': enSynonyms,
+    if (example != null) 'example': example!.toJson(),
+    if (ipa != null) 'transcription': ipa,
+    if (ipaUS != null) 'transcriptionUS': ipaUS,
+  };
 }
 
 List<Sense> _readSenses(Map<String, dynamic> data) {
@@ -93,14 +140,52 @@ class TranslationIndex {
     ]);
   }
 
-  List<String> answers(Word word, bool fromEnglish) {
+  List<Sense> meanings(Word word) => [
+    ...word.senses,
+    if (word.hasArticle)
+      for (final other in _byEnglish[normalize(word.en.first)] ?? const <Word>[])
+        if (other.id != word.id && other.hasArticle) ...other.senses,
+  ];
+
+  // The prompt reveals only POS in English. No hidden distinction between
+  // senses of the same POS can make an otherwise correct answer wrong.
+  List<String> answers(Word word, bool fromEnglish, {Sense? target}) {
+    if (word.hasArticle) {
+      final sense = target ?? word.senses.first;
+      return distinctTranslations(
+        fromEnglish
+            ? [
+                ...sense.ru,
+                for (final other in meanings(word))
+                  if (other.pos == sense.pos) ...other.ru,
+              ]
+            : [word.en.first, if (sense.primary) ...word.en.skip(1), ...sense.enSynonyms],
+      );
+    }
     if (fromEnglish) return russian(word);
     if (word.pos.isEmpty) return word.en;
     return distinctTranslations([...word.en, ...?_reverse[(normalize(word.ru.first), word.pos)]]);
   }
 
-  AnswerMatch compare(Word word, bool fromEnglish, String input) {
-    final match = compareAnswer(input, answers(word, fromEnglish));
+  bool differentMeaning(Prompt prompt, String input) {
+    final word = prompt.word;
+    if (!word.hasArticle) return false;
+    final value = normalize(input);
+    if (answers(word, prompt.fromEnglish, target: prompt.sense).any((x) => normalize(x) == value)) {
+      return false;
+    }
+    final siblings = _byEnglish[normalize(word.en.first)] ?? const <Word>[];
+    return [word, ...siblings].any(
+      (entry) =>
+          (prompt.fromEnglish
+                  ? entry.ru
+                  : [...entry.en, for (final s in entry.senses) ...s.enSynonyms])
+              .any((x) => normalize(x) == value),
+    );
+  }
+
+  AnswerMatch compare(Word word, bool fromEnglish, String input, {Sense? target}) {
+    final match = compareAnswer(input, answers(word, fromEnglish, target: target));
     // A real, excluded headword (light vs right) is not a typo of the answer.
     if (!fromEnglish &&
         word.pos.isNotEmpty &&

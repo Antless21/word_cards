@@ -66,7 +66,17 @@ class TranslationChecks(unittest.TestCase):
         for extra in ['Свет', 'лампа']:
             other = dict(record(extra), en='Light', id='other')
             errors, _, _ = self.check(record('свет', 'луч', 'огонь', 'фонарь', 'освещение'), other)
-            self.assertIn('[other]', errors[0])
+            if extra == 'Свет':
+                self.assertIn('[other]', errors[0])
+            else:
+                self.assertFalse(errors)
+
+    def test_limit_applies_per_meaning(self):
+        item = record('а', 'б', 'в', 'г', 'д')
+        item['senses'].append(dict(pos='verb', ru=['лететь']))
+        self.assertFalse(self.check(item)[0])
+        item['senses'][1]['enSynonyms'] = ['a', 'b', 'c', 'd', 'e']
+        self.assertTrue(self.check(item)[0])
 
     def test_morphological_warnings_do_not_block_the_build(self):
         row = record('читать')

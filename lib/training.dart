@@ -7,6 +7,7 @@ class Example {
   const Example({required this.en, required this.ru, this.source});
   final String en, ru;
   final Map<String, String>? source;
+  Map<String, dynamic> toJson() => {'en': en, 'ru': ru, if (source != null) 'source': source};
   factory Example.fromJson(Map<String, dynamic> map) => Example(
     en: map['en'],
     ru: map['ru'],
@@ -16,7 +17,7 @@ class Example {
   );
 }
 
-typedef Prompt = ({Word word, bool fromEnglish});
+typedef Prompt = ({Word word, bool fromEnglish, Sense sense});
 
 final _spaces = RegExp(r'\s+');
 
@@ -54,7 +55,7 @@ class AnswerResult {
   final bool dontKnow;
 
   bool get accepted => match.kind != AnswerKind.wrong;
-  String get mainAnswer => prompt.fromEnglish ? prompt.word.ru.first : prompt.word.en.first;
+  String get mainAnswer => prompt.fromEnglish ? prompt.sense.ru.first : prompt.word.en.first;
   bool get alternative => accepted && normalize(match.solution) != normalize(mainAnswer);
 }
 
@@ -245,6 +246,7 @@ class Word {
   final String id, level;
   final bool uncertain;
   final List<Sense>? _senses;
+  bool get hasArticle => _senses != null && personalId == null && !id.startsWith('phrase:');
   final List<String> _legacyRu;
   final String _legacyPos;
   List<Sense> get senses => _senses ?? [Sense(pos: _legacyPos, ru: _legacyRu, primary: true)];
@@ -420,6 +422,27 @@ class TrainingRound {
   int index = 0;
   int firstErrors = 0;
   bool needsRussian = false;
+  bool retryMeaning = false;
+  String? get retryMessage {
+    if (needsRussian) return 'Нужен русский перевод';
+    if (!retryMeaning) return null;
+    return fromEnglish
+        ? 'Другая часть речи. Попробуй ещё раз (${target.label}).'
+        : 'Другое значение. Переведи «${target.ru.take(3).join(', ')}» ещё раз.';
+  }
+
+  // Snapshot before recording an attempt. A retry or a correction in the same
+  // round must never silently select the next meaning.
+  Sense? _target;
+  Sense get target => _review?[index].sense ?? (_target ??= _chooseSense());
+  Sense _chooseSense() {
+    final senses = word.senses;
+    if (!word.hasArticle) return senses.first;
+    final seen = <String>{};
+    final options = fromEnglish ? senses.where((s) => seen.add(s.pos)).toList() : senses;
+    return options[currentStats.attempts % options.length];
+  }
+
   bool fromEnglish;
   final attempts = <AnswerResult>[];
   AnswerResult? _result;
@@ -429,7 +452,18 @@ class TrainingRound {
   CardState get state => _result == null ? CardState.question : CardState.revealed;
   bool? get correct => _result?.accepted;
   int get hintsUsed => _hintsUsed;
-  String? get contextHint => sentenceHint(word, fromEnglish: fromEnglish);
+  String? get contextHint {
+    if (!word.hasArticle || word.senses.length == 1) {
+      return sentenceHint(word, fromEnglish: fromEnglish);
+    }
+    final example = target.example;
+    if (example == null) return null;
+    return sentenceHint(
+      Word(en: word.en, ru: target.ru, examples: [example]),
+      fromEnglish: fromEnglish,
+    );
+  }
+
   bool get canHint =>
       !finished &&
       state == CardState.question &&
@@ -443,7 +477,7 @@ class TrainingRound {
   int get total => _review?.length ?? words.length;
   bool get finished => index == total;
   Word get word => _review?[index].word ?? words[index];
-  List<String> get expected => translations.answers(word, fromEnglish);
+  List<String> get expected => translations.answers(word, fromEnglish, target: target);
   WordStats get currentStats => stats[word.statsKey(fromEnglish)] ?? const WordStats();
   int get firstCorrect => words.length - firstErrors;
   int get corrected => firstErrors - mistakes.length;
@@ -452,7 +486,8 @@ class TrainingRound {
     if (reviewing || finished || state == CardState.revealed || hintsUsed != 0) {
       return;
     }
-    needsRussian = false;
+    needsRussian = retryMeaning = false;
+    _target = null;
     fromEnglish = !fromEnglish;
     final answered = words.take(index).toSet();
     final remaining = deck.where((item) => !answered.contains(item)).toList();
@@ -476,13 +511,14 @@ class TrainingRound {
         fromEnglish &&
         word.en.any((en) => normalize(en) == normalized) &&
         !expected.any((ru) => normalize(ru) == normalized);
-    if (needsRussian) return false;
-    final prompt = (word: word, fromEnglish: fromEnglish);
+    final prompt = (word: word, fromEnglish: fromEnglish, sense: target);
+    retryMeaning = !dontKnow && translations.differentMeaning(prompt, answer);
+    if (needsRussian || retryMeaning) return false;
     final input = dontKnow ? '' : answer.trim();
     final result = AnswerResult(
       prompt: prompt,
       input: input,
-      match: translations.compare(word, fromEnglish, input),
+      match: translations.compare(word, fromEnglish, input, target: target),
       hintsUsed: hintsUsed,
       dontKnow: dontKnow,
     );
@@ -503,6 +539,7 @@ class TrainingRound {
   void advance() {
     if (state != CardState.revealed) return;
     _result = null;
+    _target = null;
     _hintsUsed = 0;
     index++;
     if (finished && !reviewing && mistakes.isNotEmpty) {

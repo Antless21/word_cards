@@ -107,7 +107,7 @@ void main() {
   });
 
   for (final (id, reverse, input, primary, also) in [
-    ('plane_n_aircraft', false, 'плоскость', 'самолёт', 'Также: плоскость'),
+    ('plane_n_aircraft', false, 'плоскость', 'самолёт', 'плоскость'),
     ('shop_n', true, 'store', 'shop', null),
   ]) {
     testWidgets('Показываем основной вариант после ответа «$input»', (t) async {
@@ -117,9 +117,65 @@ void main() {
       await t.enterText(find.byType(TextField), input);
       await tapText(t, 'Проверить');
       expect(find.text('Верно! Основной вариант: $primary'), findsOneWidget);
-      if (also != null) expect(find.text(also), findsOneWidget);
+      if (also != null) {
+        expect(find.byWidgetPredicate((w) => w is Text && w.data == also), findsOneWidget);
+      }
     });
   }
+
+  testWidgets('До ответа есть только часть речи, раскрытие и повтор работают', (t) async {
+    await showCards(t, card: repository.wordById('home_adv')!);
+    expect(find.text('сущ.'), findsOneWidget);
+    expect(find.textContaining('Место, где'), findsNothing);
+    expect(find.textContaining('dwelling'), findsNothing);
+    await t.enterText(find.byType(TextField), 'домой');
+    await tapText(t, 'Проверить');
+    expect(find.textContaining('Другая часть речи'), findsOneWidget);
+    expect(find.text('Ещё значения'), findsNothing);
+    await t.enterText(find.byType(TextField), 'дом');
+    await tapText(t, 'Проверить');
+    expect(find.text('Верно!'), findsOneWidget);
+    expect(find.textContaining('dwelling'), findsOneWidget);
+    expect(find.text('родина'), findsNothing);
+    await tapText(t, 'Ещё значения');
+    expect(find.text('родина'), findsOneWidget);
+    await tapText(t, 'Свернуть');
+    expect(find.text('родина'), findsNothing);
+  });
+
+  testWidgets('Русский вопрос показывает только переводы одного значения', (t) async {
+    await showCards(t, card: repository.wordById('help_v')!, reverse: true);
+    expect(find.text('помочь, помогать'), findsOneWidget);
+    expect(find.textContaining('помощь'), findsNothing);
+    expect(find.textContaining('assist'), findsNothing);
+    await t.enterText(find.byType(TextField), 'assist');
+    await tapText(t, 'Проверить');
+    expect(find.text('Верно! Основной вариант: help'), findsOneWidget);
+    expect(find.text('помощь'), findsOneWidget);
+  });
+
+  testWidgets('Пояснение значения доступно только в разборе', (t) async {
+    final water = repository.wordById('water_n')!;
+    await showCards(t, card: water);
+    final hint = water.senses.first.hint;
+    expect(hint, isNotEmpty);
+    expect(find.text(hint), findsNothing);
+    expect(find.text('сущ.'), findsOneWidget);
+    await tapText(t, 'Не знаю');
+    expect(find.text(hint), findsOneWidget);
+    expect(find.text('поливать, полить'), findsOneWidget);
+  });
+
+  testWidgets('Длинный русский вопрос ограничен тремя переводами одного значения', (t) async {
+    final card = repository.words().firstWhere((w) => w.en.first == 'think');
+    await showCards(t, card: card, reverse: true);
+    expect(find.text('думать, считать, подумать'), findsOneWidget);
+    expect(find.textContaining('полагать'), findsNothing);
+    expect(find.textContaining('think'), findsNothing);
+    await tapText(t, 'Не знаю');
+    expect(find.text('think'), findsOneWidget);
+    expect(find.textContaining('полагать'), findsOneWidget);
+  });
 
   testWidgets('до ответа нет разбора, после двух подсказок виден разбор опечатки', (tester) async {
     await showCards(tester, reverse: true);
