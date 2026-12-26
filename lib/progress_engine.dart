@@ -1,11 +1,36 @@
 enum ProgressStatus {
-  fresh('new', 'Новое'),
-  learning('learning', 'Учу'),
-  review('review', 'Повторяю'),
-  learned('learned', 'Выучено');
+  fresh('new', 'Новое', 0),
+  learning('learning', 'Учу', 25),
+  review('review', 'Повторяю', 60),
+  learned('learned', 'Выучено', 100);
 
-  const ProgressStatus(this.code, this.label);
+  const ProgressStatus(this.code, this.label, this.topicPoints);
   final String code, label;
+  final int topicPoints;
+}
+
+class TopicProgress {
+  const TopicProgress._(this.total, this.learned, this.fraction);
+
+  final int total, learned;
+  final double fraction;
+
+  factory TopicProgress(Iterable<ProgressStatus> statuses) {
+    int points = 0, total = 0, learned = 0;
+    for (final status in statuses) {
+      total++;
+      points += status.topicPoints;
+      if (status == ProgressStatus.learned) learned++;
+    }
+    return TopicProgress._(total, learned, total == 0 ? 0 : points / (100 * total));
+  }
+
+  String get label {
+    final percent = fraction * 100;
+    if (percent > 0 && percent < 1) return '<1%';
+    if (percent > 99 && learned < total) return '>99%';
+    return '${percent.round()}%';
+  }
 }
 
 class WordProgress {

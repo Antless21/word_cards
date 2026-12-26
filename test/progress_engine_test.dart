@@ -8,7 +8,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shared_preferences_platform_interface/in_memory_shared_preferences_async.dart';
 import 'package:shared_preferences_platform_interface/shared_preferences_async_platform_interface.dart';
-import 'package:word_cards/main.dart' show MainMenu, TopicGrid, WordCards;
+import 'package:word_cards/main.dart' show MainMenu, PracticeScreen, TopicGrid, WordCards;
 import 'package:word_cards/course.dart';
 import 'package:word_cards/course_repository.dart';
 import 'package:word_cards/lesson_controller.dart';
@@ -42,6 +42,27 @@ void main() {
   final first = answer(shown, 0);
   final second = answer(first, 1);
   final mastered = answer(second, 22);
+  test('Вес каждого статуса в теме и возврат в изучение после ошибки', () {
+    for (final (word, label) in [
+      (start, '0%'),
+      (shown, '25%'),
+      (first, '25%'),
+      (second, '60%'),
+      (mastered, '100%'),
+      (answer(mastered, 25, false), '25%'),
+    ]) {
+      expect(TopicProgress([word.status]).label, label);
+    }
+    final mixed = TopicProgress(ProgressStatus.values);
+    expect(mixed.fraction, closeTo(0.4625, 0.00001));
+    expect(mixed.learned, 1);
+    expect(mixed.total, 4);
+  });
+  test('Пустая тема и округление на границах прогресса', () {
+    expect(TopicProgress([]).fraction, 0);
+    expect(TopicProgress([shown.status, ...List.filled(123, start.status)]).label, '<1%');
+    expect(TopicProgress([second.status, ...List.filled(123, mastered.status)]).label, '>99%');
+  });
   test('initial', () => expect(start.status, ProgressStatus.fresh));
   test('shown', () => expect(shown.status, ProgressStatus.learning));
   test('first', () => expect(first.correctStreak, 1));
@@ -164,19 +185,48 @@ void main() {
     await t.pumpAndSettle();
     expect(t.widget<WordCards>(find.byType(WordCards)).count, 20);
   });
-  testWidgets('Подтемы учитывают только выученные слова', (t) async {
+  void checkTopic(WidgetTester t, String name, double expected, String label) {
+    final tile = find.ancestor(of: find.text(name), matching: find.byType(Card)).first;
+    final bar = find.descendant(of: tile, matching: find.byType(LinearProgressIndicator));
+    expect(t.widget<LinearProgressIndicator>(bar).value, closeTo(expected, 0.00001));
+    expect(find.descendant(of: tile, matching: find.text(label)), findsOneWidget);
+  }
+
+  testWidgets('При возврате из вкладки уровней сетка обновляет прогресс', (t) async {
+    await t.pumpWidget(const MaterialApp(home: PracticeScreen()));
+    await t.pumpAndSettle();
+    Future<void> switchTab(String label) async {
+      await t.tap(find.text(label));
+      await t.pumpAndSettle();
+    }
+
+    await switchTab('По темам');
+    checkTopic(t, 'Еда и напитки', 0, '0%');
+    await switchTab('По уровням');
+    await WordStore.record(repository.wordById('water_n')!, true);
+    await switchTab('По темам');
+    checkTopic(t, 'Еда и напитки', 0.25 / 124, '<1%');
+  });
+
+  testWidgets('Темы и подтемы учитывают все статусы и отдельно считают выученные слова', (t) async {
     final fruit = repository
         .words(topic: 'food_drinks')
         .where((w) => w.subtopics.contains('fruit'))
         .toList();
-    final p = WordProgress(fruit.first.id, status: ProgressStatus.learned);
-    await SharedPreferencesAsync().setString(wordProgressKey, jsonEncode({p.wordId: p}));
+    final data = {
+      fruit[0].id: WordProgress(fruit[0].id, status: ProgressStatus.learned),
+      fruit[1].id: WordProgress(fruit[1].id, status: ProgressStatus.review),
+      fruit[2].id: WordProgress(fruit[2].id, status: ProgressStatus.learning),
+    };
+    await SharedPreferencesAsync().setString(wordProgressKey, jsonEncode(data));
     await t.pumpWidget(const MaterialApp(home: TopicGrid()));
     await t.pumpAndSettle();
     expect(find.text('1/124'), findsOneWidget);
+    checkTopic(t, 'Еда и напитки', 1.85 / 124, '1%');
     await t.tap(find.text('Еда и напитки'));
     await t.pumpAndSettle();
     expect(find.text('1/${fruit.length}'), findsOneWidget);
+    checkTopic(t, 'Фрукты', 1.85 / fruit.length, '19%');
     await t.tap(find.text('Фрукты'));
     await t.pumpAndSettle();
     await t.ensureVisible(find.text('Начать'));

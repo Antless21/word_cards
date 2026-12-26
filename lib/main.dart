@@ -585,6 +585,33 @@ class TopicGrid extends StatefulWidget {
 class _TopicGridState extends State<TopicGrid> with AutomaticKeepAliveClientMixin {
   @override
   bool get wantKeepAlive => true;
+  // The grid stays alive while a round is played on the levels tab.
+  TabController? _tabs;
+  bool _onTopics = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final tabs = widget.embedded ? DefaultTabController.maybeOf(context) : null;
+    if (_tabs == tabs) return;
+    _tabs?.removeListener(_tabChanged);
+    _tabs = tabs;
+    _onTopics = tabs?.index == 1;
+    tabs?.addListener(_tabChanged);
+  }
+
+  void _tabChanged() {
+    final selected = _tabs?.index == 1;
+    if (selected && !_onTopics) load();
+    _onTopics = selected;
+  }
+
+  @override
+  void dispose() {
+    _tabs?.removeListener(_tabChanged);
+    super.dispose();
+  }
+
   List<Topic> custom = [];
   Map<String, WordProgress> stats = {};
   List<Word> personal = [];
@@ -705,9 +732,9 @@ class _TopicGridState extends State<TopicGrid> with AutomaticKeepAliveClientMixi
                                     t.subtopics.any((s) => w.subtopics.contains(s.id)),
                               )
                               .toList();
-                    final learned = cards
-                        .where((word) => stats[word.reference]?.status == ProgressStatus.learned)
-                        .length;
+                    final progress = TopicProgress(
+                      cards.map((word) => stats[word.reference]?.status ?? ProgressStatus.fresh),
+                    );
                     return Card(
                       clipBehavior: Clip.antiAlias,
                       margin: EdgeInsets.zero,
@@ -772,15 +799,7 @@ class _TopicGridState extends State<TopicGrid> with AutomaticKeepAliveClientMixi
                                 style: Theme.of(context).textTheme.titleMedium,
                               ),
                               Spacing.small,
-                              Semantics(
-                                label: 'Выучено',
-                                child: Text(
-                                  '$learned/${cards.length}',
-                                  style: Theme.of(context).textTheme.bodySmall,
-                                ),
-                              ),
-                              Spacing.small,
-                              SmoothProgress(value: cards.isEmpty ? 0 : learned / cards.length),
+                              _TopicMeter(progress),
                             ],
                           ),
                         ),
@@ -790,6 +809,60 @@ class _TopicGridState extends State<TopicGrid> with AutomaticKeepAliveClientMixi
                 ),
               ),
       ),
+    );
+  }
+}
+
+class _TopicMeter extends StatelessWidget {
+  const _TopicMeter(this.progress);
+
+  final TopicProgress progress;
+
+  @override
+  Widget build(BuildContext context) {
+    final text = Theme.of(context).textTheme;
+    return Column(
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Flexible(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  progress.label,
+                  semanticsLabel: 'Прогресс темы ${progress.label}',
+                  style: text.labelLarge,
+                ),
+              ),
+            ),
+            const SizedBox(width: Spacing.sm),
+            Flexible(
+              flex: 2,
+              child: Tooltip(
+                message: 'Выучено слов',
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Icon(Icons.check_circle_outline, size: 15),
+                      const SizedBox(width: 4),
+                      Text(
+                        '${progress.learned}/${progress.total}',
+                        semanticsLabel: 'Выучено ${progress.learned} из ${progress.total}',
+                        style: text.bodySmall,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+        Spacing.small,
+        SmoothProgress(value: progress.fraction),
+      ],
     );
   }
 }
