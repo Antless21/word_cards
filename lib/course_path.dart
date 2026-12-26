@@ -144,28 +144,6 @@ class _CourseScreenState extends State<CourseScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Путь'),
-        bottom:
-            !loading &&
-                !failed &&
-                course.units.any((u) => !u.lessons.first.grammar) &&
-                course.units.any((u) => u.lessons.first.grammar)
-            ? PreferredSize(
-                preferredSize: const Size.fromHeight(64),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: Spacing.md, vertical: Spacing.sm),
-                  child: SegmentedButton<bool>(
-                    expandedInsets: EdgeInsets.zero,
-                    showSelectedIcon: false,
-                    segments: const [
-                      ButtonSegment(value: false, label: FittedBox(child: Text('Слова'))),
-                      ButtonSegment(value: true, label: FittedBox(child: Text('Грамматика'))),
-                    ],
-                    selected: {grammar},
-                    onSelectionChanged: (v) => setState(() => selectTrack(v.single)),
-                  ),
-                ),
-              )
-            : null,
         actions: [
           if (!loading && !failed)
             Padding(
@@ -193,20 +171,51 @@ class _CourseScreenState extends State<CourseScreen> {
                     child: const Text('Не удалось загрузить путь. Повторить'),
                   ),
                 )
-              : _PathMap(
-                  key: ValueKey(grammar),
-                  units: units,
-                  course: course,
-                  progress: progress,
-                  active: widget.active,
-                  available: available,
-                  open: open,
-                  indices: indices,
-                  current: sequence.indexWhere(
-                    (l) => !progress.unlocked(l.id) && available(indices[l.id]!),
-                  ),
-                  completed: finishedIndex,
-                  completion: completion,
+              : Column(
+                  children: [
+                    // Let the tabs take their actual scaled height without squeezing the toolbar.
+                    if (course.units.any((u) => !u.lessons.first.grammar) &&
+                        course.units.any((u) => u.lessons.first.grammar))
+                      Material(
+                        color: Theme.of(context).colorScheme.surface,
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: Spacing.md,
+                            vertical: Spacing.sm,
+                          ),
+                          child: SegmentedButton<bool>(
+                            expandedInsets: EdgeInsets.zero,
+                            showSelectedIcon: false,
+                            segments: const [
+                              ButtonSegment(value: false, label: FittedBox(child: Text('Слова'))),
+                              ButtonSegment(
+                                value: true,
+                                label: FittedBox(child: Text('Грамматика')),
+                              ),
+                            ],
+                            selected: {grammar},
+                            onSelectionChanged: (v) => setState(() => selectTrack(v.single)),
+                          ),
+                        ),
+                      ),
+                    Expanded(
+                      child: _PathMap(
+                        key: ValueKey(grammar),
+                        units: units,
+                        course: course,
+                        progress: progress,
+                        active: widget.active,
+                        available: available,
+                        open: open,
+                        indices: indices,
+                        current: sequence.indexWhere(
+                          (l) => !progress.unlocked(l.id) && available(indices[l.id]!),
+                        ),
+                        completed: finishedIndex,
+                        completion: completion,
+                      ),
+                    ),
+                  ],
                 ),
         ),
       ),

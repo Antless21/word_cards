@@ -66,7 +66,12 @@ void main() {
       }
     }
     expect((await practiceContent.dialogues()).length, 8);
-    expect((await practiceContent.phrases()).length, 60);
+    final phrases = await practiceContent.phrases();
+    expect(phrases.length, 67);
+    final penPal = phrases.singleWhere((p) => p.en == 'pen pal').toCard();
+    expect(penPal.ru, ['друг по переписке']);
+    expect(penPal.examples.single.en, contains('pen pal'));
+    expect(penPal.examples.single.source?['enAuthor'], 'Amastan');
   });
   test('Копия JSON восстанавливает приложение и не затрагивает чужие ключи', () async {
     final prefs = SharedPreferencesAsync();
@@ -247,7 +252,18 @@ void main() {
     await tap(t, 'Сообщить об ошибке');
     await tap(t, 'Ошибка в примере');
     await tap(t, 'Сохранить');
-    expect((await readReports()).single['reason'], 'Ошибка в примере');
+    final reports = await readReports();
+    expect(reports.single['reason'], 'Ошибка в примере');
+    expect(reports.single['details']['pos'], 'noun');
+    expect(reports.single['details']['targetRu'], ['вода']);
+    final batch = [
+      ...reports,
+      {...reports.single, 'id': 'another'},
+    ];
+    expect(jsonDecode(encodeReports(batch)), batch);
+    await mount(t, const ReportsScreen());
+    expect(find.text('Скачать JSON'), findsOneWidget);
+    expect(find.text('Скопировать всё'), findsOneWidget);
   });
   testWidgets('На узком экране у каждого слова зона нажатия не менее 48', (t) async {
     final l = course.units.firstWhere((u) => u.lessons.first.grammar).lessons.first;

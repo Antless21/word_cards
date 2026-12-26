@@ -76,9 +76,29 @@ void main() {
   });
 
   for (final (id, forward, input, kind, alternate) in [
-    ('home_adv', true, 'дом', AnswerKind.exact, false),
-    ('home_adv', true, 'улица', AnswerKind.wrong, false),
-    ('home_adv', false, 'house', AnswerKind.wrong, false),
+    ('mother_n', true, ' мама ', AnswerKind.exact, false),
+    ('mother_n', true, 'мать', AnswerKind.exact, true),
+    ('pal_n', true, 'приятель', AnswerKind.exact, false),
+    ('pal_n', true, 'друг', AnswerKind.exact, true),
+    ('pal_n', true, 'дружок', AnswerKind.exact, true),
+    ('pal_n', true, 'переписка', AnswerKind.wrong, false),
+    ('home_n', true, 'дом', AnswerKind.exact, false),
+    ('home_n', true, 'ЖИЛЬЕ', AnswerKind.exact, true),
+    ('home_n', true, 'родина', AnswerKind.exact, true),
+    ('home_adv', true, 'домой', AnswerKind.exact, false),
+    ('home_adv', true, 'дома', AnswerKind.exact, true),
+    ('home_adj', true, 'домашний', AnswerKind.exact, false),
+    ('home_n', true, 'улица', AnswerKind.wrong, false),
+    ('father_n', true, 'папа', AnswerKind.exact, true),
+    ('daylight_n', true, 'дневной свет', AnswerKind.exact, false),
+    ('daylight_n', true, 'бел', AnswerKind.wrong, false),
+    ('tablespoon_n', true, 'столовая ложка', AnswerKind.exact, false),
+    ('tablespoon_n', true, 'столовая', AnswerKind.wrong, false),
+    ('fiction_n', true, 'вымысел', AnswerKind.exact, true),
+    ('fiction_n', true, 'фантастика', AnswerKind.wrong, false),
+    ('borrow_v', true, 'взять взаймы', AnswerKind.exact, false),
+    ('lend_v', true, 'дать взаймы', AnswerKind.exact, false),
+    ('home_n', false, 'house', AnswerKind.wrong, false),
     ('house_n', false, 'home', AnswerKind.wrong, false),
     ('plane_n_aircraft', true, ' САМОЛЕТ ', AnswerKind.exact, false),
     ('plane_n_aircraft', true, 'плоскость', AnswerKind.exact, true),
@@ -120,27 +140,31 @@ void main() {
     });
   }
 
-  test('home сохраняет основной перевод и продолжает прежнюю статистику', () {
+  test('home_adv продолжает прежнюю статистику и отделён от home_n', () {
     final home = repository.wordById('home_adv')!;
     final stats = {'en-ru:base:home_adv': const WordStats(correct: 4, errors: 2)};
     final round = TrainingRound([home], stats, count: 1, translations: repository.translations);
     expect(home.reference, 'home_adv');
+    expect(repository.wordById('home_n')!.statsKey(false), 'ru-en:base:home_n');
     expect(home.statsKey(false), 'ru-en:base:home_adv');
-    expect(home.pos, 'noun');
-    expect(round.expected.first, 'дом');
-    expect(round.submit('домой'), isFalse);
+    expect(home.pos, 'adverb');
+    expect(round.expected.first, 'домой');
+    expect(round.submit('дом'), isFalse);
     expect(round.retryMeaning, isTrue);
     expect(round.attempts, isEmpty);
     expect(round.currentStats.correct, 4);
-    expect(round.submit('дом'), isTrue);
-    expect(round.result!.mainAnswer, 'дом');
+    expect(round.submit('домой'), isTrue);
+    expect(round.result!.mainAnswer, 'домой');
     expect(round.currentStats.correct, 5);
     expect(round.currentStats.errors, 2);
     expect(stats, hasLength(1));
   });
 
   for (final (id, forward, value) in [
-    ('home_adv', true, '  ДОМОЙ  '),
+    ('home_n', true, '  ДОМОЙ  '),
+    ('home_n', true, 'домашний'),
+    ('home_adj', true, 'дом'),
+    ('home_adv', false, 'dwelling'),
     ('light_n', true, 'легкий'),
     ('light_n', true, 'светлый'),
     ('light_n', true, 'зажигать'),
@@ -172,10 +196,10 @@ void main() {
     });
   }
 
-  test('home — наречие после существительного, повтор сохраняет часть речи', () {
+  test('Повтор home_adv сохраняет часть речи', () {
     final home = repository.wordById('home_adv')!;
     final stats = {home.statsKey(true): const WordStats(correct: 1)};
-    final round = TrainingRound([home], stats, count: 1);
+    final round = TrainingRound([home], stats, count: 1, translations: repository.translations);
     expect(round.target.label, 'нареч.');
     expect(round.submit('дом'), isFalse);
     expect(round.submit('', dontKnow: true), isTrue);
@@ -188,7 +212,7 @@ void main() {
   });
 
   test('ru→en допускает синоним только выбранного значения', () {
-    final home = repository.wordById('home_adv')!;
+    final home = repository.wordById('home_n')!;
     final stats = <String, WordStats>{};
     TrainingRound make() => TrainingRound([home], stats, fromEnglish: false, count: 1);
     final first = make();
@@ -196,10 +220,33 @@ void main() {
     expect(first.result!.alternative, isTrue);
     expect(first.result!.mainAnswer, 'home');
     final second = make();
-    expect(second.target.ru, ['домой']);
+    expect(second.target.ru, ['родина']);
     expect(second.submit('dwelling'), isFalse);
     expect(second.submit('home'), isTrue);
     expect(second.currentStats.errors, 0);
+  });
+
+  test('pal употребляется отдельно, home сохраняет три разных ID', () {
+    final pal = repository.wordById('pal_n')!;
+    expect(pal.note, 'разговорное');
+    expect(pal.senses.single.example?.en, 'He is my old pal.');
+    expect(pal.examples.any((e) => e.en.toLowerCase().contains('pen pal')), isFalse);
+    for (final (id, pos, answer) in [
+      ('home_n', 'noun', 'дом'),
+      ('home_adv', 'adverb', 'домой'),
+      ('home_adj', 'adjective', 'домашний'),
+    ]) {
+      final card = repository.wordById(id)!;
+      expect(card.pos, pos);
+      expect(card.ru.first, answer);
+      expect(repository.matching('home', [answer])?.id, id);
+      expect(repository.translations.meanings(card).map((s) => s.pos).toSet(), {
+        'noun',
+        'adverb',
+        'adjective',
+      });
+      expect(card.senses.every((s) => s.example != null), isTrue);
+    }
   });
 
   test('У каждой карточки все переводы доступны в нужном направлении', () {

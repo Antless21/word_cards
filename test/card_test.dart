@@ -90,7 +90,7 @@ void main() {
   });
 
   test('для всех встроенных слов есть транскрипция, пропуск и выделения', () {
-    expect(repository.words(), hasLength(2100));
+    expect(repository.words(), hasLength(2102));
     for (final item in repository.words()) {
       expect(item.ipa, isNotEmpty);
       expect(item.ipaUS, isNotEmpty, reason: item.id);
@@ -124,7 +124,7 @@ void main() {
   }
 
   testWidgets('До ответа есть только часть речи, раскрытие и повтор работают', (t) async {
-    await showCards(t, card: repository.wordById('home_adv')!);
+    await showCards(t, card: repository.wordById('home_n')!);
     expect(find.text('сущ.'), findsOneWidget);
     expect(find.textContaining('Место, где'), findsNothing);
     expect(find.textContaining('dwelling'), findsNothing);
@@ -136,11 +136,11 @@ void main() {
     await tapText(t, 'Проверить');
     expect(find.text('Верно!'), findsOneWidget);
     expect(find.textContaining('dwelling'), findsOneWidget);
-    expect(find.text('родина'), findsNothing);
+    expect(find.text('домашний'), findsNothing);
     await tapText(t, 'Ещё значения');
-    expect(find.text('родина'), findsOneWidget);
+    expect(find.text('домашний'), findsOneWidget);
     await tapText(t, 'Свернуть');
-    expect(find.text('родина'), findsNothing);
+    expect(find.text('домашний'), findsNothing);
   });
 
   testWidgets('Русский вопрос показывает только переводы одного значения', (t) async {
@@ -394,7 +394,7 @@ void main() {
     expect(calls, hasLength(4));
     expect(calls.toSet(), hasLength(4));
     expect(repo.topics(), hasLength(30));
-    expect(levels.map((l) => repo.words(level: l).length), [800, 1000, 300]);
+    expect(levels.map((l) => repo.words(level: l).length), [800, 1002, 300]);
     final water = repo.wordById('water_n')!;
     for (final t in ['food_drinks', 'nature']) {
       expect(repo.words(level: 'A1', topic: t), contains(water));

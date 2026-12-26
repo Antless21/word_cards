@@ -136,13 +136,13 @@ void main() {
     await tap(t, '50');
     await tap(t, 'A2');
     final chips = t.widgetList<ChoiceChip>(find.byType(ChoiceChip));
-    expect(chips.map((c) => (c.label as Text).data), ['10', '15', 'Все (24)']);
+    expect(chips.map((c) => (c.label as Text).data), ['10', '15', 'Все (25)']);
     expect(chips.last.selected, isTrue);
-    expect(find.text('В раунде 24 фразы'), findsOneWidget);
+    expect(find.text('В раунде 25 фраз'), findsOneWidget);
     await tap(t, 'Начать');
     final screen = t.widget<WordCards>(find.byType(WordCards));
-    expect(screen.count, 24);
-    expect(screen.deck, hasLength(24));
+    expect(screen.count, 25);
+    expect(screen.deck, hasLength(25));
     expect(screen.deck.every((w) => w.level == 'A2'), isTrue);
   });
   testWidgets('Фразы открывают общие карточки и записывают статистику', (t) async {
@@ -151,7 +151,9 @@ void main() {
     await tap(t, 'Устойчивые выражения');
     await tap(t, 'Начать');
     final screen = t.widget<WordCards>(find.byType(WordCards));
-    expect(screen.deck, hasLength(10));
+    final expected = phrases.where((p) => p.topic == 'Устойчивые выражения');
+    expect(screen.deck.map((w) => w.id), unorderedEquals(expected.map((p) => p.toCard().id)));
+    expect(screen.deck.map((w) => w.en.first), contains('get rid of'));
     await tap(t, 'Не знаю');
     expect(find.text('Примеры'), findsOneWidget);
     expect((await SharedPreferencesAsync().getString(statsKey)), contains('base:phrase:'));

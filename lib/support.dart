@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb;
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
@@ -174,6 +175,9 @@ class _ReportFormState extends State<_ReportForm> {
   );
 }
 
+String encodeReports(List<Map<String, dynamic>> reports) =>
+    const JsonEncoder.withIndent('  ').convert(reports);
+
 class ReportsScreen extends StatefulWidget {
   const ReportsScreen({super.key});
   @override
@@ -182,6 +186,33 @@ class ReportsScreen extends StatefulWidget {
 
 class _ReportsScreenState extends State<ReportsScreen> {
   late Future<List<Map<String, dynamic>>> data = readReports();
+  bool exporting = false;
+
+  Future<void> exportReports(List<Map<String, dynamic>> rows) async {
+    if (exporting) return;
+    setState(() => exporting = true);
+    try {
+      final date = DateTime.now().toIso8601String().substring(0, 10);
+      final file = await FilePicker.saveFile(
+        fileName: 'word-cards-reports-$date.json',
+        bytes: utf8.encode(encodeReports(rows)),
+        mimeType: 'application/json',
+      );
+      if (mounted && (kIsWeb || file != null)) {
+        ScaffoldMessenger.of(context)
+            .showSnackBar(SnackBar(content: Text('Отчётов в файле — ${rows.length}')));
+      }
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Не удалось сохранить файл. Можно скопировать JSON.')),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => exporting = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('Мои отчёты')),
@@ -198,14 +229,17 @@ class _ReportsScreenState extends State<ReportsScreen> {
               padding: Spacing.inset,
               children: [
                 const Text(
-                  'Отчёты хранятся здесь. Чтобы передать их разработчику, скопируй JSON и вставь в письмо.',
+                  'Отчёты хранятся на устройстве. Сохрани их в один файл или скопируй для отправки разработчику.',
                 ),
                 Spacing.medium,
                 ChunkyButton(
+                  onPressed: exporting ? null : () => exportReports(rows),
+                  child: Text(exporting ? 'Сохранение…' : 'Скачать JSON'),
+                ),
+                Spacing.small,
+                OutlinedButton(
                   onPressed: () async {
-                    await Clipboard.setData(
-                      ClipboardData(text: const JsonEncoder.withIndent('  ').convert(rows)),
-                    );
+                    await Clipboard.setData(ClipboardData(text: encodeReports(rows)));
                     if (context.mounted) {
                       ScaffoldMessenger.of(context)
                           .showSnackBar(const SnackBar(content: Text('JSON скопирован')));

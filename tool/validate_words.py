@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """python3 tool/validate_words.py [папка assets]"""
+import argparse
 import json
 import re
 import sys
@@ -7,8 +8,10 @@ from pathlib import Path
 
 LEVELS = set("A1 A2 B1 B2 C1 C2".split())
 if __package__:
+    from .example_audit import audit_assets
     from .translations import filled, normal, senses_of
 else:
+    from example_audit import audit_assets
     from translations import filled, normal, senses_of
 
 
@@ -136,9 +139,20 @@ def validate(root):
 
 
 if __name__ == "__main__":
-    assets = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / "assets"
-    total, themes, issues = validate(assets)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("assets", type=Path, nargs="?",
+                        default=Path(__file__).resolve().parents[1] / "assets")
+    parser.add_argument("--report", type=Path, default=Path("build/example_audit.json"))
+    args = parser.parse_args()
+    total, themes, issues = validate(args.assets)
     for issue in issues:
         print(issue)
     print(f"Карточек: {total}. Тем: {themes}. Ошибок: {len(issues)}.")
-    sys.exit(1 if issues else 0)
+    if issues:
+        sys.exit(1)
+    if args.report.resolve().is_relative_to(args.assets.resolve()):
+        parser.error("Отчёт нужно сохранить за пределами assets")
+    notices = audit_assets(args.assets)
+    args.report.parent.mkdir(parents=True, exist_ok=True)
+    args.report.write_text(json.dumps(notices, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Примеры на проверку: {len(notices)}. Отчёт: {args.report}")

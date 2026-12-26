@@ -107,9 +107,16 @@ class _PathMapState extends State<_PathMap> with TickerProviderStateMixin {
   void center(int index, {bool instant = false}) {
     if (index < 0 || !scroll.hasClients || index >= layout.centers.length) return;
     final pos = scroll.position;
-    final offset = index == 0
-        ? 0.0
-        : (layout.centers[index] - pos.viewportDimension * .46).clamp(0.0, pos.maxScrollExtent);
+    final y = layout.centers[index];
+    final top = layout.unitTops[index];
+    final centered = y - pos.viewportDimension * .46;
+    // Keep a section header intact if centering would cut through it and the
+    // current lesson can still be shown in full below it.
+    final keepHeader =
+        centered > top &&
+        centered < top + layout.header &&
+        y + layout.step / 2 - top <= pos.viewportDimension;
+    final offset = (index == 0 || keepHeader ? top : centered).clamp(0.0, pos.maxScrollExtent);
     if ((offset - pos.pixels).abs() < 1) return;
     if (!animate || instant) {
       scroll.jumpTo(offset);
@@ -353,11 +360,7 @@ class _PathMapState extends State<_PathMap> with TickerProviderStateMixin {
                         fit: BoxFit.scaleDown,
                         child: ConstrainedBox(
                           constraints: BoxConstraints(maxWidth: titleWidth),
-                          child: Text(
-                            title,
-                            textAlign: TextAlign.center,
-                            style: titleStyle,
-                          ),
+                          child: Text(title, textAlign: TextAlign.center, style: titleStyle),
                         ),
                       ),
                     ),
@@ -403,6 +406,7 @@ class _Geometry {
       final height = header + top + step * (unit.lessons.length - 1) + tile * .34 + 32;
       heights.add(height);
       for (int i = 0; i < unit.lessons.length; i++) {
+        unitTops.add(y);
         centers.add(y + header + point(i).dy);
       }
       y += height;
@@ -411,7 +415,7 @@ class _Geometry {
   final double w;
   late final double header, step, tile, top, art, margin, caption;
   final firstArt = <int>[];
-  final heights = <double>[], centers = <double>[];
+  final heights = <double>[], centers = <double>[], unitTops = <double>[];
   Offset point(int i) =>
       Offset(w * [.225, caption + .23, .775, .77 - caption][i % 4], top + step * i);
 }

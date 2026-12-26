@@ -2936,6 +2936,18 @@
           "ru": "Я умею готовить рис."
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "повар"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My father is a cook.",
+          "ru": "Мой отец — повар."
+        }
       }
     ],
     "topics": [
@@ -2951,6 +2963,10 @@
       {
         "en": "We cook together.",
         "ru": "Мы готовим вместе."
+      },
+      {
+        "en": "My father is a cook.",
+        "ru": "Мой отец — повар."
       }
     ],
     "frequency": 1676,
@@ -3110,14 +3126,8 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "I left right after you.",
-          "ru": "Я ушёл сразу после вас.",
-          "source": {
-            "enId": "9201065",
-            "enAuthor": "CK",
-            "ruId": "5929169",
-            "ruAuthor": "marafon"
-          }
+          "en": "“After you,” he said at the door.",
+          "ru": "«После вас», — сказал он у двери."
         },
         "primary": true
       }
@@ -3127,24 +3137,8 @@
     ],
     "examples": [
       {
-        "en": "I left right after you.",
-        "ru": "Я ушёл сразу после вас.",
-        "source": {
-          "enId": "9201065",
-          "enAuthor": "CK",
-          "ruId": "5929169",
-          "ruAuthor": "marafon"
-        }
-      },
-      {
-        "en": "He came after you left.",
-        "ru": "Он пришёл после того, как вы ушли.",
-        "source": {
-          "enId": "17814",
-          "enAuthor": "CK",
-          "ruId": "2407227",
-          "ruAuthor": "marafon"
-        }
+        "en": "“After you,” he said at the door.",
+        "ru": "«После вас», — сказал он у двери."
       }
     ],
     "frequency": 250,
@@ -3818,7 +3812,9 @@
       {
         "pos": "phrase",
         "ru": [
-          "до свидания"
+          "до свидания",
+          "пока",
+          "до встречи"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -4731,7 +4727,11 @@
       {
         "pos": "phrase",
         "ru": [
-          "извини"
+          "извини",
+          "извините",
+          "прости",
+          "простите",
+          "прошу прощения"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -6437,7 +6437,9 @@
       {
         "pos": "phrase",
         "ru": [
-          "привет"
+          "привет",
+          "здравствуйте",
+          "здравствуй"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -7339,7 +7341,8 @@
       {
         "pos": "noun",
         "ru": [
-          "отец"
+          "отец",
+          "папа"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -11201,7 +11204,8 @@
       {
         "pos": "noun",
         "ru": [
-          "врач"
+          "врач",
+          "доктор"
         ],
         "hint": "",
         "enSynonyms": [
@@ -11499,6 +11503,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "артикль"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Is “the” an article?",
+          "ru": "«The» — это артикль?"
+        }
       }
     ],
     "topics": [
@@ -11524,6 +11540,10 @@
           "ruId": "4193321",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "Is “the” an article?",
+        "ru": "«The» — это артикль?"
       }
     ],
     "frequency": 687,
@@ -11885,22 +11905,32 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Where's the whipped cream?",
-          "ru": "Где взбитые сливки?",
-          "source": {
-            "enId": "1937647",
-            "enAuthor": "Spamster",
-            "ruId": "4977680",
-            "ruAuthor": "sharptoothed"
-          }
+          "en": "I add cream to my coffee.",
+          "ru": "Я добавляю сливки в кофе."
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "крем"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This cream is for dry skin.",
+          "ru": "Этот крем для сухой кожи."
+        }
       }
     ],
     "topics": [
       "food_drinks"
     ],
     "examples": [
+      {
+        "en": "I add cream to my coffee.",
+        "ru": "Я добавляю сливки в кофе."
+      },
       {
         "en": "Where's the whipped cream?",
         "ru": "Где взбитые сливки?",
@@ -11912,14 +11942,8 @@
         }
       },
       {
-        "en": "They're the cream of the crop.",
-        "ru": "Они сливки общества.",
-        "source": {
-          "enId": "2195388",
-          "enAuthor": "Hybrid",
-          "ruId": "2480453",
-          "ruAuthor": "marafon"
-        }
+        "en": "This cream is for dry skin.",
+        "ru": "Этот крем для сухой кожи."
       }
     ],
     "frequency": 1148,
@@ -14747,6 +14771,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "автобус дальнего следования",
+          "автобус"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We took a coach to London.",
+          "ru": "Мы сели на автобус до Лондона."
+        }
       }
     ],
     "topics": [
@@ -14772,6 +14809,10 @@
           "ruId": "6368801",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "We took a coach to London.",
+        "ru": "Мы сели на автобус до Лондона."
       }
     ],
     "frequency": 505,
@@ -14861,6 +14902,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "медицина"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She studies medicine.",
+          "ru": "Она изучает медицину."
+        }
       }
     ],
     "topics": [
@@ -14886,6 +14939,10 @@
           "ruId": "5231305",
           "ruAuthor": "odexed"
         }
+      },
+      {
+        "en": "She studies medicine.",
+        "ru": "Она изучает медицину."
       }
     ],
     "frequency": 1252,
@@ -15020,14 +15077,8 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "When's it going to start?",
-          "ru": "Когда начнётся?",
-          "source": {
-            "enId": "12999821",
-            "enAuthor": "rul",
-            "ruId": "12999849",
-            "ruAuthor": "marafon"
-          }
+          "en": "Call me when you get home.",
+          "ru": "Позвони мне, когда доберёшься домой."
         },
         "primary": true
       }
@@ -15037,24 +15088,8 @@
     ],
     "examples": [
       {
-        "en": "When's it going to start?",
-        "ru": "Когда начнётся?",
-        "source": {
-          "enId": "12999821",
-          "enAuthor": "rul",
-          "ruId": "12999849",
-          "ruAuthor": "marafon"
-        }
-      },
-      {
-        "en": "When did you find out?",
-        "ru": "Когда ты узнал?",
-        "source": {
-          "enId": "1839626",
-          "enAuthor": "CK",
-          "ruId": "2786186",
-          "ruAuthor": "marafon"
-        }
+        "en": "Call me when you get home.",
+        "ru": "Позвони мне, когда доберёшься домой."
       }
     ],
     "frequency": 33497,
@@ -15300,6 +15335,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "пуговица"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "A button is missing.",
+          "ru": "Оторвалась пуговица."
+        }
       }
     ],
     "topics": [
@@ -15325,6 +15372,10 @@
           "ruId": "7373044",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "A button is missing.",
+        "ru": "Оторвалась пуговица."
       }
     ],
     "frequency": 729,
@@ -16380,7 +16431,8 @@
       {
         "pos": "pronoun",
         "ru": [
-          "ты"
+          "ты",
+          "вы"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -17116,19 +17168,14 @@
       {
         "pos": "noun",
         "ru": [
+          "мама",
           "мать"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Am I a bad mother?",
-          "ru": "Я плохая мать?",
-          "source": {
-            "enId": "9293915",
-            "enAuthor": "CK",
-            "ruId": "5472491",
-            "ruAuthor": "marafon"
-          }
+          "en": "My mother is a teacher.",
+          "ru": "Моя мама — учительница."
         },
         "primary": true
       }
@@ -17137,6 +17184,10 @@
       "family"
     ],
     "examples": [
+      {
+        "en": "My mother is a teacher.",
+        "ru": "Моя мама — учительница."
+      },
       {
         "en": "Am I a bad mother?",
         "ru": "Я плохая мать?",
@@ -17751,18 +17802,21 @@
       {
         "pos": "determiner",
         "ru": [
-          "мой"
+          "мой",
+          "моя",
+          "моё",
+          "мои"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Not my cup of tea.",
-          "ru": "Это не моё.",
+          "en": "This one is my son.",
+          "ru": "Это мой сын.",
           "source": {
-            "enId": "11250483",
-            "enAuthor": "Aznay",
-            "ruId": "1674760",
-            "ruAuthor": "marafon"
+            "enId": "8086155",
+            "enAuthor": "Talwit",
+            "ruId": "2517404",
+            "ruAuthor": "paul_lingvo"
           }
         },
         "primary": true
@@ -17773,16 +17827,6 @@
     ],
     "examples": [
       {
-        "en": "Not my cup of tea.",
-        "ru": "Это не моё.",
-        "source": {
-          "enId": "11250483",
-          "enAuthor": "Aznay",
-          "ruId": "1674760",
-          "ruAuthor": "marafon"
-        }
-      },
-      {
         "en": "This one is my son.",
         "ru": "Это мой сын.",
         "source": {
@@ -17791,6 +17835,10 @@
           "ruId": "2517404",
           "ruAuthor": "paul_lingvo"
         }
+      },
+      {
+        "en": "This is my bag.",
+        "ru": "Это моя сумка."
       }
     ],
     "frequency": 81641,
@@ -20107,6 +20155,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adverb",
+        "ru": [
+          "около",
+          "примерно"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "It costs about ten dollars.",
+          "ru": "Это стоит около десяти долларов."
+        }
       }
     ],
     "topics": [
@@ -20132,6 +20193,10 @@
           "ruId": "5659",
           "ruAuthor": "zmoo"
         }
+      },
+      {
+        "en": "It costs about ten dollars.",
+        "ru": "Это стоит около десяти долларов."
       }
     ],
     "frequency": 45042,
@@ -21950,6 +22015,32 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "сохранить",
+          "сохранять"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Please save the file.",
+          "ru": "Пожалуйста, сохрани файл."
+        }
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "экономить",
+          "сэкономить"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We save water.",
+          "ru": "Мы экономим воду."
+        }
       }
     ],
     "topics": [
@@ -21975,6 +22066,14 @@
           "ruId": "8000201",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "Please save the file.",
+        "ru": "Пожалуйста, сохрани файл."
+      },
+      {
+        "en": "We save water.",
+        "ru": "Мы экономим воду."
       }
     ],
     "frequency": 1552,
@@ -21993,6 +22092,7 @@
       {
         "pos": "noun",
         "ru": [
+          "событие",
           "мероприятие"
         ],
         "hint": "",
@@ -23255,6 +23355,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "планировать",
+          "запланировать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We plan our trips together.",
+          "ru": "Мы вместе планируем поездки."
+        }
       }
     ],
     "topics": [
@@ -23280,6 +23393,10 @@
           "ruId": "5498843",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "We plan our trips together.",
+        "ru": "Мы вместе планируем поездки."
       }
     ],
     "frequency": 5559,
@@ -24433,6 +24550,8 @@
       {
         "pos": "verb",
         "ru": [
+          "говорить",
+          "разговаривать",
           "поговорить"
         ],
         "hint": "",
@@ -24459,7 +24578,10 @@
         ],
         "hint": "",
         "enSynonyms": [],
-        "example": null
+        "example": {
+          "en": "We had a long talk.",
+          "ru": "У нас был долгий разговор."
+        }
       }
     ],
     "topics": [
@@ -24467,16 +24589,6 @@
       "communication"
     ],
     "examples": [
-      {
-        "en": "We'll talk in the morning.",
-        "ru": "Утром поговорим.",
-        "source": {
-          "enId": "3181395",
-          "enAuthor": "CK",
-          "ruId": "4628407",
-          "ruAuthor": "Wezel"
-        }
-      },
       {
         "en": "Do you want to talk?",
         "ru": "Хотите поговорить?",
@@ -24486,6 +24598,10 @@
           "ruId": "5169337",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "We had a long talk.",
+        "ru": "У нас был долгий разговор."
       }
     ],
     "frequency": 10812,
@@ -24785,14 +24901,8 @@
           "mail"
         ],
         "example": {
-          "en": "Where is the post office?",
-          "ru": "Где почта?",
-          "source": {
-            "enId": "324546",
-            "enAuthor": "CK",
-            "ruId": "3308472",
-            "ruAuthor": "odexed"
-          }
+          "en": "Has the post arrived?",
+          "ru": "Почта уже пришла?"
         },
         "primary": true
       },
@@ -24803,7 +24913,10 @@
         ],
         "hint": "",
         "enSynonyms": [],
-        "example": null
+        "example": {
+          "en": "The sign is on a post.",
+          "ru": "Знак висит на столбе."
+        }
       },
       {
         "pos": "noun",
@@ -24812,7 +24925,10 @@
         ],
         "hint": "",
         "enSynonyms": [],
-        "example": null
+        "example": {
+          "en": "She got a new post at the bank.",
+          "ru": "Она получила новую должность в банке."
+        }
       }
     ],
     "topics": [
@@ -24820,24 +24936,16 @@
     ],
     "examples": [
       {
-        "en": "Where is the post office?",
-        "ru": "Где почта?",
-        "source": {
-          "enId": "324546",
-          "enAuthor": "CK",
-          "ruId": "3308472",
-          "ruAuthor": "odexed"
-        }
+        "en": "Has the post arrived?",
+        "ru": "Почта уже пришла?"
       },
       {
-        "en": "Is that a post office?",
-        "ru": "Это почта?",
-        "source": {
-          "enId": "6356637",
-          "enAuthor": "CK",
-          "ruId": "6447242",
-          "ruAuthor": "marafon"
-        }
+        "en": "The sign is on a post.",
+        "ru": "Знак висит на столбе."
+      },
+      {
+        "en": "She got a new post at the bank.",
+        "ru": "Она получила новую должность в банке."
       }
     ],
     "frequency": 985,
@@ -25477,6 +25585,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "этап",
+          "стадия"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is the last stage.",
+          "ru": "Это последний этап."
+        }
       }
     ],
     "topics": [
@@ -25502,6 +25623,10 @@
           "ruId": "642637",
           "ruAuthor": "Maksimo"
         }
+      },
+      {
+        "en": "This is the last stage.",
+        "ru": "Это последний этап."
       }
     ],
     "frequency": 515,
@@ -25816,32 +25941,35 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "They are short and thin.",
-          "ru": "Они короткие и узкие.",
+          "en": "The short answer is no.",
+          "ru": "Короткий ответ — нет.",
           "source": {
-            "enId": "305383",
+            "enId": "4530058",
             "enAuthor": "CK",
-            "ruId": "3242247",
-            "ruAuthor": "yaroslav"
+            "ruId": "4619963",
+            "ruAuthor": "odexed"
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "невысокий",
+          "низкий"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "My brother is short.",
+          "ru": "Мой брат невысокий."
+        }
       }
     ],
     "topics": [
       "description"
     ],
     "examples": [
-      {
-        "en": "They are short and thin.",
-        "ru": "Они короткие и узкие.",
-        "source": {
-          "enId": "305383",
-          "enAuthor": "CK",
-          "ruId": "3242247",
-          "ruAuthor": "yaroslav"
-        }
-      },
       {
         "en": "The short answer is no.",
         "ru": "Короткий ответ — нет.",
@@ -25851,6 +25979,10 @@
           "ruId": "4619963",
           "ruAuthor": "odexed"
         }
+      },
+      {
+        "en": "My brother is short.",
+        "ru": "Мой брат невысокий."
       }
     ],
     "frequency": 2193,
@@ -25999,6 +26131,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "танец"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I know this dance.",
+          "ru": "Я знаю этот танец."
+        }
       }
     ],
     "topics": [
@@ -26026,6 +26170,10 @@
           "ruId": "5207139",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "I know this dance.",
+        "ru": "Я знаю этот танец."
       }
     ],
     "frequency": 1660,
@@ -26215,19 +26363,15 @@
       {
         "pos": "adverb",
         "ru": [
+          "сегодня вечером",
+          "сегодня ночью",
           "вечером"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "I'll be going out tonight.",
-          "ru": "Я вечером ухожу.",
-          "source": {
-            "enId": "9101389",
-            "enAuthor": "CK",
-            "ruId": "9121726",
-            "ruAuthor": "marafon"
-          }
+          "en": "See you tonight!",
+          "ru": "Увидимся сегодня вечером!"
         },
         "primary": true
       }
@@ -26236,6 +26380,10 @@
       "time"
     ],
     "examples": [
+      {
+        "en": "See you tonight!",
+        "ru": "Увидимся сегодня вечером!"
+      },
       {
         "en": "I'll be going out tonight.",
         "ru": "Я вечером ухожу.",
@@ -26341,6 +26489,30 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "пахнуть"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "These flowers smell nice.",
+          "ru": "Эти цветы приятно пахнут."
+        }
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "нюхать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Dogs like to smell everything.",
+          "ru": "Собаки любят всё нюхать."
+        }
       }
     ],
     "topics": [
@@ -26366,6 +26538,14 @@
           "ruId": "13896907",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "These flowers smell nice.",
+        "ru": "Эти цветы приятно пахнут."
+      },
+      {
+        "en": "Dogs like to smell everything.",
+        "ru": "Собаки любят всё нюхать."
       }
     ],
     "frequency": 1206,
@@ -26565,6 +26745,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "гол"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She scored a goal.",
+          "ru": "Она забила гол."
+        }
       }
     ],
     "topics": [
@@ -26590,6 +26782,10 @@
           "ruId": "12778795",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "She scored a goal.",
+        "ru": "Она забила гол."
       }
     ],
     "frequency": 783,
@@ -28022,6 +28218,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "тарелка"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The dish is empty.",
+          "ru": "Тарелка пустая."
+        }
       }
     ],
     "topics": [
@@ -28048,6 +28256,10 @@
           "ruId": "4774743",
           "ruAuthor": "sharptoothed"
         }
+      },
+      {
+        "en": "The dish is empty.",
+        "ru": "Тарелка пустая."
       }
     ],
     "frequency": 400,
@@ -28659,19 +28871,14 @@
       {
         "pos": "determiner",
         "ru": [
-          "твой"
+          "твой",
+          "ваш"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "It's none of your business.",
-          "ru": "Не твоё дело!",
-          "source": {
-            "enId": "16994",
-            "enAuthor": "CK",
-            "ruId": "665816",
-            "ruAuthor": "shanghainese"
-          }
+          "en": "Is this your coat?",
+          "ru": "Это твой плащ?"
         },
         "primary": true
       }
@@ -28681,14 +28888,8 @@
     ],
     "examples": [
       {
-        "en": "It's none of your business.",
-        "ru": "Не твоё дело!",
-        "source": {
-          "enId": "16994",
-          "enAuthor": "CK",
-          "ruId": "665816",
-          "ruAuthor": "shanghainese"
-        }
+        "en": "Is this your coat?",
+        "ru": "Это твой плащ?"
       },
       {
         "en": "How are your children doing?",
@@ -29105,6 +29306,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "правитель"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The ruler lived in a palace.",
+          "ru": "Правитель жил во дворце."
+        }
       }
     ],
     "topics": [
@@ -29130,6 +29343,10 @@
           "ruId": "5463010",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "The ruler lived in a palace.",
+        "ru": "Правитель жил во дворце."
       }
     ],
     "frequency": 86,
@@ -29582,6 +29799,7 @@
       {
         "pos": "noun",
         "ru": [
+          "кровать",
           "постель"
         ],
         "hint": "",
@@ -30851,6 +31069,7 @@
       {
         "pos": "verb",
         "ru": [
+          "учиться",
           "научиться"
         ],
         "hint": "",
@@ -30866,6 +31085,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "учить",
+          "изучать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I want to learn English.",
+          "ru": "Я хочу учить английский."
+        }
       }
     ],
     "topics": [
@@ -30892,6 +31124,10 @@
           "ruId": "2162773",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "I want to learn English.",
+        "ru": "Я хочу учить английский."
       }
     ],
     "frequency": 5749,
@@ -31254,7 +31490,9 @@
       {
         "pos": "noun",
         "ru": [
-          "фанат"
+          "фанат",
+          "болельщик",
+          "поклонник"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -31269,6 +31507,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "вентилятор"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Please turn on the fan.",
+          "ru": "Включи вентилятор, пожалуйста."
+        }
       }
     ],
     "topics": [
@@ -31295,6 +31545,10 @@
           "ruId": "6369006",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "Please turn on the fan.",
+        "ru": "Включи вентилятор, пожалуйста."
       }
     ],
     "frequency": 552,
@@ -31383,6 +31637,31 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "дело",
+          "судебное дело"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The judge closed the case.",
+          "ru": "Судья закрыл дело."
+        }
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "футляр"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I need a case for my glasses.",
+          "ru": "Мне нужен футляр для очков."
+        }
       }
     ],
     "topics": [
@@ -31408,6 +31687,14 @@
           "ruId": "1528822",
           "ruAuthor": "ABChessel"
         }
+      },
+      {
+        "en": "The judge closed the case.",
+        "ru": "Судья закрыл дело."
+      },
+      {
+        "en": "I need a case for my glasses.",
+        "ru": "Мне нужен футляр для очков."
       }
     ],
     "frequency": 1860,
@@ -32278,6 +32565,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adverb",
+        "ru": [
+          "затем",
+          "потом"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We ate and then went home.",
+          "ru": "Мы поели, а затем пошли домой."
+        }
       }
     ],
     "topics": [
@@ -32303,6 +32603,10 @@
           "ruId": "5587187",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "We ate and then went home.",
+        "ru": "Мы поели, а затем пошли домой."
       }
     ],
     "frequency": 5822,
@@ -32609,21 +32913,28 @@
       {
         "pos": "adverb",
         "ru": [
+          "мало",
           "немного"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Would you like a little?",
-          "ru": "Хочешь немного?",
-          "source": {
-            "enId": "4988356",
-            "enAuthor": "dimitris",
-            "ruId": "4405470",
-            "ruAuthor": "odexed"
-          }
+          "en": "She slept very little.",
+          "ru": "Она очень мало спала."
         },
         "primary": true
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "маленький"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We live in a little house.",
+          "ru": "Мы живём в маленьком доме."
+        }
       }
     ],
     "topics": [
@@ -32631,24 +32942,12 @@
     ],
     "examples": [
       {
-        "en": "Would you like a little?",
-        "ru": "Хочешь немного?",
-        "source": {
-          "enId": "4988356",
-          "enAuthor": "dimitris",
-          "ruId": "4405470",
-          "ruAuthor": "odexed"
-        }
+        "en": "She slept very little.",
+        "ru": "Она очень мало спала."
       },
       {
-        "en": "I helped a little bit.",
-        "ru": "Я немного помог.",
-        "source": {
-          "enId": "12258045",
-          "enAuthor": "CK",
-          "ruId": "12258047",
-          "ruAuthor": "marafon"
-        }
+        "en": "We live in a little house.",
+        "ru": "Мы живём в маленьком доме."
       }
     ],
     "frequency": 10822,
@@ -32786,6 +33085,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "тонкий"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This paper is thin.",
+          "ru": "Эта бумага тонкая."
+        }
       }
     ],
     "topics": [
@@ -32811,6 +33122,10 @@
           "ruId": "10142190",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "This paper is thin.",
+        "ru": "Эта бумага тонкая."
       }
     ],
     "frequency": 548,
@@ -33177,7 +33492,9 @@
         "pos": "verb",
         "ru": [
           "встретиться",
-          "встречаться"
+          "встречаться",
+          "встретить",
+          "встречать"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -33192,6 +33509,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "познакомиться",
+          "знакомиться"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Nice to meet you.",
+          "ru": "Приятно познакомиться."
+        }
       }
     ],
     "topics": [
@@ -33218,6 +33548,10 @@
           "ruId": "3040778",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "Nice to meet you.",
+        "ru": "Приятно познакомиться."
       }
     ],
     "frequency": 4353,
@@ -33918,19 +34252,17 @@
       {
         "pos": "verb",
         "ru": [
+          "взять взаймы",
+          "брать взаймы",
+          "взять в долг",
+          "брать в долг",
           "одолжить"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "May I borrow a pen?",
-          "ru": "Можно одолжить ручку?",
-          "source": {
-            "enId": "2765259",
-            "enAuthor": "CK",
-            "ruId": "3136598",
-            "ruAuthor": "marafon"
-          }
+          "en": "Can I borrow some money from you?",
+          "ru": "Можно мне взять у тебя взаймы немного денег?"
         },
         "primary": true
       }
@@ -33939,6 +34271,10 @@
       "actions"
     ],
     "examples": [
+      {
+        "en": "Can I borrow some money from you?",
+        "ru": "Можно мне взять у тебя взаймы немного денег?"
+      },
       {
         "en": "May I borrow a pen?",
         "ru": "Можно одолжить ручку?",
@@ -33964,7 +34300,8 @@
     "transcriptionUS": "ˈbɑˌɹoʊ",
     "ruForms": [
       "одолжу"
-    ]
+    ],
+    "note": "Borrow — взять у кого-то на время. Lend — дать кому-то на время."
   },
   {
     "id": "choose_v",
@@ -34151,6 +34488,7 @@
       {
         "pos": "noun",
         "ru": [
+          "кинотеатр",
           "кино"
         ],
         "hint": "",
@@ -34341,6 +34679,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "курить"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you smoke?",
+          "ru": "Вы курите?"
+        }
       }
     ],
     "topics": [
@@ -34366,6 +34716,10 @@
           "ruId": "12641290",
           "ruAuthor": "Wezel"
         }
+      },
+      {
+        "en": "Do you smoke?",
+        "ru": "Вы курите?"
       }
     ],
     "frequency": 1178,
@@ -34454,6 +34808,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "пропустить",
+          "пропускать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I never miss a lesson.",
+          "ru": "Я никогда не пропускаю уроки."
+        }
       }
     ],
     "topics": [
@@ -34479,6 +34846,10 @@
           "ruId": "12462734",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "I never miss a lesson.",
+        "ru": "Я никогда не пропускаю уроки."
       }
     ],
     "frequency": 2024,
@@ -35994,7 +36365,8 @@
       {
         "pos": "pronoun",
         "ru": [
-          "какой"
+          "какой",
+          "который"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -36234,6 +36606,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "делать покупки"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I shop online.",
+          "ru": "Я делаю покупки в интернете."
+        }
       }
     ],
     "topics": [
@@ -36260,6 +36644,10 @@
           "ruId": "7027287",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "I shop online.",
+        "ru": "Я делаю покупки в интернете."
       }
     ],
     "frequency": 1320,
@@ -36800,6 +37188,7 @@
       {
         "pos": "verb",
         "ru": [
+          "приветствовать",
           "поприветствовать"
         ],
         "hint": "",
@@ -37727,7 +38116,8 @@
       {
         "pos": "noun",
         "ru": [
-          "карточка"
+          "карточка",
+          "карта"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -37759,14 +38149,8 @@
         }
       },
       {
-        "en": "This is my business card.",
-        "ru": "Это моя визитная карточка.",
-        "source": {
-          "enId": "2086218",
-          "enAuthor": "freddy1",
-          "ruId": "3895804",
-          "ruAuthor": "odexed"
-        }
+        "en": "Here is my card.",
+        "ru": "Вот моя карточка."
       }
     ],
     "frequency": 1003,
@@ -37855,6 +38239,30 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "красить"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We need to paint the wall.",
+          "ru": "Нам нужно покрасить стену."
+        }
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "рисовать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I like to paint flowers.",
+          "ru": "Я люблю рисовать цветы."
+        }
       }
     ],
     "topics": [
@@ -37880,6 +38288,14 @@
           "ruId": "1878142",
           "ruAuthor": "Balamax"
         }
+      },
+      {
+        "en": "We need to paint the wall.",
+        "ru": "Нам нужно покрасить стену."
+      },
+      {
+        "en": "I like to paint flowers.",
+        "ru": "Я люблю рисовать цветы."
       }
     ],
     "frequency": 779,
@@ -39198,6 +39614,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "распродажа"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "The sale starts tomorrow.",
+          "ru": "Распродажа начинается завтра."
+        }
       }
     ],
     "topics": [
@@ -39223,6 +39651,10 @@
           "ruId": "6875441",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "The sale starts tomorrow.",
+        "ru": "Распродажа начинается завтра."
       }
     ],
     "frequency": 463,
@@ -39295,20 +39727,14 @@
       {
         "pos": "verb",
         "ru": [
-          "сесть",
-          "сидеть"
+          "сидеть",
+          "сесть"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Let's go and sit down.",
-          "ru": "Пошли сядем.",
-          "source": {
-            "enId": "3825085",
-            "enAuthor": "CK",
-            "ruId": "6856907",
-            "ruAuthor": "marafon"
-          }
+          "en": "May I sit here?",
+          "ru": "Можно мне здесь сесть?"
         },
         "primary": true
       }
@@ -39319,24 +39745,8 @@
     ],
     "examples": [
       {
-        "en": "Let's go and sit down.",
-        "ru": "Пошли сядем.",
-        "source": {
-          "enId": "3825085",
-          "enAuthor": "CK",
-          "ruId": "6856907",
-          "ruAuthor": "marafon"
-        }
-      },
-      {
-        "en": "There's nowhere to sit down.",
-        "ru": "Сесть негде.",
-        "source": {
-          "enId": "6531274",
-          "enAuthor": "CK",
-          "ruId": "10681001",
-          "ruAuthor": "marafon"
-        }
+        "en": "May I sit here?",
+        "ru": "Можно мне здесь сесть?"
       }
     ],
     "frequency": 2418,
@@ -39370,6 +39780,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "preposition",
+        "ru": [
+          "до",
+          "перед"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Wash your hands before dinner.",
+          "ru": "Вымой руки перед ужином."
+        }
       }
     ],
     "topics": [
@@ -39395,6 +39818,10 @@
           "ruId": "7923956",
           "ruAuthor": "odexed"
         }
+      },
+      {
+        "en": "Wash your hands before dinner.",
+        "ru": "Вымой руки перед ужином."
       }
     ],
     "frequency": 13334,
@@ -39738,6 +40165,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "толстый"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This book is very thick.",
+          "ru": "Эта книга очень толстая."
+        }
       }
     ],
     "topics": [
@@ -39763,6 +40202,10 @@
           "ruId": "4958182",
           "ruAuthor": "Wezel"
         }
+      },
+      {
+        "en": "This book is very thick.",
+        "ru": "Эта книга очень толстая."
       }
     ],
     "frequency": 540,
@@ -39777,7 +40220,8 @@
       {
         "pos": "verb",
         "ru": [
-          "нести"
+          "нести",
+          "носить"
         ],
         "hint": "",
         "enSynonyms": [],
@@ -40333,16 +40777,35 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "What is your email address?",
-          "ru": "Какой у вас адрес электронной почты?",
-          "source": {
-            "enId": "10620722",
-            "enAuthor": "belvis",
-            "ruId": "13224722",
-            "ruAuthor": "atitarev"
-          }
+          "en": "I use email every day.",
+          "ru": "Я каждый день пользуюсь электронной почтой."
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "электронное письмо",
+          "письмо"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I got an email.",
+          "ru": "Мне пришло электронное письмо."
+        }
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "послать имейл"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Can you email me?",
+          "ru": "Можешь послать мне имейл?"
+        }
       }
     ],
     "topics": [
@@ -40351,30 +40814,22 @@
     ],
     "examples": [
       {
-        "en": "Can you email me that?",
-        "ru": "Можешь мне это на почту прислать?",
-        "source": {
-          "enId": "13843219",
-          "enAuthor": "rul",
-          "ruId": "13839383",
-          "ruAuthor": "marafon"
-        }
+        "en": "I use email every day.",
+        "ru": "Я каждый день пользуюсь электронной почтой."
       },
       {
-        "en": "What is your email address?",
-        "ru": "Какой у вас адрес электронной почты?",
-        "source": {
-          "enId": "10620722",
-          "enAuthor": "belvis",
-          "ruId": "13224722",
-          "ruAuthor": "atitarev"
-        }
+        "en": "I got an email.",
+        "ru": "Мне пришло электронное письмо."
+      },
+      {
+        "en": "Can you email me?",
+        "ru": "Можешь послать мне имейл?"
       }
     ],
     "frequency": 625,
     "transcriptionUS": "iˈmeɪl",
     "ruForms": [
-      "электронной почты"
+      "электронной почтой"
     ]
   },
   {
@@ -40514,21 +40969,28 @@
       {
         "pos": "adverb",
         "ru": [
-          "сколько"
+          "гораздо",
+          "намного"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "How much do you want?",
-          "ru": "Вам сколько?",
-          "source": {
-            "enId": "1885880",
-            "enAuthor": "CK",
-            "ruId": "7142625",
-            "ruAuthor": "marafon"
-          }
+          "en": "I feel much better.",
+          "ru": "Я чувствую себя гораздо лучше."
         },
         "primary": true
+      },
+      {
+        "pos": "determiner",
+        "ru": [
+          "много"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We don’t have much time.",
+          "ru": "У нас не так много времени."
+        }
       }
     ],
     "topics": [
@@ -40536,28 +40998,17 @@
     ],
     "examples": [
       {
-        "en": "How much do you want?",
-        "ru": "Вам сколько?",
-        "source": {
-          "enId": "1885880",
-          "enAuthor": "CK",
-          "ruId": "7142625",
-          "ruAuthor": "marafon"
-        }
+        "en": "I feel much better.",
+        "ru": "Я чувствую себя гораздо лучше."
       },
       {
-        "en": "How much did it cost?",
-        "ru": "Сколько стоило?",
-        "source": {
-          "enId": "2912566",
-          "enAuthor": "CK",
-          "ruId": "5989129",
-          "ruAuthor": "astru"
-        }
+        "en": "We don’t have much time.",
+        "ru": "У нас не так много времени."
       }
     ],
     "frequency": 20337,
-    "transcriptionUS": "mətʃ"
+    "transcriptionUS": "mətʃ",
+    "note": "Вопрос How much? означает «Сколько?»."
   },
   {
     "id": "mail_n",
@@ -41601,16 +42052,22 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Many people have been complaining.",
-          "ru": "Многие жалуются.",
-          "source": {
-            "enId": "6252805",
-            "enAuthor": "CK",
-            "ruId": "10998732",
-            "ruAuthor": "marafon"
-          }
+          "en": "Many agreed with me.",
+          "ru": "Многие со мной согласились."
         },
         "primary": true
+      },
+      {
+        "pos": "determiner",
+        "ru": [
+          "много"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "She has many books.",
+          "ru": "У неё много книг."
+        }
       }
     ],
     "topics": [
@@ -41618,24 +42075,12 @@
     ],
     "examples": [
       {
-        "en": "Many people have been complaining.",
-        "ru": "Многие жалуются.",
-        "source": {
-          "enId": "6252805",
-          "enAuthor": "CK",
-          "ruId": "10998732",
-          "ruAuthor": "marafon"
-        }
+        "en": "Many agreed with me.",
+        "ru": "Многие со мной согласились."
       },
       {
-        "en": "Many people act like that.",
-        "ru": "Так многие делают.",
-        "source": {
-          "enId": "3986996",
-          "enAuthor": "patgfisher",
-          "ruId": "5118145",
-          "ruAuthor": "marafon"
-        }
+        "en": "She has many books.",
+        "ru": "У неё много книг."
       }
     ],
     "frequency": 16560,
@@ -42255,16 +42700,22 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Did you study by yourself?",
-          "ru": "Ты учился сам?",
-          "source": {
-            "enId": "264538",
-            "enAuthor": "CK",
-            "ruId": "14133185",
-            "ruAuthor": "marafon"
-          }
+          "en": "You said it yourself.",
+          "ru": "Ты сам это сказал."
         },
         "primary": true
+      },
+      {
+        "pos": "pronoun",
+        "ru": [
+          "себя"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Do you see yourself in the mirror?",
+          "ru": "Ты видишь себя в зеркале?"
+        }
       }
     ],
     "topics": [
@@ -42272,24 +42723,12 @@
     ],
     "examples": [
       {
-        "en": "Did you study by yourself?",
-        "ru": "Ты учился сам?",
-        "source": {
-          "enId": "264538",
-          "enAuthor": "CK",
-          "ruId": "14133185",
-          "ruAuthor": "marafon"
-        }
+        "en": "You said it yourself.",
+        "ru": "Ты сам это сказал."
       },
       {
-        "en": "Do your homework by yourself.",
-        "ru": "Делай уроки сам.",
-        "source": {
-          "enId": "1458904",
-          "enAuthor": "CK",
-          "ruId": "1679897",
-          "ruAuthor": "marafon"
-        }
+        "en": "Do you see yourself in the mirror?",
+        "ru": "Ты видишь себя в зеркале?"
       }
     ],
     "frequency": 4512,
@@ -43982,6 +44421,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "представить",
+          "познакомить"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Let me introduce my sister.",
+          "ru": "Позвольте представить мою сестру."
+        }
       }
     ],
     "topics": [
@@ -44007,6 +44459,10 @@
           "ruId": "2335170",
           "ruAuthor": "sascha"
         }
+      },
+      {
+        "en": "Let me introduce my sister.",
+        "ru": "Позвольте представить мою сестру."
       }
     ],
     "frequency": 418,
@@ -44113,6 +44569,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "трубка"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Air flows through this tube.",
+          "ru": "Через эту трубку проходит воздух."
+        }
       }
     ],
     "topics": [
@@ -44130,14 +44598,12 @@
         }
       },
       {
-        "en": "I want a large tube of toothpaste.",
-        "ru": "Мне нужен большой тюбик зубной путы.",
-        "source": {
-          "enId": "3071720",
-          "enAuthor": "sharptoothed",
-          "ruId": "3071721",
-          "ruAuthor": "sharptoothed"
-        }
+        "en": "The tube of toothpaste is empty.",
+        "ru": "Тюбик зубной пасты пуст."
+      },
+      {
+        "en": "Air flows through this tube.",
+        "ru": "Через эту трубку проходит воздух."
       }
     ],
     "frequency": 127,
@@ -45200,6 +45666,18 @@
           "ru": "Я умею плавать."
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "консервная банка"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This can is empty.",
+          "ru": "Эта консервная банка пустая."
+        }
       }
     ],
     "level": "A1",
@@ -45216,6 +45694,10 @@
       {
         "en": "Can you help me?",
         "ru": "Ты можешь мне помочь?"
+      },
+      {
+        "en": "This can is empty.",
+        "ru": "Эта консервная банка пустая."
       }
     ],
     "transcriptionUS": "kæn",

@@ -1646,6 +1646,10 @@ class AnswerReview extends StatelessWidget {
             'en': word.en,
             'ru': word.ru,
             'fromEnglish': result.prompt.fromEnglish,
+            if (word.hasArticle) ...{
+              'pos': result.prompt.sense.pos,
+              'targetRu': result.prompt.sense.ru,
+            },
           }),
         ),
         if (!word.hasArticle && word.examples.isNotEmpty) ...[

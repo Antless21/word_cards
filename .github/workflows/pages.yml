@@ -42,7 +42,7 @@ jobs:
           python3 tool/validate_words.py
           python3 tool/validate_translations.py
           python3 tool/validate_course.py
-          python3 -m unittest tool.test_validate_course tool.test_translations
+          python3 -m unittest tool.test_validate_course tool.test_translations tool.test_example_audit
 
       - name: Build and verify the Pages site
         env:

@@ -1670,18 +1670,20 @@
       {
         "pos": "verb",
         "ru": [
+          "позволить себе",
+          "позволять себе",
           "позволить"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Can we afford all this?",
-          "ru": "Мы можем себе всё это позволить?",
+          "en": "I couldn't afford a lawyer.",
+          "ru": "Я не мог позволить себе адвоката.",
           "source": {
-            "enId": "3328464",
+            "enId": "4529882",
             "enAuthor": "CK",
-            "ruId": "3519116",
-            "ruAuthor": "alik_farber"
+            "ruId": "4892680",
+            "ruAuthor": "Balamax"
           }
         },
         "primary": true
@@ -1692,16 +1694,6 @@
     ],
     "examples": [
       {
-        "en": "Can we afford all this?",
-        "ru": "Мы можем себе всё это позволить?",
-        "source": {
-          "enId": "3328464",
-          "enAuthor": "CK",
-          "ruId": "3519116",
-          "ruAuthor": "alik_farber"
-        }
-      },
-      {
         "en": "I couldn't afford a lawyer.",
         "ru": "Я не мог позволить себе адвоката.",
         "source": {
@@ -1709,6 +1701,16 @@
           "enAuthor": "CK",
           "ruId": "4892680",
           "ruAuthor": "Balamax"
+        }
+      },
+      {
+        "en": "Can we afford all this?",
+        "ru": "Мы можем себе всё это позволить?",
+        "source": {
+          "enId": "3328464",
+          "enAuthor": "CK",
+          "ruId": "3519116",
+          "ruAuthor": "alik_farber"
         }
       }
     ],
@@ -3587,19 +3589,14 @@
       {
         "pos": "verb",
         "ru": [
-          "избавиться"
+          "избавить",
+          "избавлять"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Get rid of the evidence.",
-          "ru": "Избавься от улик.",
-          "source": {
-            "enId": "8619397",
-            "enAuthor": "Amastan",
-            "ruId": "8619407",
-            "ruAuthor": "Ooneykcall"
-          }
+          "en": "This will rid the garden of weeds.",
+          "ru": "Это избавит сад от сорняков."
         },
         "primary": true
       }
@@ -3609,32 +3606,17 @@
     ],
     "examples": [
       {
-        "en": "Get rid of the evidence.",
-        "ru": "Избавься от улик.",
-        "source": {
-          "enId": "8619397",
-          "enAuthor": "Amastan",
-          "ruId": "8619407",
-          "ruAuthor": "Ooneykcall"
-        }
+        "en": "This will rid the garden of weeds.",
+        "ru": "Это избавит сад от сорняков."
       },
       {
-        "en": "I got rid of them.",
-        "ru": "Я от них избавился.",
-        "source": {
-          "enId": "10617280",
-          "enAuthor": "CM",
-          "ruId": "10617273",
-          "ruAuthor": "marafon"
-        }
+        "en": "How can we rid the house of mice?",
+        "ru": "Как нам избавить дом от мышей?"
       }
     ],
     "frequency": 739,
     "transcriptionUS": "ɹɪd",
-    "ruForms": [
-      "избавился",
-      "избавься"
-    ]
+    "note": "В сочетании get rid of — избавиться от чего-либо."
   },
   {
     "id": "compliment_n",
@@ -9629,6 +9611,33 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "запись"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We keep a record of each visit.",
+          "ru": "Мы ведём запись каждого посещения."
+        }
+      },
+      {
+        "pos": "verb",
+        "ru": [
+          "записать",
+          "записывать"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Can I record your voice?",
+          "ru": "Можно мне записать твой голос?"
+        },
+        "transcription": "ɹɪˈkɔːd",
+        "transcriptionUS": "ɹɪˈkɔɹd"
       }
     ],
     "topics": [
@@ -9654,6 +9663,14 @@
           "ruId": "3927859",
           "ruAuthor": "odexed"
         }
+      },
+      {
+        "en": "We keep a record of each visit.",
+        "ru": "Мы ведём запись каждого посещения."
+      },
+      {
+        "en": "Can I record your voice?",
+        "ru": "Можно мне записать твой голос?"
       }
     ],
     "frequency": 695,
@@ -10915,19 +10932,13 @@
       {
         "pos": "noun",
         "ru": [
-          "грабитель"
+          "взломщик"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "The police arrested the burglar.",
-          "ru": "Полиция арестовала грабителя.",
-          "source": {
-            "enId": "238266",
-            "enAuthor": "CK",
-            "ruId": "1416099",
-            "ruAuthor": "Balamax"
-          }
+          "en": "The burglar broke a window.",
+          "ru": "Взломщик разбил окно."
         },
         "primary": true
       }
@@ -10937,31 +10948,16 @@
     ],
     "examples": [
       {
-        "en": "The police arrested the burglar.",
-        "ru": "Полиция арестовала грабителя.",
-        "source": {
-          "enId": "238266",
-          "enAuthor": "CK",
-          "ruId": "1416099",
-          "ruAuthor": "Balamax"
-        }
+        "en": "The burglar broke a window.",
+        "ru": "Взломщик разбил окно."
       },
       {
-        "en": "The policemen arrested the burglar.",
-        "ru": "Полицейские арестовали грабителя.",
-        "source": {
-          "enId": "400570",
-          "enAuthor": "CK",
-          "ruId": "4621847",
-          "ruAuthor": "odexed"
-        }
+        "en": "A burglar entered the house.",
+        "ru": "В дом проник взломщик."
       }
     ],
     "frequency": 106,
-    "transcriptionUS": "ˈbɝɡlɝ",
-    "ruForms": [
-      "грабителя"
-    ]
+    "transcriptionUS": "ˈbɝɡlɝ"
   },
   {
     "id": "definition_n",
@@ -11893,32 +11889,35 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "We didn't have a fight.",
-          "ru": "Мы не дрались.",
+          "en": "I know how to fight.",
+          "ru": "Я умею драться.",
           "source": {
-            "enId": "2281749",
+            "enId": "6274052",
             "enAuthor": "CK",
-            "ruId": "2589036",
-            "ruAuthor": "Balamax"
+            "ruId": "7078959",
+            "ruAuthor": "marafon"
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "драка",
+          "бой"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "A fight broke out outside.",
+          "ru": "На улице началась драка."
+        }
       }
     ],
     "topics": [
       "actions"
     ],
     "examples": [
-      {
-        "en": "We didn't have a fight.",
-        "ru": "Мы не дрались.",
-        "source": {
-          "enId": "2281749",
-          "enAuthor": "CK",
-          "ruId": "2589036",
-          "ruAuthor": "Balamax"
-        }
-      },
       {
         "en": "I know how to fight.",
         "ru": "Я умею драться.",
@@ -11928,6 +11927,10 @@
           "ruId": "7078959",
           "ruAuthor": "marafon"
         }
+      },
+      {
+        "en": "A fight broke out outside.",
+        "ru": "На улице началась драка."
       }
     ],
     "frequency": 2084,
@@ -12853,14 +12856,8 @@
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Let's maintain the status quo.",
-          "ru": "Давайте сохраним статус-кво.",
-          "source": {
-            "enId": "13247805",
-            "enAuthor": "Lumi",
-            "ruId": "13249323",
-            "ruAuthor": "Wezel"
-          }
+          "en": "Check the status of your order.",
+          "ru": "Проверь статус своего заказа."
         },
         "primary": true
       }
@@ -12870,24 +12867,12 @@
     ],
     "examples": [
       {
-        "en": "Let's maintain the status quo.",
-        "ru": "Давайте сохраним статус-кво.",
-        "source": {
-          "enId": "13247805",
-          "enAuthor": "Lumi",
-          "ruId": "13249323",
-          "ruAuthor": "Wezel"
-        }
+        "en": "Check the status of your order.",
+        "ru": "Проверь статус своего заказа."
       },
       {
-        "en": "It's the status quo.",
-        "ru": "Это статус-кво.",
-        "source": {
-          "enId": "12203399",
-          "enAuthor": "Miktsoanit",
-          "ruId": "14076477",
-          "ruAuthor": "marafon"
-        }
+        "en": "The team has official status.",
+        "ru": "У команды есть официальный статус."
       }
     ],
     "frequency": 200,
@@ -13980,27 +13965,51 @@
       {
         "pos": "noun",
         "ru": [
+          "отношения"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "We have a good relationship.",
+          "ru": "У нас хорошие отношения.",
+          "source": {
+            "enId": "5090714",
+            "enAuthor": "CK",
+            "ruId": "5112692",
+            "ruAuthor": "odexed"
+          }
+        },
+        "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "связь",
+          "взаимосвязь",
           "отношение"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Their relationship is falling apart.",
-          "ru": "Их отношения портятся.",
-          "source": {
-            "enId": "7194633",
-            "enAuthor": "AlanF_US",
-            "ruId": "4967741",
-            "ruAuthor": "odexed"
-          }
-        },
-        "primary": true
+          "en": "Is there a relationship between sleep and memory?",
+          "ru": "Есть ли связь между сном и памятью?"
+        }
       }
     ],
     "topics": [
       "ideas"
     ],
     "examples": [
+      {
+        "en": "We have a good relationship.",
+        "ru": "У нас хорошие отношения.",
+        "source": {
+          "enId": "5090714",
+          "enAuthor": "CK",
+          "ruId": "5112692",
+          "ruAuthor": "odexed"
+        }
+      },
       {
         "en": "Their relationship is falling apart.",
         "ru": "Их отношения портятся.",
@@ -14012,21 +14021,12 @@
         }
       },
       {
-        "en": "We have a good relationship.",
-        "ru": "У нас хорошие отношения.",
-        "source": {
-          "enId": "5090714",
-          "enAuthor": "CK",
-          "ruId": "5112692",
-          "ruAuthor": "odexed"
-        }
+        "en": "Is there a relationship between sleep and memory?",
+        "ru": "Есть ли связь между сном и памятью?"
       }
     ],
     "frequency": 1407,
-    "transcriptionUS": "ɹiˈleɪʃənˌʃɪp",
-    "ruForms": [
-      "отношения"
-    ]
+    "transcriptionUS": "ɹiˈleɪʃənˌʃɪp"
   },
   {
     "id": "northern_adj",
@@ -15124,6 +15124,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "ноготь"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "I broke a nail.",
+          "ru": "Я сломала ноготь."
+        }
       }
     ],
     "topics": [
@@ -15149,6 +15161,10 @@
           "ruId": "1191670",
           "ruAuthor": "Keiden"
         }
+      },
+      {
+        "en": "I broke a nail.",
+        "ru": "Я сломала ноготь."
       }
     ],
     "frequency": 239,
@@ -15742,6 +15758,18 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "noun",
+        "ru": [
+          "безопасность"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "Your security is important to us.",
+          "ru": "Ваша безопасность важна для нас."
+        }
       }
     ],
     "topics": [
@@ -15767,6 +15795,10 @@
           "ruId": "407500",
           "ruAuthor": "Hellerick"
         }
+      },
+      {
+        "en": "Your security is important to us.",
+        "ru": "Ваша безопасность важна для нас."
       }
     ],
     "frequency": 804,
@@ -16368,6 +16400,19 @@
           }
         },
         "primary": true
+      },
+      {
+        "pos": "adjective",
+        "ru": [
+          "общий",
+          "всеобщий"
+        ],
+        "hint": "",
+        "enSynonyms": [],
+        "example": {
+          "en": "This is a general rule.",
+          "ru": "Это общее правило."
+        }
       }
     ],
     "topics": [
@@ -16393,6 +16438,10 @@
           "ruId": "3673806",
           "ruAuthor": "sharptoothed"
         }
+      },
+      {
+        "en": "This is a general rule.",
+        "ru": "Это общее правило."
       }
     ],
     "frequency": 650,
@@ -16525,18 +16574,18 @@
       {
         "pos": "noun",
         "ru": [
-          "хозяйство"
+          "сельское хозяйство"
         ],
         "hint": "",
         "enSynonyms": [],
         "example": {
-          "en": "Many countries depend on agriculture.",
-          "ru": "Многие страны зависят от сельского хозяйства.",
+          "en": "He is studying agriculture.",
+          "ru": "Он изучает сельское хозяйство.",
           "source": {
-            "enId": "680129",
-            "enAuthor": "Source_VOA",
-            "ruId": "4563757",
-            "ruAuthor": "Selena777"
+            "enId": "302373",
+            "enAuthor": "CK",
+            "ruId": "3471829",
+            "ruAuthor": "marafon"
           }
         },
         "primary": true
@@ -16547,16 +16596,6 @@
     ],
     "examples": [
       {
-        "en": "Many countries depend on agriculture.",
-        "ru": "Многие страны зависят от сельского хозяйства.",
-        "source": {
-          "enId": "680129",
-          "enAuthor": "Source_VOA",
-          "ruId": "4563757",
-          "ruAuthor": "Selena777"
-        }
-      },
-      {
         "en": "He is studying agriculture.",
         "ru": "Он изучает сельское хозяйство.",
         "source": {
@@ -16564,6 +16603,16 @@
           "enAuthor": "CK",
           "ruId": "3471829",
           "ruAuthor": "marafon"
+        }
+      },
+      {
+        "en": "Many countries depend on agriculture.",
+        "ru": "Многие страны зависят от сельского хозяйства.",
+        "source": {
+          "enId": "680129",
+          "enAuthor": "Source_VOA",
+          "ruId": "4563757",
+          "ruAuthor": "Selena777"
         }
       }
     ],
@@ -16573,7 +16622,7 @@
     ],
     "transcriptionUS": "ˈæɡɹɪˌkəltʃɝ",
     "ruForms": [
-      "хозяйства"
+      "сельского хозяйства"
     ]
   },
   {

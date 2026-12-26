@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import 'theme.dart';
 
+const _tileDepth = 10.0;
+
 enum TileState { completed, current, locked }
 
 /// Tests are an independent shape variant: a test can also be locked or completed.
@@ -60,7 +62,7 @@ class _TileState extends State<IsometricTile> {
         },
         child: SizedBox(
           width: width,
-          height: h + 10,
+          height: h + _tileDepth,
           child: TweenAnimationBuilder<double>(
             tween: Tween(end: down && motion ? 1 : 0),
             duration: Motion.time(context, Motion.fast),
@@ -75,8 +77,8 @@ class _TileState extends State<IsometricTile> {
                 final locked = widget.state == TileState.locked || reveal < .48;
                 final done = widget.state == TileState.completed;
                 final bounce = done ? math.sin(math.pi * (t / .32).clamp(0, 1)) * 12 : 0.0;
-                final depth = 10 - press * 7 - (1 - reveal) * 7;
-                final dy = 10 - depth - bounce;
+                final depth = _tileDepth - press * 7 - (1 - reveal) * 7;
+                final dy = _tileDepth - depth - bounce;
                 final foreground = locked
                     ? p.onDisabled
                     : current
@@ -251,7 +253,7 @@ class _BeaconState extends State<_Beacon> with SingleTickerProviderStateMixin {
                   ),
                 ),
                 Positioned(
-                  bottom: widget.width * .56 + 9 + wave * 4 - widget.offset,
+                  bottom: widget.width * .56 + _tileDepth + Spacing.sm + wave * 4 - widget.offset,
                   child: label!,
                 ),
               ],

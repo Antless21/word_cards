@@ -124,6 +124,33 @@ void main() {
     expect((await GameStore().records()).score, 10);
   });
 
+  testWidgets('Найди пары скрывает все карты с первого кадра до первого касания', (t) async {
+    await t.pumpWidget(
+      MaterialApp(
+        theme: AppTheme.dark,
+        home: MemoryGame(store: GameStore(), words: Future.value(const GameWords([], basics))),
+      ),
+    );
+    // Pump only to the first frame with the board. An animation must not hide a leak.
+    if (find.byKey(const ValueKey('memory-0')).evaluate().isEmpty) await t.pump();
+    for (final elapsed in [Duration.zero, Motion.normal, const Duration(seconds: 2)]) {
+      if (elapsed != Duration.zero) await t.pump(elapsed);
+      expect(find.byIcon(Icons.auto_awesome_rounded), findsNWidgets(12));
+      expect(find.text('00:00'), findsOneWidget);
+      expect(find.text('Открой первую карту, чтобы запустить таймер.'), findsOneWidget);
+      for (final w in basics) {
+        expect(find.text(w.en.first), findsNothing);
+        expect(find.text(w.ru.first), findsNothing);
+      }
+    }
+    await t.tap(find.byKey(const ValueKey('memory-0')));
+    await t.pump();
+    await t.pump(Motion.normal);
+    expect(find.byIcon(Icons.auto_awesome_rounded), findsNWidgets(11));
+    expect(find.text('Найди английское слово и его перевод.'), findsOneWidget);
+    await t.pumpWidget(const SizedBox());
+  });
+
   testWidgets('Сетка 4 на 3 скрывает слова, считает ходы и записывает оба рекорда', (t) async {
     await show(
       t,

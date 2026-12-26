@@ -598,5 +598,99 @@
       "en": "See you tomorrow at work.",
       "ru": "До завтра, увидимся на работе."
     }
+  },
+  {
+    "en": "pen pal",
+    "ru": "друг по переписке",
+    "level": "A2",
+    "topic": "Общение",
+    "example": {
+      "en": "He's her pen pal.",
+      "ru": "Он её друг по переписке.",
+      "source": {
+        "enId": "8401100",
+        "enAuthor": "Amastan",
+        "ruId": "8694692",
+        "ruAuthor": "marafon"
+      }
+    }
+  },
+  {
+    "en": "post office",
+    "ru": "почтовое отделение",
+    "level": "A1",
+    "topic": "Путешествия",
+    "example": {
+      "en": "The post office is closed.",
+      "ru": "Почтовое отделение закрыто."
+    }
+  },
+  {
+    "en": "how much",
+    "ru": "сколько",
+    "level": "A1",
+    "topic": "Покупки и кафе",
+    "example": {
+      "en": "How much did it cost?",
+      "ru": "Сколько стоило?",
+      "source": {
+        "enId": "2912566",
+        "enAuthor": "CK",
+        "ruId": "5989129",
+        "ruAuthor": "astru"
+      }
+    }
+  },
+  {
+    "en": "at the latest",
+    "ru": "не позднее чем",
+    "level": "B1",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Call me by seven at the latest.",
+      "ru": "Позвони мне не позднее чем в семь."
+    }
+  },
+  {
+    "en": "science fiction",
+    "ru": "научная фантастика",
+    "level": "B1",
+    "topic": "Учёба",
+    "example": {
+      "en": "He really likes science fiction.",
+      "ru": "Он действительно любит научную фантастику.",
+      "source": {
+        "enId": "2765312",
+        "enAuthor": "CK",
+        "ruId": "3836842",
+        "ruAuthor": "odexed"
+      }
+    }
+  },
+  {
+    "en": "get rid of",
+    "ru": "избавиться",
+    "level": "B1",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "I want to get rid of this box.",
+      "ru": "Я хочу избавиться от этой коробки."
+    }
+  },
+  {
+    "en": "status quo",
+    "ru": "статус-кво",
+    "level": "B1",
+    "topic": "Устойчивые выражения",
+    "example": {
+      "en": "Let's maintain the status quo.",
+      "ru": "Давайте сохраним статус-кво.",
+      "source": {
+        "enId": "13247805",
+        "enAuthor": "Lumi",
+        "ruId": "13249323",
+        "ruAuthor": "Wezel"
+      }
+    }
   }
 ]
