@@ -23,6 +23,7 @@ import 'dialogue_screen.dart';
 import 'settings_service.dart';
 import 'tts_service.dart';
 import 'dictionary.dart';
+import 'lookup.dart';
 import 'games.dart';
 import 'learning_progress.dart';
 import 'repository.dart';
@@ -47,6 +48,7 @@ part 'about_screen.dart';
 part 'backup_actions.dart';
 part 'round_setup.dart';
 part 'word_face.dart';
+part 'lookup_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -63,9 +65,7 @@ class WordCardsApp extends StatelessWidget {
   Widget build(BuildContext context) => ListenableBuilder(
     listenable: settings,
     builder: (context, _) => MaterialApp(
-      title: kIsWeb
-          ? 'Словотрек — английские слова по карточкам онлайн'
-          : 'Английские карточки',
+      title: kIsWeb ? 'Словотрек — английские слова по карточкам онлайн' : 'Английские карточки',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
@@ -122,6 +122,7 @@ class _DictionaryPageState extends State<DictionaryPage> {
     if (widget.active && !oldWidget.active) load();
   }
 
+  bool browse = false;
   final search = TextEditingController();
   late final preferences = SharedPreferencesAsync();
   List<DictionaryEntry> entries = [];
@@ -444,7 +445,27 @@ class _DictionaryPageState extends State<DictionaryPage> {
     body: SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(Spacing.md, Spacing.md, Spacing.md, 0),
-        child: buildDictionary(),
+        child: Column(
+          children: [
+            SizedBox(
+              width: double.infinity,
+              child: SegmentedButton<bool>(
+                showSelectedIcon: false,
+                segments: const [
+                  ButtonSegment(value: false, label: Text('Мои слова')),
+                  ButtonSegment(value: true, label: Text('Поиск слов')),
+                ],
+                selected: {browse},
+                onSelectionChanged: (v) {
+                  FocusScope.of(context).unfocus();
+                  setState(() => browse = v.single);
+                },
+              ),
+            ),
+            Spacing.small,
+            Expanded(child: browse ? _LookupSearch(onSaved: load) : buildDictionary()),
+          ],
+        ),
       ),
     ),
   );
@@ -486,6 +507,9 @@ class _EntryDialogState extends State<_EntryDialog> {
                 word,
                 translation,
                 note,
+                pos: widget.entry?.word == word && widget.entry?.translation == translation
+                    ? widget.entry?.pos
+                    : null,
                 updatedAt: DateTime.now().toUtc().toIso8601String(),
               ),
       );
@@ -1145,17 +1169,26 @@ class _WordCardsState extends State<WordCards> {
 
   ProgressStatus? priorStatus;
   WordProgress? feedback;
+  Future<ExtraAnswers>? pending;
+  bool checking = false;
   void pronounceQuestion() {
     feedback = null;
     priorStatus = null;
     final card = serial;
+    pending = null;
+    if (!round.finished && round.word.hasArticle) {
+      pending = lookup
+          .forCard((word: round.word, sense: round.target, fromEnglish: round.fromEnglish))
+          .catchError((Object error) {
+            debugPrint('Dictionary unavailable: ${error.runtimeType}');
+            return const ExtraAnswers();
+          });
+    }
     if (!round.finished) {
       WordStore.record(round.word).then((p) {
         if (mounted && serial == card) priorStatus = p.status;
       });
-    }
-    if (!round.finished && round.fromEnglish) {
-      tts.autoSpeak(round.word.en.first);
+      if (round.fromEnglish) tts.autoSpeak(round.word.en.first);
     }
   }
 
@@ -1172,16 +1205,27 @@ class _WordCardsState extends State<WordCards> {
     pronounceQuestion();
   }
 
-  void checkAnswer({bool dontKnow = false}) {
-    if (status != StatsStatus.ready) return;
-    if (!round.submit(input.text, dontKnow: dontKnow)) {
+  Future<void> checkAnswer({bool dontKnow = false}) async {
+    if (checking || status != StatsStatus.ready || round.state != CardState.question) return;
+    final answer = input.text;
+    if (!dontKnow && answer.trim().isEmpty) return;
+    var extra = const ExtraAnswers();
+    if (pending case final future?) {
+      setState(() => checking = true);
+      extra = await future.timeout(
+        const Duration(seconds: 8),
+        onTimeout: () => const ExtraAnswers(),
+      );
+      if (!mounted) return;
+      setState(() => checking = false);
+    }
+    if (!round.submit(answer, dontKnow: dontKnow, extra: extra)) {
       if (round.state == CardState.question) {
         if (round.retryMessage != null) setState(input.clear);
         focus.requestFocus();
       }
       return;
     }
-    // When translating into English, wait until the spelling has been submitted.
     if (!round.fromEnglish) tts.autoSpeak(round.word.en.first);
     effects.answer(round.correct == true);
     if (!dontKnow && settings.vibration) {
@@ -1361,7 +1405,7 @@ class _WordCardsState extends State<WordCards> {
           textInputAction: TextInputAction.done,
           onEditingComplete: () {},
           scrollPadding: const EdgeInsets.only(bottom: 88),
-          readOnly: revealed,
+          readOnly: revealed || checking,
           onChanged: (_) {
             if (round.retryMessage != null) {
               setState(() => round.needsRussian = round.retryMeaning = false);
@@ -1382,6 +1426,7 @@ class _WordCardsState extends State<WordCards> {
           onSubmitted: (_) => checkAnswer(),
         ),
         const SizedBox(height: Spacing.md),
+        if (checking) const LinearProgressIndicator(),
         if (result != null)
           AnswerReview(
             result: result,
@@ -1469,7 +1514,7 @@ class _WordCardsState extends State<WordCards> {
 
   @override
   Widget build(BuildContext context) {
-    final saving = status == StatsStatus.saving || adding;
+    final saving = status == StatsStatus.saving || adding || checking;
     final revealed =
         (status == StatsStatus.ready || status == StatsStatus.saving) &&
         round.state == CardState.revealed;

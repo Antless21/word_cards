@@ -36,6 +36,7 @@ flutter:
     - assets/fonts/OFL.txt
     - assets/course/course.json
     - assets/words/
+    - assets/lookup/
     - assets/topics.json
     - assets/placement.json
     - assets/achievements.json

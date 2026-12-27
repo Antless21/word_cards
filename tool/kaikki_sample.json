@@ -1,0 +1,1535 @@
+{
+  "home": [
+    {
+      "pos": "noun",
+      "sense": "house or structure in which someone lives — see also domicile, dwelling, abode",
+      "ru": [
+        "дом"
+      ],
+      "links": [
+        [
+          "one’s own dwelling place",
+          "house"
+        ],
+        [
+          "one’s own dwelling place",
+          "dwelling"
+        ],
+        [
+          "one’s own dwelling place",
+          "residence"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "someone’s native land",
+      "ru": [
+        "родина"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "habitat",
+      "ru": [
+        "среда обитания",
+        "естественная среда"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adverb",
+      "sense": "homewards",
+      "ru": [
+        "домой"
+      ],
+      "links": [
+        [
+          "to home",
+          "homeward"
+        ]
+      ]
+    },
+    {
+      "pos": "adverb",
+      "sense": "at home",
+      "ru": [
+        "дома"
+      ],
+      "links": []
+    }
+  ],
+  "work": [
+    {
+      "pos": "noun",
+      "sense": "labour, employment, occupation, job",
+      "ru": [
+        "работа",
+        "труд"
+      ],
+      "links": [
+        [
+          "Labour, occupation, job.",
+          "job"
+        ],
+        [
+          "Labour, occupation, job.",
+          "occupation"
+        ],
+        [
+          "Labour, occupation, job.",
+          "employment"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "literary, artistic, or intellectual production",
+      "ru": [
+        "произведение"
+      ],
+      "links": [
+        [
+          "A literary, artistic, or intellectual production; a creative work.",
+          "creative work"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "intransitive: to do a specific task",
+      "ru": [
+        "работать",
+        "трудиться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to shape, form, or improve a material",
+      "ru": [
+        "обрабатывать",
+        "обработать"
+      ],
+      "links": []
+    }
+  ],
+  "light": [
+    {
+      "pos": "noun",
+      "sense": "source of illumination",
+      "ru": [
+        "свет",
+        "освещение"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adjective",
+      "sense": "of low weight",
+      "ru": [
+        "лёгкий"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adjective",
+      "sense": "having light",
+      "ru": [
+        "светлый",
+        "яркий"
+      ],
+      "links": [
+        [
+          "having light",
+          "bright"
+        ]
+      ]
+    },
+    {
+      "pos": "adjective",
+      "sense": "pale in colour",
+      "ru": [
+        "бледный"
+      ],
+      "links": [
+        [
+          "pale in colour",
+          "pale"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to start (a fire)",
+      "ru": [
+        "зажигать",
+        "зажечь",
+        "разжигать",
+        "разжечь"
+      ],
+      "links": [
+        [
+          "To set fire to; to set burning.",
+          "ignite"
+        ],
+        [
+          "To set fire to; to set burning.",
+          "kindle"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to illuminate",
+      "ru": [
+        "освещать",
+        "осветить"
+      ],
+      "links": [
+        [
+          "To illuminate; to provide light for when it is dark.",
+          "illuminate"
+        ],
+        [
+          "To illuminate; to provide light for when it is dark.",
+          "light up"
+        ]
+      ]
+    }
+  ],
+  "right": [
+    {
+      "pos": "adjective",
+      "sense": "of direction, opposite of left",
+      "ru": [
+        "правый"
+      ],
+      "links": [
+        [
+          "Designating the side of the body which is positioned to the east if one is facing north, the side on which the heart is not located in most humans. This arrow points to the reader's right: →",
+          "right-hand"
+        ]
+      ]
+    },
+    {
+      "pos": "adjective",
+      "sense": "complying with justice, correct — see also be right",
+      "ru": [
+        "правильный"
+      ],
+      "links": [
+        [
+          "Complying with justice, correctness, or reason; correct, just, true. See also the interjection senses below.",
+          "correct"
+        ]
+      ]
+    },
+    {
+      "pos": "adjective",
+      "sense": "appropriate, fit for purpose",
+      "ru": [
+        "подходящий"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adjective",
+      "sense": "(geometry) of an angle, measuring 90 degrees",
+      "ru": [
+        "прямой"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "legal or moral entitlement — see also entitlement, privilege, prerogative",
+      "ru": [
+        "право"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adverb",
+      "sense": "on the right side",
+      "ru": [
+        "справа"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adverb",
+      "sense": "towards the right side",
+      "ru": [
+        "направо",
+        "вправо"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adverb",
+      "sense": "exactly",
+      "ru": [
+        "прямо"
+      ],
+      "links": [
+        [
+          "exactly, precisely",
+          "exactly"
+        ],
+        [
+          "",
+          "precisely"
+        ]
+      ]
+    },
+    {
+      "pos": "adverb",
+      "sense": "immediately, directly",
+      "ru": [
+        "непосредственно"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adverb",
+      "sense": "according to fact or truth",
+      "ru": [
+        "верно"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to correct",
+      "ru": [
+        "исправлять",
+        "исправить",
+        "поправлять",
+        "поправить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to set upright",
+      "ru": [
+        "выпрямлять",
+        "выпрямить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "interjection",
+      "sense": "yes, that is correct; I agree",
+      "ru": [
+        "правильно",
+        "верно"
+      ],
+      "links": []
+    }
+  ],
+  "mother": [
+    {
+      "pos": "noun",
+      "sense": "female (human) who gives birth to or parents a child",
+      "ru": [
+        "мама",
+        "мать"
+      ],
+      "links": [
+        [
+          "",
+          "mom"
+        ],
+        [
+          "",
+          "mum"
+        ]
+      ]
+    }
+  ],
+  "pal": [],
+  "name": [
+    {
+      "pos": "noun",
+      "sense": "word or phrase indicating a particular person, place, class or thing",
+      "ru": [
+        "имя",
+        "название",
+        "наименование"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "reputation — see also reputation, fame, renown",
+      "ru": [
+        "репутация",
+        "слава"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to give a name to",
+      "ru": [
+        "называть",
+        "назвать",
+        "именовать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to designate for a role — see also denominate",
+      "ru": [
+        "назначать",
+        "назначить"
+      ],
+      "links": [
+        [
+          "",
+          "designate"
+        ]
+      ]
+    }
+  ],
+  "help": [
+    {
+      "pos": "verb",
+      "sense": "transitive: provide assistance to (someone or something)",
+      "ru": [
+        "помогать",
+        "помочь"
+      ],
+      "links": [
+        [
+          "provide assistance to",
+          "aid"
+        ],
+        [
+          "",
+          "assist"
+        ],
+        [
+          "",
+          "help out"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "action given to provide assistance",
+      "ru": [
+        "помощь"
+      ],
+      "links": [
+        [
+          "action given to provide assistance",
+          "aid"
+        ],
+        [
+          "action given to provide assistance",
+          "assistance"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "person or persons who provides assistance with some task",
+      "ru": [
+        "помощник",
+        "помощница"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "textual support of a software application",
+      "ru": [
+        "подсказка",
+        "справочная система"
+      ],
+      "links": []
+    },
+    {
+      "pos": "interjection",
+      "sense": "cry of distress",
+      "ru": [
+        "помогите"
+      ],
+      "links": []
+    }
+  ],
+  "plane": [
+    {
+      "pos": "noun",
+      "sense": "airplane",
+      "ru": [
+        "самолёт"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "geometry: flat surface extending infinitely in all directions",
+      "ru": [
+        "плоскость"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "a tool",
+      "ru": [
+        "рубанок"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to smooth with a plane",
+      "ru": [
+        "строгать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adjective",
+      "sense": "of a surface: flat or level.",
+      "ru": [
+        "плоский",
+        "ровный"
+      ],
+      "links": []
+    }
+  ],
+  "bank": [
+    {
+      "pos": "noun",
+      "sense": "institution",
+      "ru": [
+        "банк"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "edge of river or lake",
+      "ru": [
+        "берег"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "storage for important goods",
+      "ru": [
+        "хранилище"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "embankment, an earth slope",
+      "ru": [
+        "насыпь",
+        "вал"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to put into bank",
+      "ru": [
+        "класть в банк"
+      ],
+      "links": []
+    }
+  ],
+  "table": [
+    {
+      "pos": "noun",
+      "sense": "item of furniture",
+      "ru": [
+        "стол"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "grid of data in rows and columns",
+      "ru": [
+        "таблица"
+      ],
+      "links": [
+        [
+          "A matrix or grid of data arranged in rows and columns.",
+          "grid"
+        ]
+      ]
+    }
+  ],
+  "book": [
+    {
+      "pos": "noun",
+      "sense": "collection of sheets of paper bound together containing printed or written material",
+      "ru": [
+        "книга",
+        "книжка"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "major division of a published work, larger than a chapter",
+      "ru": [
+        "том",
+        "часть"
+      ],
+      "links": [
+        [
+          "A major division of a long work.",
+          "volume"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to reserve",
+      "ru": [
+        "бронировать",
+        "забронировать",
+        "резервировать",
+        "зарезервировать",
+        "заказывать"
+      ],
+      "links": [
+        [
+          "To reserve (something) for future use.",
+          "reserve"
+        ]
+      ]
+    }
+  ],
+  "run": [
+    {
+      "pos": "verb",
+      "sense": "to move quickly on two feet",
+      "ru": [
+        "бежать",
+        "бегать",
+        "побежать",
+        "побегать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to be in charge of",
+      "ru": [
+        "управлять",
+        "руководить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to flow",
+      "ru": [
+        "течь"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "of a machine, to be operating normally",
+      "ru": [
+        "работать",
+        "функционировать",
+        "идти"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to extend in space or through a range",
+      "ru": [
+        "тянуться",
+        "простираться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to extend in time, to last, to continue",
+      "ru": [
+        "продолжаться",
+        "проходить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to execute or carry out a plan, procedure or program",
+      "ru": [
+        "выполнять",
+        "выполнить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to be a candidate in an election",
+      "ru": [
+        "баллотироваться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to flee away from a danger or towards help",
+      "ru": [
+        "убегать",
+        "убежать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "act of running",
+      "ru": [
+        "бег",
+        "пробежка"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "production quantity",
+      "ru": [
+        "тираж",
+        "партия"
+      ],
+      "links": []
+    }
+  ],
+  "watch": [
+    {
+      "pos": "noun",
+      "sense": "portable or wearable timepiece",
+      "ru": [
+        "часы",
+        "наручные часы"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "the act of guarding",
+      "ru": [
+        "караул",
+        "охрана"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "particular time period",
+      "ru": [
+        "вахта",
+        "дежурство"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to look at for a period of time",
+      "ru": [
+        "смотреть",
+        "наблюдать",
+        "глядеть"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to observe",
+      "ru": [
+        "следить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to attend or guard",
+      "ru": [
+        "охранять",
+        "сторожить"
+      ],
+      "links": []
+    }
+  ],
+  "play": [
+    {
+      "pos": "verb",
+      "sense": "act in a manner such that one has fun",
+      "ru": [
+        "играть",
+        "поиграть"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "7.8. to act or perform (a play) — see also act",
+      "ru": [
+        "исполнять",
+        "выступать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "playful activity",
+      "ru": [
+        "игра"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "literary composition intended to be represented",
+      "ru": [
+        "пьеса"
+      ],
+      "links": [
+        [
+          "A literary composition, intended to be represented by actors impersonating the characters and speaking the dialogue.",
+          "drama"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "theatrical performance",
+      "ru": [
+        "спектакль",
+        "представление"
+      ],
+      "links": []
+    }
+  ],
+  "school": [
+    {
+      "pos": "noun",
+      "sense": "an institution dedicated to teaching and learning",
+      "ru": [
+        "школа",
+        "училище"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "a department/institute at a college or university",
+      "ru": [
+        "кафедра",
+        "факультет"
+      ],
+      "links": [
+        [
+          "Within a larger educational institution, an organizational unit, such as a department or institute, which is dedicated to a specific subject area.",
+          "department"
+        ],
+        [
+          "Within a larger educational institution, an organizational unit, such as a department or institute, which is dedicated to a specific subject area.",
+          "faculty"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "a group of fish",
+      "ru": [
+        "косяк",
+        "стая"
+      ],
+      "links": [
+        [
+          "A group of fish or a group of marine mammals such as porpoises, dolphins, or whales.",
+          "shoal"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to educate, teach, or train",
+      "ru": [
+        "учить"
+      ],
+      "links": []
+    }
+  ],
+  "time": [
+    {
+      "pos": "noun",
+      "sense": "inevitable passing of events",
+      "ru": [
+        "время"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "instance or occurrence",
+      "ru": [
+        "раз"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "time of day, as indicated by a clock, etc — see also hour, time of day",
+      "ru": [
+        "время суток"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to measure time",
+      "ru": [
+        "засекать время"
+      ],
+      "links": [
+        [
+          "to measure time",
+          "clock"
+        ]
+      ]
+    }
+  ],
+  "hand": [
+    {
+      "pos": "noun",
+      "sense": "part of the fore limb",
+      "ru": [
+        "рука",
+        "кисть руки"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "index or pointer on a dial, such as on an analogue/analog clock",
+      "ru": [
+        "стрелка"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "handwriting; style of penmanship",
+      "ru": [
+        "почерк"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "side; part; direction, either right or left",
+      "ru": [
+        "сторона"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to give, pass or transmit with the hand",
+      "ru": [
+        "передавать",
+        "вручать"
+      ],
+      "links": []
+    }
+  ],
+  "drink": [
+    {
+      "pos": "verb",
+      "sense": "consume liquid through the mouth",
+      "ru": [
+        "пить",
+        "выпить",
+        "попить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "consume alcoholic beverages",
+      "ru": [
+        "выпивать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "served beverage",
+      "ru": [
+        "напиток"
+      ],
+      "links": [
+        [
+          "served beverage",
+          "beverage"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "action of drinking — see also drinking",
+      "ru": [
+        "питьё"
+      ],
+      "links": []
+    }
+  ],
+  "food": [
+    {
+      "pos": "noun",
+      "sense": "any substance consumed by living organisms to sustain life",
+      "ru": [
+        "еда",
+        "пища",
+        "питание",
+        "корм"
+      ],
+      "links": [
+        [
+          "substance consumed by living organisms",
+          "foodstuff"
+        ],
+        [
+          "substance consumed by living organisms",
+          "nourishment"
+        ]
+      ]
+    }
+  ],
+  "family": [
+    {
+      "pos": "noun",
+      "sense": "immediate family [as a group], e.g. parents and their children",
+      "ru": [
+        "семья",
+        "семейство"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "group of people related by blood, marriage, law, or custom",
+      "ru": [
+        "род"
+      ],
+      "links": [
+        [
+          "",
+          "kin"
+        ]
+      ]
+    },
+    {
+      "pos": "adjective",
+      "sense": "suitable for children and adults",
+      "ru": [
+        "семейный"
+      ],
+      "links": []
+    }
+  ],
+  "car": [
+    {
+      "pos": "noun",
+      "sense": "automobile, a vehicle steered by a driver",
+      "ru": [
+        "автомобиль",
+        "машина",
+        "автомашина"
+      ],
+      "links": [
+        [
+          "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+          "automobile"
+        ],
+        [
+          "A wheeled vehicle that moves independently, with at least three wheels, powered mechanically, steered by a driver and mostly for personal transportation but relatively smaller than a truck/lorry and a bus.",
+          "auto"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "moving, load-carrying component of an elevator",
+      "ru": [
+        "кабина"
+      ],
+      "links": []
+    }
+  ],
+  "house": [
+    {
+      "pos": "noun",
+      "sense": "human abode",
+      "ru": [
+        "дом"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "debating chamber for government politicians",
+      "ru": [
+        "палата"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "dynasty, familiar descendance",
+      "ru": [
+        "династия"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "keep within a structure or container",
+      "ru": [
+        "вмещать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "admit to residence",
+      "ru": [
+        "селить",
+        "помещать"
+      ],
+      "links": [
+        [
+          "admit to residence",
+          "accommodate"
+        ]
+      ]
+    }
+  ],
+  "room": [
+    {
+      "pos": "noun",
+      "sense": "division in a building",
+      "ru": [
+        "комната",
+        "номер"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "space",
+      "ru": [
+        "место",
+        "пространство",
+        "простор"
+      ],
+      "links": [
+        [
+          "space",
+          "space"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "opportunity or scope",
+      "ru": [
+        "возможность"
+      ],
+      "links": []
+    }
+  ],
+  "friend": [
+    {
+      "pos": "noun",
+      "sense": "person whose company one enjoys",
+      "ru": [
+        "друг",
+        "подруга",
+        "приятель",
+        "приятельница",
+        "товарищ"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "person with whom you are acquainted",
+      "ru": [
+        "знакомый",
+        "знакомая"
+      ],
+      "links": [
+        [
+          "person with whom you are acquainted",
+          "acquaintance"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to add as a friend",
+      "ru": [
+        "добавить в друзья"
+      ],
+      "links": []
+    }
+  ],
+  "change": [
+    {
+      "pos": "verb",
+      "sense": "to make something into something else",
+      "ru": [
+        "менять",
+        "изменять",
+        "изменить"
+      ],
+      "links": [
+        [
+          "to make something different",
+          "alter"
+        ],
+        [
+          "to make something different",
+          "modify"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to become something different",
+      "ru": [
+        "меняться",
+        "изменяться",
+        "измениться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to replace",
+      "ru": [
+        "заменять",
+        "заменить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to replace one's own clothing",
+      "ru": [
+        "переодеваться",
+        "переодеться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to transfer to another vehicle",
+      "ru": [
+        "пересаживаться",
+        "пересесть"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "the process of becoming different",
+      "ru": [
+        "изменение",
+        "перемена"
+      ],
+      "links": [
+        [
+          "the process of becoming different",
+          "transformation"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "balance returned after a purchase",
+      "ru": [
+        "сдача"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "small denominations of money given in exchange for a larger denomination",
+      "ru": [
+        "мелочь",
+        "мелкие деньги"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "a transfer between vehicles",
+      "ru": [
+        "пересадка"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "a replacement",
+      "ru": [
+        "замена",
+        "смена"
+      ],
+      "links": []
+    }
+  ],
+  "match": [
+    {
+      "pos": "noun",
+      "sense": "sporting event",
+      "ru": [
+        "матч",
+        "соревнование",
+        "состязание"
+      ],
+      "links": [
+        [
+          "A competitive sporting event such as a boxing meet, a baseball game, or a cricket match.",
+          "competition"
+        ],
+        [
+          "A competitive sporting event such as a boxing meet, a baseball game, or a cricket match.",
+          "contest"
+        ],
+        [
+          "A competitive sporting event such as a boxing meet, a baseball game, or a cricket match.",
+          "game"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "device to make fire",
+      "ru": [
+        "спичка"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "intransitive: to agree; to be equal",
+      "ru": [
+        "совпадать",
+        "совпасть",
+        "соответствовать"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "transitive: to agree with; to be equal to",
+      "ru": [
+        "подходить"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "make a successful pairing",
+      "ru": [
+        "сопоставлять"
+      ],
+      "links": []
+    }
+  ],
+  "fire": [
+    {
+      "pos": "noun",
+      "sense": "oxidation reaction",
+      "ru": [
+        "огонь"
+      ],
+      "links": []
+    },
+    {
+      "pos": "noun",
+      "sense": "damaging occurrence of fire",
+      "ru": [
+        "пожар"
+      ],
+      "links": [
+        [
+          "",
+          "blaze"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "instance of this chemical reaction",
+      "ru": [
+        "костёр"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "transitive: to shoot",
+      "ru": [
+        "стрелять",
+        "выстрелить"
+      ],
+      "links": [
+        [
+          "To shoot (a gun, rocket/missile, or analogous device).",
+          "shoot"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to terminate the employment of",
+      "ru": [
+        "увольнять",
+        "уволить"
+      ],
+      "links": [
+        [
+          "To terminate the employment contract of (an employee), especially for cause (such as misconduct, incompetence, or poor performance).",
+          "dismiss"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "to heat pottery, etc.",
+      "ru": [
+        "обжигать",
+        "обжечь"
+      ],
+      "links": []
+    }
+  ],
+  "open": [
+    {
+      "pos": "verb",
+      "sense": "to make something accessible",
+      "ru": [
+        "открывать",
+        "открыть"
+      ],
+      "links": []
+    },
+    {
+      "pos": "verb",
+      "sense": "to begin conducting business",
+      "ru": [
+        "открываться",
+        "открыться"
+      ],
+      "links": []
+    },
+    {
+      "pos": "adjective",
+      "sense": "not closed",
+      "ru": [
+        "открытый"
+      ],
+      "links": []
+    }
+  ],
+  "close": [
+    {
+      "pos": "verb",
+      "sense": "move (a door)",
+      "ru": [
+        "закрывать",
+        "закрыть"
+      ],
+      "links": [
+        [
+          "To move a thing, or part of a thing, nearer to another so that the gap or opening between the two is removed.",
+          "shut"
+        ]
+      ]
+    },
+    {
+      "pos": "verb",
+      "sense": "put an end to",
+      "ru": [
+        "заканчивать",
+        "закончить",
+        "завершать",
+        "завершить"
+      ],
+      "links": [
+        [
+          "To end or conclude.",
+          "end"
+        ],
+        [
+          "To end or conclude.",
+          "finish"
+        ],
+        [
+          "To end or conclude.",
+          "complete"
+        ]
+      ]
+    },
+    {
+      "pos": "noun",
+      "sense": "end or conclusion",
+      "ru": [
+        "окончание",
+        "завершение",
+        "закрытие"
+      ],
+      "links": [
+        [
+          "end",
+          "end"
+        ]
+      ]
+    },
+    {
+      "pos": "adjective",
+      "sense": "at little distance",
+      "ru": [
+        "близкий",
+        "ближний"
+      ],
+      "links": [
+        [
+          "",
+          "near"
+        ],
+        [
+          "",
+          "nearby"
+        ]
+      ]
+    }
+  ]
+}

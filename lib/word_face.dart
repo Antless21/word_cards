@@ -86,7 +86,7 @@ class _WordFace extends StatelessWidget {
                   target.label,
                   style: theme.textTheme.bodyMedium?.copyWith(color: c.onSurfaceVariant),
                 ),
-              if (fromEnglish || result != null)
+              if (result != null)
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -145,7 +145,11 @@ class _SenseReviewState extends State<_SenseReview> {
     final prompt = result.prompt;
     final word = prompt.word;
     final target = prompt.sense;
-    final ordered = repository.translations.meanings(word)..remove(target);
+    final school = repository.translations.meanings(word)..remove(target);
+    final ordered = word.personalId == null
+        ? combinedSenses([target, ...school], result.extra.senses)
+        : combinedSenses([target], [...school, ...result.extra.senses]);
+    final first = ordered.removeAt(0);
     // Keep an accepted alternative visible even if it is normally folded.
     if (prompt.fromEnglish && result.accepted) {
       final match = ordered.indexWhere(
@@ -153,7 +157,7 @@ class _SenseReviewState extends State<_SenseReview> {
       );
       if (match >= 0) ordered.insert(0, ordered.removeAt(match));
     }
-    ordered.insert(0, target);
+    ordered.insert(0, first);
     final grouped = <String, List<Sense>>{};
     for (final s in ordered.take(expanded ? ordered.length : 3)) {
       grouped.putIfAbsent(s.pos, () => []).add(s);
@@ -193,10 +197,7 @@ class _SenseReviewState extends State<_SenseReview> {
                 style: text.titleMedium,
               )
             else
-              Text(
-                sense.ru.join(', '),
-                style: sense == target ? text.titleLarge : text.titleMedium,
-              ),
+              Text(sense.ru.join(', '), style: sense == first ? text.titleLarge : text.titleMedium),
             if (sense.hint.isNotEmpty) Text(sense.hint, style: text.bodySmall),
             if (sense.enSynonyms.isNotEmpty)
               Text('Синонимы: ${sense.enSynonyms.join(', ')}', style: text.bodyMedium),

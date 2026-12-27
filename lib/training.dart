@@ -46,6 +46,7 @@ class AnswerResult {
     required this.match,
     required this.hintsUsed,
     required this.dontKnow,
+    this.extra = const ExtraAnswers(),
   });
 
   final Prompt prompt;
@@ -53,6 +54,7 @@ class AnswerResult {
   final AnswerMatch match;
   final int hintsUsed;
   final bool dontKnow;
+  final ExtraAnswers extra;
 
   bool get accepted => match.kind != AnswerKind.wrong;
   String get mainAnswer => prompt.fromEnglish ? prompt.sense.ru.first : prompt.word.en.first;
@@ -246,7 +248,7 @@ class Word {
   final String id, level;
   final bool uncertain;
   final List<Sense>? _senses;
-  bool get hasArticle => _senses != null && personalId == null && !id.startsWith('phrase:');
+  bool get hasArticle => _senses != null && !id.startsWith('phrase:');
   final List<String> _legacyRu;
   final String _legacyPos;
   List<Sense> get senses => _senses ?? [Sense(pos: _legacyPos, ru: _legacyRu, primary: true)];
@@ -502,7 +504,7 @@ class TrainingRound {
     words.setRange(index, total, selected);
   }
 
-  bool submit(String answer, {bool dontKnow = false}) {
+  bool submit(String answer, {bool dontKnow = false, ExtraAnswers extra = const ExtraAnswers()}) {
     if (finished || state != CardState.question) return false;
     final normalized = normalize(answer);
     if (!dontKnow && normalized.isEmpty) return false;
@@ -512,13 +514,14 @@ class TrainingRound {
         word.en.any((en) => normalize(en) == normalized) &&
         !expected.any((ru) => normalize(ru) == normalized);
     final prompt = (word: word, fromEnglish: fromEnglish, sense: target);
-    retryMeaning = !dontKnow && translations.differentMeaning(prompt, answer);
+    retryMeaning = !dontKnow && translations.differentMeaning(prompt, answer, extra: extra);
     if (needsRussian || retryMeaning) return false;
     final input = dontKnow ? '' : answer.trim();
     final result = AnswerResult(
       prompt: prompt,
       input: input,
-      match: translations.compare(word, fromEnglish, input, target: target),
+      match: translations.compare(word, fromEnglish, input, target: target, extra: extra),
+      extra: extra,
       hintsUsed: hintsUsed,
       dontKnow: dontKnow,
     );

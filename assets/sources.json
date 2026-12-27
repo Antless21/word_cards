@@ -17,12 +17,24 @@
     }
   },
   {
-    "title": "Английский Викисловарь · Переводы",
-    "text": "Авторы статей английского Викисловаря. Данные Kaikki.org извлечены с помощью Wiktextract (Tatu Ylonen и соавторы). Русские варианты сверены с WikDict, отобраны и распределены по значениям. Для отдельных значений уточнена транскрипция. Адаптированные данные доступны по CC BY-SA 4.0. Список авторов каждой статьи доступен в её истории правок.",
+    "title": "Английский Викисловарь и Kaikki.org · Словарь",
+    "text": "Авторы статей английского Викисловаря. Выгрузка Kaikki.org от 30 октября 2026 года получена с помощью Wiktextract (Tatu Ylonen и соавторы). В расширенном словаре отобраны значения, русские переводы и английские синонимы, сняты ударения, удалены повторы, составлен поисковый индекс. Подборка доступна по CC BY-SA 4.0. Ссылка на историю правок с авторами есть в каждой статье. В учебной базе часть переводов дополнительно сверена с WikDict.",
     "links": {
       "Викисловарь": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
       "Kaikki.org": "https://kaikki.org/dictionary/English/index.html",
-      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "Выгрузка Kaikki.org (3,08 ГБ)": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz"
+    }
+  },
+  {
+    "title": "wordfreq · Частотность словаря",
+    "text": "Robyn Speer и соавторы, wordfreq 3.1.1. Данные использованы для отбора заголовков и фильтрации вариантов. Производная подборка распространяется по CC BY-SA 4.0. В числе источников — Google Books Ngrams, Leeds Internet Corpus, Wikipedia, ParaCrawl, OPUS OpenSubtitles 2018 и OpenSubtitles. Данные SUBTLEX свободно доступны. Авторы — Marc Brysbaert, Boris New, Walter van Heuven, Pawel Mandera, Emmanuel Keuleers и соавторы.",
+    "links": {
+      "wordfreq · источники и авторы": "https://pypi.org/project/wordfreq/3.1.1/#license",
+      "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "OpenSubtitles": "https://www.opensubtitles.org/",
+      "Google Books Ngrams": "https://books.google.com/ngrams/",
+      "SUBTLEX": "https://crr.ugent.be/programs-data/subtitle-frequencies"
     }
   },
   {

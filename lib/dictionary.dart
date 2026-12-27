@@ -6,8 +6,15 @@ import 'repository.dart';
 import 'training.dart';
 
 class DictionaryEntry {
-  const DictionaryEntry(this.id, this.word, this.translation, this.note, {this.updatedAt});
-  final String? updatedAt;
+  const DictionaryEntry(
+    this.id,
+    this.word,
+    this.translation,
+    this.note, {
+    this.updatedAt,
+    this.pos,
+  });
+  final String? updatedAt, pos;
 
   final String id;
   final String word;
@@ -27,6 +34,7 @@ class DictionaryEntry {
       translation,
       json['note'] as String? ?? '',
       updatedAt: json['updatedAt'],
+      pos: json['pos'],
     );
   }
 
@@ -36,6 +44,7 @@ class DictionaryEntry {
     'translation': translation,
     'note': note,
     'updatedAt': ?updatedAt,
+    'pos': ?pos,
   };
 
   Word toCard() {
@@ -52,6 +61,7 @@ class DictionaryEntry {
         ?.pos;
     return Word(
       personalId: id,
+      senses: this.pos == null ? null : [Sense(pos: this.pos!, ru: ru, primary: true)],
       en: en,
       ru: ru,
       pos: pos ?? '',
@@ -65,7 +75,9 @@ class DictionaryEntry {
   }
 
   List<String> get displayTranslations =>
-      repository.translations.russian(toCard()).take(5).toList();
+      (pos != null ? alternatives(translation) : repository.translations.russian(toCard()))
+          .take(5)
+          .toList();
 
   bool containsWord(Word other) {
     final english = alternatives(word).map(normalize).toSet();

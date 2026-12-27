@@ -248,9 +248,10 @@ void main() {
     expect(const DictionaryEntry('1', 'do', 'делать', '').toCard().note, action.note);
     expect(const DictionaryEntry('1', 'do', 'делать', 'Моя заметка').toCard().note, 'Моя заметка');
     await showCards(t, card: action);
-    expect(find.text(action.ipa!), findsOneWidget);
+    expect(find.text(action.ipa!), findsNothing);
     expect(find.text(action.note!), findsNothing);
     await tapText(t, 'Не знаю');
+    expect(find.text(action.ipa!), findsOneWidget);
     expect(find.text(action.note!), findsOneWidget);
   });
 
@@ -336,9 +337,10 @@ void main() {
     });
     addTearDown(() => messenger.setMockMethodCallHandler(channel, null));
     await showCards(tester);
+    expect(find.byTooltip('Озвучить слово'), findsNothing);
+    await tapText(tester, 'Не знаю');
     await tester.tap(find.byTooltip('Озвучить слово'));
     await tester.pumpAndSettle();
-    await tapText(tester, 'Не знаю');
     expect(find.text('Без ответа'), findsWidgets);
     expect(
       tester.getTopLeft(find.text('хлеб')).dy,
