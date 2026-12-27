@@ -63,7 +63,9 @@ class WordCardsApp extends StatelessWidget {
   Widget build(BuildContext context) => ListenableBuilder(
     listenable: settings,
     builder: (context, _) => MaterialApp(
-      title: 'Английские карточки',
+      title: kIsWeb
+          ? 'Словотрек — английские слова по карточкам онлайн'
+          : 'Английские карточки',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,

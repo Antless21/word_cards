@@ -3,10 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <base href="$FLUTTER_BASE_HREF">
-  <title>Английские карточки</title>
-  <meta name="description" content="Учите английский по карточкам, проходите уроки и повторяйте слова из личного словаря.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Словотрек — английские слова по карточкам онлайн</title>
+  <meta name="description" content="Учите английские слова уровней A1, A2 и B1 по карточкам с переводом и примерами. Повторяйте сложные слова, проходите уроки грамматики и играйте без регистрации.">
+  <link rel="canonical" href="https://slovotrek.ru/">
   <meta name="theme-color" content="#14151C">
-  <style>body { background-color: #14151C; }</style>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Словотрек">
+  <meta property="og:title" content="Словотрек — английские слова по карточкам онлайн">
+  <meta property="og:description" content="Тренируйте перевод в обе стороны, проходите короткие уроки и повторяйте новые слова в играх.">
+  <meta property="og:url" content="https://slovotrek.ru/">
+  <meta property="og:image" content="https://slovotrek.ru/icons/Icon-512.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": "https://slovotrek.ru/",
+      "name": "Словотрек",
+      "alternateName": ["Slovotrek", "Английские карточки"],
+      "inLanguage": "ru"
+    }
+  </script>
+  <style>
+    body { margin: 0; background: #14151c; }
+    #intro { max-width: 34rem; margin: auto; padding: 12vh 24px 24px; color: #f5f5ff; font: 1rem/1.6 system-ui, sans-serif; }
+    #intro strong { color: #ffc857; font-size: 1.25rem; }
+    #intro h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.15; }
+    #intro p { color: #d6d8ed; }
+    #intro nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    #intro a { color: #b4bbff; }
+  </style>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
 
@@ -17,6 +44,22 @@
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 </head>
 <body>
+  <main id="intro">
+    <strong>Словотрек</strong>
+    <h1>Английские слова по карточкам</h1>
+    <p>Выберите тему или уровень A1, A2 или B1. Введите перевод с английского на русский или наоборот и проверьте себя на примерах. Слова, в которых вы ошиблись, вернутся в конце раунда.</p>
+    <p>Проходите короткие уроки грамматики, играйте и пополняйте личный словарь. Регистрация не нужна. Прогресс хранится в браузере.</p>
+    <nav>
+      <a href="faq.html">Как заниматься</a>
+      <a href="privacy.html">Конфиденциальность</a>
+    </nav>
+    <noscript><p>Чтобы открыть тренажёр, включите JavaScript в браузере.</p></noscript>
+  </main>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      document.getElementById('intro')?.remove();
+    }, { once: true });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
