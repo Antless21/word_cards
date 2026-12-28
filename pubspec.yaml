@@ -44,6 +44,7 @@ flutter:
     - assets/false_friends.json
     - assets/traps.json
     - assets/phrases.json
+    - assets/phrasal_verbs.json
     - assets/dialogues.json
     - assets/sources.json
     - pubspec.yaml

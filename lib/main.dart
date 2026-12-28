@@ -19,6 +19,7 @@ import 'course_path.dart';
 import 'course.dart' show Lesson;
 import 'lesson_screen.dart';
 import 'practice_content.dart';
+import 'phrasal.dart';
 import 'dialogue_screen.dart';
 import 'settings_service.dart';
 import 'tts_service.dart';
@@ -42,6 +43,7 @@ export 'learning_progress.dart' show statsKey, readStats;
 part 'home.dart';
 part 'navigation.dart';
 part 'practice_tiles.dart';
+part 'phrasal_screen.dart';
 part 'profile.dart';
 part 'settings_screen.dart';
 part 'about_screen.dart';
@@ -1086,7 +1088,9 @@ class WordCards extends StatefulWidget {
     required this.deck,
     required this.count,
     required this.fromEnglish,
+    this.translations,
   });
+  final TranslationIndex? translations;
   final String title;
   final bool personal, fromEnglish;
   final List<Word> deck;
@@ -1134,7 +1138,7 @@ class _WordCardsState extends State<WordCards> {
           stats,
           count: widget.count,
           fromEnglish: widget.fromEnglish,
-          translations: repository.translations,
+          translations: widget.translations ?? repository.translations,
         );
         status = StatsStatus.ready;
       });
@@ -1171,11 +1175,15 @@ class _WordCardsState extends State<WordCards> {
   WordProgress? feedback;
   Future<ExtraAnswers>? pending;
   bool checking = false;
+  VerbQuestion? question;
   void pronounceQuestion() {
     feedback = null;
     priorStatus = null;
     final card = serial;
     pending = null;
+    question = !round.finished && round.word is PhrasalCard
+        ? (round.word as PhrasalCard).question(round.currentStats.correct)
+        : null;
     if (!round.finished && round.word.hasArticle) {
       pending = lookup
           .forCard((word: round.word, sense: round.target, fromEnglish: round.fromEnglish))
@@ -1188,7 +1196,7 @@ class _WordCardsState extends State<WordCards> {
       WordStore.record(round.word).then((p) {
         if (mounted && serial == card) priorStatus = p.status;
       });
-      if (round.fromEnglish) tts.autoSpeak(round.word.en.first);
+      if (round.fromEnglish && question == null) tts.autoSpeak(round.word.en.first);
     }
   }
 
@@ -1198,7 +1206,7 @@ class _WordCardsState extends State<WordCards> {
       round.stats,
       count: widget.count,
       fromEnglish: widget.fromEnglish,
-      translations: repository.translations,
+      translations: widget.translations ?? repository.translations,
     );
     serial++;
     input.clear();
@@ -1219,14 +1227,14 @@ class _WordCardsState extends State<WordCards> {
       if (!mounted) return;
       setState(() => checking = false);
     }
-    if (!round.submit(answer, dontKnow: dontKnow, extra: extra)) {
+    if (!round.submit(answer, dontKnow: dontKnow, extra: extra, choiceSolution: question?.answer)) {
       if (round.state == CardState.question) {
         if (round.retryMessage != null) setState(input.clear);
         focus.requestFocus();
       }
       return;
     }
-    if (!round.fromEnglish) tts.autoSpeak(round.word.en.first);
+    if (!round.fromEnglish || question != null) tts.autoSpeak(round.word.en.first);
     effects.answer(round.correct == true);
     if (!dontKnow && settings.vibration) {
       if (round.correct == true) {
@@ -1252,7 +1260,7 @@ class _WordCardsState extends State<WordCards> {
     setState(() {
       round.advance();
       serial++;
-      if (!round.finished) focus.requestFocus();
+      if (!round.finished && question == null) focus.requestFocus();
       input.clear();
     });
     pronounceQuestion();
@@ -1361,74 +1369,85 @@ class _WordCardsState extends State<WordCards> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        AnimatedSwitcher(
-          duration: Motion.time(context),
-          switchInCurve: Curves.easeOutCubic,
-          switchOutCurve: Curves.easeInCubic,
-          transitionBuilder: _slide,
-          child: _WordFace(
+        if (question case final task?)
+          _VerbTask(
             key: ValueKey(serial),
-            word: word,
-            fromEnglish: round.fromEnglish,
+            task: task,
             result: result,
-            target: round.target,
-            compact: compact,
-          ),
-        ),
-        if (!revealed && round.hintsUsed > 0) ...[
-          const SizedBox(height: Spacing.md),
-          DecoratedBox(
-            decoration: BoxDecoration(
-              color: theme.colorScheme.secondaryContainer,
-              borderRadius: Spacing.corners,
+            selected: input.text,
+            onSelect: (value) => setState(() => input.text = value),
+          )
+        else ...[
+          AnimatedSwitcher(
+            duration: Motion.time(context),
+            switchInCurve: Curves.easeOutCubic,
+            switchOutCurve: Curves.easeInCubic,
+            transitionBuilder: _slide,
+            child: _WordFace(
+              key: ValueKey(serial),
+              word: word,
+              fromEnglish: round.fromEnglish,
+              result: result,
+              target: round.target,
+              compact: compact,
             ),
-            child: Padding(
-              padding: const EdgeInsets.all(Spacing.md),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(letterHint(round.expected.first), style: theme.textTheme.titleMedium),
-                  if (round.hintsUsed == 2) ...[
-                    const SizedBox(height: Spacing.sm),
-                    Text(round.contextHint!, style: theme.textTheme.bodyLarge),
+          ),
+          if (!revealed && round.hintsUsed > 0) ...[
+            const SizedBox(height: Spacing.md),
+            DecoratedBox(
+              decoration: BoxDecoration(
+                color: theme.colorScheme.secondaryContainer,
+                borderRadius: Spacing.corners,
+              ),
+              child: Padding(
+                padding: const EdgeInsets.all(Spacing.md),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(letterHint(round.expected.first), style: theme.textTheme.titleMedium),
+                    if (round.hintsUsed == 2) ...[
+                      const SizedBox(height: Spacing.sm),
+                      Text(round.contextHint!, style: theme.textTheme.bodyLarge),
+                    ],
                   ],
-                ],
+                ),
               ),
             ),
+          ],
+          const SizedBox(height: Spacing.md),
+          TextField(
+            controller: input,
+            focusNode: focus,
+            autofocus: true,
+            textInputAction: TextInputAction.done,
+            onEditingComplete: () {},
+            scrollPadding: const EdgeInsets.only(bottom: 88),
+            readOnly: revealed || checking,
+            onChanged: (_) {
+              if (round.retryMessage != null) {
+                setState(() => round.needsRussian = round.retryMeaning = false);
+              }
+            },
+            enableSuggestions: false,
+            autocorrect: false,
+            decoration: InputDecoration(
+              labelText: 'Твой перевод',
+              helperText: round.retryMessage,
+              helperMaxLines: 4,
+              helperStyle: theme.textTheme.bodyMedium?.copyWith(color: context.palette.warning),
+              hintText: result?.dontKnow == true ? 'Без ответа' : null,
+              floatingLabelBehavior: revealed
+                  ? FloatingLabelBehavior.always
+                  : FloatingLabelBehavior.auto,
+            ),
+            onSubmitted: (_) => checkAnswer(),
           ),
+          const SizedBox(height: Spacing.md),
         ],
-        const SizedBox(height: Spacing.md),
-        TextField(
-          controller: input,
-          focusNode: focus,
-          autofocus: true,
-          textInputAction: TextInputAction.done,
-          onEditingComplete: () {},
-          scrollPadding: const EdgeInsets.only(bottom: 88),
-          readOnly: revealed || checking,
-          onChanged: (_) {
-            if (round.retryMessage != null) {
-              setState(() => round.needsRussian = round.retryMeaning = false);
-            }
-          },
-          enableSuggestions: false,
-          autocorrect: false,
-          decoration: InputDecoration(
-            labelText: 'Твой перевод',
-            helperText: round.retryMessage,
-            helperMaxLines: 4,
-            helperStyle: theme.textTheme.bodyMedium?.copyWith(color: context.palette.warning),
-            hintText: result?.dontKnow == true ? 'Без ответа' : null,
-            floatingLabelBehavior: revealed
-                ? FloatingLabelBehavior.always
-                : FloatingLabelBehavior.auto,
-          ),
-          onSubmitted: (_) => checkAnswer(),
-        ),
-        const SizedBox(height: Spacing.md),
         if (checking) const LinearProgressIndicator(),
         if (result != null)
           AnswerReview(
+            task: question,
             result: result,
             stats: round.currentStats,
             progress: feedback,
@@ -1452,11 +1471,14 @@ class _WordCardsState extends State<WordCards> {
               ),
               const SizedBox(width: Spacing.md),
               Expanded(
-                child: ChunkyButton(onPressed: () => checkAnswer(), child: const Text('Проверить')),
+                child: ChunkyButton(
+                  onPressed: question != null && input.text.isEmpty ? null : () => checkAnswer(),
+                  child: const Text('Проверить'),
+                ),
               ),
             ],
           ),
-        if (!revealed && round.canHint)
+        if (question == null && !revealed && round.canHint)
           Center(
             child: TextButton.icon(
               onPressed: () => setState(round.useHint),
@@ -1464,7 +1486,7 @@ class _WordCardsState extends State<WordCards> {
               label: const Text('Подсказка'),
             ),
           ),
-        if (!revealed && !round.reviewing && !compact)
+        if (question == null && !revealed && !round.reviewing && !compact)
           Padding(
             padding: const EdgeInsets.only(top: Spacing.md),
             child: Text(
@@ -1611,7 +1633,9 @@ class AnswerController extends TextEditingController {
 }
 
 class AnswerReview extends StatelessWidget {
+  final VerbQuestion? task;
   const AnswerReview({
+    this.task,
     super.key,
     required this.result,
     required this.stats,
@@ -1711,7 +1735,20 @@ class AnswerReview extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: Spacing.sm),
-              if (word.hasArticle) ...[
+              if (word is PhrasalCard) ...[
+                if (task != null || !result.prompt.fromEnglish)
+                  Row(
+                    children: [
+                      Expanded(child: Text(word.verb.en, style: text.titleLarge)),
+                      if (task != null) SpeechButton(word.verb.en),
+                    ],
+                  ),
+                for (final m in task == null ? word.verb.meanings : [task!.meaning]) ...[
+                  Spacing.small,
+                  Text(m.ru.join(', '), style: text.titleMedium),
+                  ExampleBlock(word: word, example: m.example),
+                ],
+              ] else if (word.hasArticle) ...[
                 if (!result.prompt.fromEnglish) meanings([word.en.first], true),
                 _SenseReview(key: ObjectKey(result), result: result),
               ] else ...[
@@ -1763,6 +1800,11 @@ class AnswerReview extends StatelessWidget {
           alignment: Alignment.centerLeft,
           child: ReportButton(word.en.first, {
             'wordId': word.reference,
+            if (task case final exercise?) ...{
+              'mode': exercise.mode.name,
+              'sentence': exercise.meaning.example.en,
+              'solution': exercise.answer,
+            },
             'en': word.en,
             'ru': word.ru,
             'fromEnglish': result.prompt.fromEnglish,
@@ -1772,7 +1814,7 @@ class AnswerReview extends StatelessWidget {
             },
           }),
         ),
-        if (!word.hasArticle && word.examples.isNotEmpty) ...[
+        if (word is! PhrasalCard && !word.hasArticle && word.examples.isNotEmpty) ...[
           const SizedBox(height: Spacing.sm),
           Text('Примеры', style: text.titleMedium),
           for (final example in word.examples.take(3)) ...[

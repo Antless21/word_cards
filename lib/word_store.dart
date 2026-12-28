@@ -7,6 +7,8 @@ import 'training.dart';
 import 'repository.dart';
 import 'dictionary.dart';
 import 'progress_engine.dart';
+import 'practice_content.dart';
+import 'phrasal.dart';
 import 'quest_service.dart';
 
 const wordProgressKey = 'word_cards.progress.v2';
@@ -134,6 +136,9 @@ class WordStore {
     final now = DateTime.now();
     final all = [
       ...repository.words(),
+      if (data.values.any((p) => p.wordId.startsWith('pv:') && p.recent(now) > 0))
+        for (final verb in await practiceContent.phrasalVerbs())
+          if (verb.id.startsWith('pv:')) PhrasalCard(verb, VerbMode.translate),
       for (final e in await readDictionary(SharedPreferencesAsync())) e.toCard(),
     ];
     final rows = [

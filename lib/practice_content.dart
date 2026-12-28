@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/services.dart';
 
 import 'course.dart';
+import 'phrasal.dart';
 import 'training.dart';
 
 class FalseFriend {
@@ -84,6 +85,8 @@ class PracticeRepository {
 
   Future<List<FalseFriend>> falseFriends() async =>
       (await _rows('false_friends')).map(FalseFriend.fromJson).toList();
+  Future<List<PhrasalVerb>> phrasalVerbs() async =>
+      (await _rows('phrasal_verbs')).map(PhrasalVerb.fromJson).toList();
   Future<List<Phrase>> phrases() async => (await _rows('phrases')).map(Phrase.fromJson).toList();
   Future<List<Dialogue>> dialogues() async =>
       (await _rows('dialogues')).map(Dialogue.fromJson).toList();

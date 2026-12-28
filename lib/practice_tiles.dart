@@ -56,60 +56,75 @@ class _PracticeTilesState extends State<PracticeTiles> {
         );
     return Padding(
       padding: Spacing.inset,
-      child: Row(
-        spacing: Spacing.sm,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
-          tile(
-            'Ловушки',
-            Icons.warning_amber_rounded,
-            context.palette.accent,
-            () async => LessonScreen(
-              practice: true,
-              lesson: Lesson(
-                id: 'traps',
-                unit: 'practice',
-                title: 'Ловушки',
-                introWords: [],
-                exercises: await practiceContent.traps(),
-              ),
-            ),
-          ),
-          tile(
-            'Фразы',
-            Icons.format_quote_rounded,
-            context.palette.success,
-            () async => _Phrases(await practiceContent.phrases()),
-          ),
-          tile('Диалоги', Icons.forum_rounded, c.primary, () async {
-            final dialogues = await practiceContent.dialogues();
-            return Scaffold(
-              appBar: AppBar(title: const Text('Диалоги')),
-              body: SafeArea(
-                child: PageWidth(
-                  child: ListView(
-                    padding: Spacing.inset,
-                    children: [
-                      for (final d in dialogues) ...[
-                        Card(
-                          child: ListTile(
-                            leading: Icon(Icons.forum_outlined, color: c.primary),
-                            title: Text(d.title),
-                            subtitle: Text('${d.level} · Реплик: ${d.lines.length}'),
-                            trailing: const Icon(Icons.chevron_right_rounded),
-                            onTap: () => Navigator.push(
-                              context,
-                              MaterialPageRoute(builder: (_) => DialogueScreen(dialogue: d)),
-                            ),
-                          ),
-                        ),
-                        Spacing.small,
-                      ],
-                    ],
+          Row(
+            spacing: Spacing.sm,
+            children: [
+              tile(
+                'Ловушки',
+                Icons.warning_amber_rounded,
+                context.palette.accent,
+                () async => LessonScreen(
+                  practice: true,
+                  lesson: Lesson(
+                    id: 'traps',
+                    unit: 'practice',
+                    title: 'Ловушки',
+                    introWords: [],
+                    exercises: await practiceContent.traps(),
                   ),
                 ),
               ),
-            );
-          }),
+              tile(
+                'Фразы',
+                Icons.format_quote_rounded,
+                context.palette.success,
+                () async => _Phrases(await practiceContent.phrases()),
+              ),
+              tile('Диалоги', Icons.forum_rounded, c.primary, () async {
+                final dialogues = await practiceContent.dialogues();
+                return Scaffold(
+                  appBar: AppBar(title: const Text('Диалоги')),
+                  body: SafeArea(
+                    child: PageWidth(
+                      child: ListView(
+                        padding: Spacing.inset,
+                        children: [
+                          for (final d in dialogues) ...[
+                            Card(
+                              child: ListTile(
+                                leading: Icon(Icons.forum_outlined, color: c.primary),
+                                title: Text(d.title),
+                                subtitle: Text('${d.level} · Реплик: ${d.lines.length}'),
+                                trailing: const Icon(Icons.chevron_right_rounded),
+                                onTap: () => Navigator.push(
+                                  context,
+                                  MaterialPageRoute(builder: (_) => DialogueScreen(dialogue: d)),
+                                ),
+                              ),
+                            ),
+                            Spacing.small,
+                          ],
+                        ],
+                      ),
+                    ),
+                  ),
+                );
+              }),
+            ],
+          ),
+          Spacing.small,
+          Card(
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              leading: Icon(Icons.extension_outlined, color: c.primary),
+              title: const Text('Фразовые глаголы'),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => open(() async => PhrasalScreen(await practiceContent.phrasalVerbs())),
+            ),
+          ),
         ],
       ),
     );

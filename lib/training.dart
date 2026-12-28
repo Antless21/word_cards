@@ -46,6 +46,7 @@ class AnswerResult {
     required this.match,
     required this.hintsUsed,
     required this.dontKnow,
+    this.choiceSolution,
     this.extra = const ExtraAnswers(),
   });
 
@@ -54,10 +55,12 @@ class AnswerResult {
   final AnswerMatch match;
   final int hintsUsed;
   final bool dontKnow;
+  final String? choiceSolution;
   final ExtraAnswers extra;
 
   bool get accepted => match.kind != AnswerKind.wrong;
-  String get mainAnswer => prompt.fromEnglish ? prompt.sense.ru.first : prompt.word.en.first;
+  String get mainAnswer =>
+      choiceSolution ?? (prompt.fromEnglish ? prompt.sense.ru.first : prompt.word.en.first);
   bool get alternative => accepted && normalize(match.solution) != normalize(mainAnswer);
 }
 
@@ -504,7 +507,12 @@ class TrainingRound {
     words.setRange(index, total, selected);
   }
 
-  bool submit(String answer, {bool dontKnow = false, ExtraAnswers extra = const ExtraAnswers()}) {
+  bool submit(
+    String answer, {
+    bool dontKnow = false,
+    ExtraAnswers extra = const ExtraAnswers(),
+    String? choiceSolution,
+  }) {
     if (finished || state != CardState.question) return false;
     final normalized = normalize(answer);
     if (!dontKnow && normalized.isEmpty) return false;
@@ -520,7 +528,13 @@ class TrainingRound {
     final result = AnswerResult(
       prompt: prompt,
       input: input,
-      match: translations.compare(word, fromEnglish, input, target: target, extra: extra),
+      choiceSolution: choiceSolution,
+      match: choiceSolution == null
+          ? translations.compare(word, fromEnglish, input, target: target, extra: extra)
+          : (
+              kind: input == choiceSolution ? AnswerKind.exact : AnswerKind.wrong,
+              solution: choiceSolution,
+            ),
       extra: extra,
       hintsUsed: hintsUsed,
       dontKnow: dontKnow,
