@@ -1260,10 +1260,15 @@ class _WordCardsState extends State<WordCards> {
     setState(() {
       round.advance();
       serial++;
-      if (!round.finished && question == null) focus.requestFocus();
       input.clear();
     });
     pronounceQuestion();
+    if (!round.finished && question == null) {
+      // On web the previous card's read-only input is still mounted until paint.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && round.state == CardState.question) focus.requestFocus();
+      });
+    }
   }
 
   Future<void> addToDictionary(Word word) async {
@@ -1416,6 +1421,7 @@ class _WordCardsState extends State<WordCards> {
           ],
           const SizedBox(height: Spacing.md),
           TextField(
+            key: ValueKey(serial),
             controller: input,
             focusNode: focus,
             autofocus: true,

@@ -209,8 +209,13 @@ void main() {
     await tap(t, 'Не знаю');
     expect(find.text('give up'), findsOneWidget);
     await tap(t, 'К повторению');
-    await t.enterText(find.byType(TextField), ' GIVE   UP ');
-    await tap(t, 'Проверить');
+    final retry = t.widget<TextField>(find.byType(TextField));
+    expect(retry.readOnly, isFalse);
+    expect(retry.focusNode!.hasFocus, isTrue);
+    expect(retry.controller!.text, isEmpty);
+    t.testTextInput.enterText(' GIVE   UP ');
+    await t.testTextInput.receiveAction(TextInputAction.done);
+    await t.pumpAndSettle();
     expect(find.text('Верно!'), findsOneWidget);
   });
 }
